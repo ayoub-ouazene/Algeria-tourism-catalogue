@@ -1,8 +1,15 @@
 """Read public city sight lists, keeping the original rating scale and URL."""
+import json
 import re
+import time
 from datetime import datetime,timezone
+
+import requests
 from bs4 import BeautifulSoup
-from sources import *
+
+from ..paths import CONFIG, RAW
+from .sources import fetch
+
 CITIES={'algiers':'16','oran':'31','constantine':'25','tlemcen':'13','annaba':'23','bejaia':'06','ghardaia':'47'}
 BASE='https://dotryvisit.com'
 def collect():
@@ -35,7 +42,7 @@ def details():
     rows=json.loads((RAW/'ratings.json').read_bytes())
     errors=[]
     result={}
-    for slug,target in json.loads((ROOT/'rating_matches.json').read_bytes()).items():
+    for slug,target in json.loads((CONFIG/'rating_matches.json').read_bytes()).items():
         if slug not in rows:
             errors.append(slug)
             continue

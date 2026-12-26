@@ -1,4 +1,4 @@
-"""Offline integration and regression checks. Run after python main.py."""
+"""Offline integration checks. Run after python -m algeria_tourism."""
 import csv
 import hashlib
 from PIL import Image
@@ -6,9 +6,11 @@ import json
 import sqlite3
 import unittest
 from collections import Counter
-from catalog import read,Geography,match_groups,item,evaluate,norm
-from categories import exclusion,CATEGORIES
-from main import OUT,DATA,REPORT,LANGS
+
+from algeria_tourism.catalog import LANGS, read, Geography, match_groups, item, evaluate
+from algeria_tourism.categories import CATEGORIES, exclusion, norm
+from algeria_tourism.discovery import predict
+from algeria_tourism.paths import DATA, OUT, REPORT
 
 class CatalogueTests(unittest.TestCase):
     @classmethod
@@ -57,7 +59,6 @@ class CatalogueTests(unittest.TestCase):
                 for field in ('rating_source','rating_provider','review_count','review_count_display','visitor_rating_10','rating_5'):
                     self.assertIsNone(r[field])
                 self.assertEqual(r['estimate_basis']['baseline_count'],len(known))
-                from discovery import predict
                 self.assertEqual((r['rating_10'],r['estimate_basis']),predict(r,known))
                 continue
             self.assertEqual(r['rating_kind'],'observed')

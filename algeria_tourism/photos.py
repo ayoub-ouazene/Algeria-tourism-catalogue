@@ -1,16 +1,17 @@
 """Find and cache place-specific Wikimedia Commons photographs and credits."""
 import argparse, json, hashlib, re, io, time
 import requests
-from collections import defaultdict,Counter
+from collections import defaultdict
 from urllib.parse import unquote,urlsplit
 from concurrent.futures import ThreadPoolExecutor
 from bs4 import BeautifulSoup
 from PIL import Image
-from sources import ROOT, RAW, HTTP, fetch, query
+from .collectors.sources import HTTP, fetch, query
+from .paths import CONFIG, OUT, RAW, REPORT
 
-MEDIA=ROOT/'exports'/'images'
-MANIFEST=ROOT/'exports'/'images.json'
-ERRORS=ROOT/'reports'/'image_errors.json'
+MEDIA=OUT/'images'
+MANIFEST=OUT/'images.json'
+ERRORS=REPORT/'image_errors.json'
 
 def groups(items,n):
     for i in range(0,len(items),n):
@@ -46,7 +47,7 @@ def images(rows):
                 link=info.get('image',{}).get('contentUrl','')
                 if link.startswith('https://upload.wikimedia.org/wikipedia/commons/'):
                     options[row['id']].append((unquote(urlsplit(link).path.split('/')[-1]),'matched_place_listing'))
-    manual=ROOT/'photo_links.json'
+    manual=CONFIG/'photo_links.json'
     if manual.exists():
         for uid,title in json.loads(manual.read_bytes()).items():
             options[uid].insert(0,(title,'curated_commons'))
@@ -121,8 +122,8 @@ def collect(supplement=False,restore_only=False):
     existing=json.loads(MANIFEST.read_bytes()) if MANIFEST.exists() else {}
     restore(existing)
     if restore_only:return
-    rows=json.loads((ROOT/'exports'/'algeria_tourism.json').read_bytes())
-    rejected=set(json.loads((ROOT/'photo_exclusions.json').read_bytes()))
+    rows=json.loads((OUT/'algeria_tourism.json').read_bytes())
+    rejected=set(json.loads((CONFIG/'photo_exclusions.json').read_bytes()))
     ids={r['id'] for r in rows}
     options=images([r for r in rows if r['adventure'] and r['id'] not in existing] if supplement else rows)
     errors={}
@@ -154,6 +155,6 @@ def collect(supplement=False,restore_only=False):
                 ERRORS.write_text(json.dumps(errors,ensure_ascii=False,indent=2),encoding='utf8')
     print('Saved',len(existing))
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__)
+    parser=argparse.ArgumentParser(prog='python -m algeria_tourism.photos', description=__doc__)
     parser.add_argument('--restore',action='store_true',help='Download missing indexed photos only')
     collect(restore_only=parser.parse_args().restore)

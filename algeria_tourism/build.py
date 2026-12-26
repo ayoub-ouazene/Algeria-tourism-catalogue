@@ -1,4 +1,4 @@
-"""Build the offline Algeria tourism catalogue with python main.py."""
+"""Build the offline Algeria tourism catalogue."""
 import argparse
 import csv
 from datetime import datetime,timezone
@@ -6,16 +6,15 @@ import json
 import sqlite3
 import os
 from collections import Counter
-from catalog import (RAW, ROOT, CATEGORIES, LANGS, NEW, REFERENCES, Geography, read, candidates,
-                     match_groups, evaluate, area_distance, norm)
-from sources import fetch,OSM
-from enrich import connect_office,rating_sources,RATING_FIELDS
-from discovery import adventures,enrich_records
 
-OUT=ROOT/'exports'
-REPORT=ROOT/'reports'
-DATA=ROOT/'data'
-CREDIT='© OpenStreetMap contributors (ODbL 1.0), GeoNames (CC BY 4.0), Wikidata (CC0), Wikivoyage contributors. See SOURCES.md.'
+from .catalog import (LANGS, NEW, REFERENCES, Geography, read, candidates,
+                      match_groups, evaluate, area_distance)
+from .categories import CATEGORIES, norm
+from .discovery import adventures, enrich_records
+from .enrich import connect_office, rating_sources, RATING_FIELDS
+from .paths import DATA, OUT, RAW, REPORT
+
+CREDIT='© OpenStreetMap contributors (ODbL 1.0), GeoNames (CC BY 4.0), Wikidata (CC0), Wikivoyage contributors. See docs/SOURCES.md.'
 def save(path,value):
     path.parent.mkdir(exist_ok=True,parents=True)
     path.write_text(json.dumps(value,ensure_ascii=False,indent=2,allow_nan=False)+'\n',encoding='utf8')
@@ -216,7 +215,7 @@ def build():
     print(json.dumps(summary,indent=2))
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__)
+    parser=argparse.ArgumentParser(prog='python -m algeria_tourism', description=__doc__)
     parser.add_argument('--refresh',action='store_true',help='Archive cached downloads and fetch new snapshots')
     parser.add_argument('--skip-articles',action='store_true',help='Skip retrieving Wikipedia introductions')
     opts=parser.parse_args()
@@ -224,21 +223,21 @@ def main():
         RAW.rename(DATA/datetime.now().strftime('snapshot-%Y%m%d-%H%M%S'))
         RAW.mkdir()
     if not (RAW/'osm.json').exists():
-        from extract import extract
+        from .collectors.extract import extract
         extract()
     if not (RAW/'listings.json').exists():
-        from voyage import listings
+        from .collectors.voyage import listings
         listings()
     if not (RAW/'office.json').exists():
-        from tourism_office import office
+        from .collectors.tourism_office import office
         office()
     if not (RAW/'feedback.json').exists():
-        from ratings import collect,details
+        from .collectors.ratings import collect, details
         collect()
         details()
     if not opts.skip_articles and not (RAW/'articles.json').exists():
-        from articles import article_data
-        from entities import labels,wanted
+        from .collectors.articles import article_data
+        from .collectors.entities import labels, wanted
         article_data(labels(wanted()))
     build()
 

@@ -2,7 +2,7 @@
 Keys are source identifiers. Local overrides cannot silently join distant places.
 """
 import re
-from categories import norm
+from .categories import norm
 
 # First ID is retained. Evidence for every contributing point is preserved.
 EQUIVALENTS = """

@@ -3,8 +3,7 @@ import json
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile
 
-ROOT = Path(__file__).resolve().parent
-OUT = ROOT / "exports"
+from .paths import DATA, OUT, REPORT, ROOT
 
 
 def archive(filename, files, base):
@@ -34,15 +33,15 @@ def package():
         media.append(OUT / image["path"])
     if photos:
         archive("algeria_photos.zip", media, OUT)
-    files = [ROOT / "README.md", ROOT / "SOURCES.md"]
+    files = [ROOT / "README.md", ROOT / "docs" / "SOURCES.md"]
     files.extend(OUT / name for name in (
         "algeria_tourism.json", "algeria_tourism.csv", "algeria_tourism.sqlite",
         "algeria_tourism.geojson", "adventures.json", "highlights.json",
         "corroborated.json", "rated_places.csv", "wikipedia_excerpts.json"))
-    files.extend(ROOT / "reports" / name for name in (
+    files.extend(REPORT / name for name in (
         "coverage.csv", "summary.json", "tourism_office.csv", "rating_mismatches.json",
         "rating_model.json", "missing_photos.csv"))
-    files.extend(ROOT / "data" / "by_wilaya" / f"{i:02}.json" for i in range(1,70))
+    files.extend(DATA / "by_wilaya" / f"{i:02}.json" for i in range(1,70))
     archive("algeria_tourism.zip", files + media, ROOT)
 
 

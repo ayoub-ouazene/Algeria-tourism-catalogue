@@ -1,19 +1,19 @@
 """Spatial assignment, evidence matching, and conservative tourism filters."""
-from collections import Counter, defaultdict
+from collections import defaultdict
 import hashlib
 import json
 import math
 import re
-import sys
 import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 import shapely as sh
-from quality import adjust,combine,concerns
-from sources import RAW,ROOT,UNESCO,GEO,fetch
-from entities import BY_TYPE,notable,wikidata,heritage,labels,wanted
-from categories import CATEGORIES,norm,guess,category,exclusion
-sys.path.insert(0,str(ROOT/'.deps'))
 from rapidfuzz.fuzz import ratio
+
+from .categories import norm, guess, category, exclusion
+from .collectors.entities import BY_TYPE, notable, heritage, labels, wanted
+from .collectors.sources import UNESCO, GEO, fetch, wikidata
+from .paths import RAW
+from .quality import adjust, combine, concerns
 
 LANGS=('ar','fr','en')
 NEW={'59':'03','60':'05','61':'07','62':'12','63':'13','64':'14','65':'17','66':'17','67':'26','68':'28','69':'32'}

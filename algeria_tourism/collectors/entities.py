@@ -1,6 +1,10 @@
 """Get labels and descriptions only for relevant entities."""
 import hashlib
-from sources import *
+import json
+import time
+
+from ..paths import RAW
+from .sources import fetch, query, wikidata
 
 TYPES = {
     'world_heritage':'',

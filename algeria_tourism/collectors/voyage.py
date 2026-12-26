@@ -1,8 +1,14 @@
 """Collect factual see/do markers, never images or article text."""
 import hashlib
+import json
 import re
+import time
+
+import requests
 from bs4 import BeautifulSoup
-from sources import *
+
+from ..paths import RAW
+from .sources import fetch, query
 
 def listings():
     pages=query('voyages.json','''SELECT DISTINCT ?urlString WHERE { VALUES ?site { <https://en.wikivoyage.org/> <https://fr.wikivoyage.org/> } ?id wdt:P17 wd:Q262 . ?url schema:about ?id; schema:isPartOf ?site . BIND(STR(?url) AS ?urlString) }''')

@@ -2,11 +2,25 @@
 
 The 26 December 2026 snapshot covers all 69 wilayas. The project uses public sources and requires no paid API or key. Coverage varies by wilaya. The collection is incomplete and has not been field verified.
 
+## Project layout
+
+| Folder | Contents |
+| --- | --- |
+| `algeria_tourism/` | Catalogue builder, matching, quality checks, ratings, photo handling and packaging |
+| `algeria_tourism/collectors/` | Download and parsing code for individual sources |
+| `config/` | Curated adventure sites, rating matches, supplementary ratings and photo selections |
+| `exports/` | Published datasets, photo archive and locally generated formats |
+| `docs/` | Source credits and reuse terms |
+| `tests/` | Regression and integration tests |
+| `data/` and `reports/` | Local downloads, per-wilaya copies, review queues and build reports |
+
+All commands below run from the repository root. The builder resolves paths in `algeria_tourism/paths.py`.
+
 ## Choose an export
 
 Git includes the main JSON and CSV, the photo ZIP and index, and the Wikipedia excerpts. Use `exports/algeria_tourism.json` directly after cloning. Filter by `wilaya_code`, `selection_reason` or `adventure` for smaller selections. See [Rebuild](#rebuild) for the remaining exports.
 
-Extract `exports/algeria_photos.zip` into `exports/` to use the indexed JPEGs offline. The ZIP includes a copy of `images.json`. The loose photos stay local. After installing dependencies, `python photos.py --restore` can download any missing JPEGs from the indexed sources.
+Extract `exports/algeria_photos.zip` into `exports/` to use the indexed JPEGs offline. The ZIP includes a copy of `images.json`. The loose photos stay local. After installing dependencies, `python -m algeria_tourism.photos --restore` can download any missing JPEGs from the indexed sources.
 
 | File | Use |
 | --- | --- |
@@ -29,7 +43,7 @@ Extract `exports/algeria_photos.zip` into `exports/` to use the indexed JPEGs of
 | data/needs_review/places.json | 4,726 unpublished leads with weak, conflicting, generic or potentially duplicated entries. Local workspace only. |
 | data/rejected/excluded.csv | Explicit exclusions and geographic failures after initial feature filtering. Local workspace only. |
 
-Read [source credits and licenses](SOURCES.md) before reuse. The complete package is `exports/algeria_tourism.zip`. The smaller `exports/algeria_photos.zip` contains the photo directory and credit index.
+Read [source credits and licenses](docs/SOURCES.md) before reuse. The complete package is `exports/algeria_tourism.zip`. The smaller `exports/algeria_photos.zip` contains the photo directory and credit index.
 
 ## Selecting destinations
 
@@ -67,18 +81,20 @@ Python 3.13 was used on Windows. Dependencies are already available in this work
 
 ```powershell
 python -m pip install -r requirements.txt
-python main.py
-python photos.py
-python main.py
+python -m algeria_tourism
+python -m algeria_tourism.photos
+python -m algeria_tourism
 python -m unittest -v
-python package_exports.py
+python -m algeria_tourism.package_exports
 ```
 
-For an offline rebuild with existing inputs, run `python main.py` once. The optional photo step reads the first export, downloads missing photos and updates the index. Run the builder again to include new credits and paths. The ZIP builder verifies both archives. For a data-only build, skip the photo step and second build.
+For an offline rebuild with existing inputs, run `python -m algeria_tourism` once. The optional photo step reads the first export, downloads missing photos and updates the index. Run the builder again to include new credits and paths. The ZIP builder verifies both archives. For a data-only build, skip the photo step and second build. Tests and packaging require all indexed JPEGs locally.
 
-The default run reuses local data in data/raw and downloads missing inputs. `python main.py --refresh` archives the previous cache under data and downloads new snapshots. Each archived version uses additional disk space. A refresh needs internet access and may take several minutes. `--skip-articles` skips downloading the optional excerpt collection if absent. For a targeted retry of partial Wikipedia, Wikivoyage or ratings runs, run the corresponding module and then main.py. Check data/raw/*errors.json after refresh. Review changed place IDs against the photo index before packaging.
+The default run reuses local data in `data/raw/` and downloads missing inputs. `python -m algeria_tourism --refresh` archives the previous cache under `data/` and downloads new snapshots. Each archived version uses additional disk space. A refresh needs internet access and may take several minutes. `--skip-articles` skips downloading the optional excerpt collection if absent.
 
-The OSM reader handles named nodes, ways and multipolygon areas. It applies a tourism feature filter, intersects points with administrative polygons, matches sources by identifier and distance or compatible names and distance, then checks categories and access. quality.py contains audited duplicates and exceptions. The supplementary rating snapshot and manual links in rating_matches.json and catalog.py need human review when a publisher changes an identifier. ratings.py fetches current public list and detail pages for those mapped slugs. Unmapped ratings stay out of the catalogue.
+For a targeted retry, run `python -m algeria_tourism.collectors.articles`, `python -m algeria_tourism.collectors.voyage` or `python -m algeria_tourism.collectors.ratings`, then rebuild the catalogue. Check `data/raw/*errors.json` after a refresh. Review changed place IDs against the photo index before packaging.
+
+The OSM reader handles named nodes, ways and multipolygon areas. It applies a tourism feature filter, intersects points with administrative polygons, matches sources by identifier and distance or compatible names and distance, then checks categories and access. `algeria_tourism/quality.py` contains audited duplicates and exceptions. Review `config/supplementary_ratings.json`, `config/rating_matches.json` and `algeria_tourism/catalog.py` when a publisher changes an identifier. The ratings collector fetches public list and detail pages for those mapped slugs. Unmapped ratings stay out of the catalogue.
 
 Example query for the highest visitor averages among corroborated places in Algiers with at least 100 reviews.
 

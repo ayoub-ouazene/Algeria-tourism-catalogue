@@ -1,8 +1,11 @@
 """Join the official destination directory and traceable public review averages."""
 from collections import defaultdict
-from catalog import ROOT,RAW,NEW,read,area_distance,item,norm,CATEGORIES
-from quality import concerns
 import json
+
+from .catalog import NEW, read, area_distance, item
+from .categories import CATEGORIES, norm
+from .paths import CONFIG
+from .quality import concerns
 
 # Distinctive official listing names that differ from local names. Match only
 # in the original reference directory's wilaya, using the original source ids.
@@ -46,7 +49,7 @@ def rating_sources(groups,geo):
     lookup={r['id']:g for g in groups for r in g}
     feedback={}
     failed=[]
-    mappings=json.loads((ROOT/'rating_matches.json').read_bytes())
+    mappings=json.loads((CONFIG/'rating_matches.json').read_bytes())
     for slug,info in read('feedback.json').items():
         code,commune=geo.lookup(info['lon'],info['lat'])
         target=mappings.get(slug)
@@ -82,7 +85,7 @@ def rating_sources(groups,geo):
             review_count=info['count'],review_count_display=info['count_label'],rating_source=info['url'],
             rating_provider='Google Maps via Do Try Visit',rating_as_of=info.get('as_of'),
             rating_retrieved=info['fetched'],rating_distance_m=delta)
-    for uid,(name,stars,n,url) in json.loads((ROOT/'supplementary_ratings.json').read_bytes()).items():
+    for uid,(name,stars,n,url) in json.loads((CONFIG/'supplementary_ratings.json').read_bytes()).items():
         if uid in lookup:
             feedback.setdefault(lookup[uid][0]['id'],dict(rating_10=round(stars*2,2),rating_5=stars,
                 review_count=n,review_count_display=str(n),rating_source=url,rating_provider='Top-Rated.Online',

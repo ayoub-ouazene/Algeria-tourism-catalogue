@@ -1,7 +1,12 @@
 """Discover published place names from Algeria's national tourism office."""
-from bs4 import BeautifulSoup
-from sources import *
+import json
 import re
+import time
+
+from bs4 import BeautifulSoup
+
+from ..paths import RAW
+from .sources import fetch
 
 CODES='''adrar chlef laghouat oum-el-bouaghi batna bejaia biskra bechar blida bouira
 tamanrasset tebessa tlemcen tiaret tizi-ouzou algiers djelfa jijel setif saida

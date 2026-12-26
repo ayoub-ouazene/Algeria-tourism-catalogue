@@ -1,11 +1,11 @@
 """Reduce the national extract to candidate features and administrative polygons."""
-import sys
 import json
 import re
-from sources import ROOT, RAW, OSM, fetch
-sys.path.insert(0,str(ROOT/'.deps'))
 import osmium as osm
 import shapely as shp
+
+from ..paths import RAW
+from .sources import OSM, fetch
 
 KEYS = 'tourism historic heritage natural waterway leisure boundary man_made geological attraction wikidata water garden:type route'.split()
 TAGS = set(KEYS + 'name name:ar name:fr name:en alt_name official_name short_name building amenity landuse highway shop office military access religion wheelchair fee charge opening_hours website contact:website description description:fr description:ar description:en ele wikipedia wikipedia:fr wikipedia:ar wikipedia:en memorial archaeological_site ruins castle_type surface sac_scale protect_class designation sport operator abandoned disused demolished construction nudism'.split())

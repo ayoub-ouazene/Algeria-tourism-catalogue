@@ -1,9 +1,11 @@
 """Curated additions and separately identified estimates for unreviewed places."""
 import json
 import statistics as stats
-from pathlib import Path
-from catalog import RAW, ROOT, LANGS, CATEGORIES, NEW, read, item, norm
 from collections import Counter
+
+from .catalog import LANGS, item
+from .categories import CATEGORIES
+from .paths import CONFIG, RAW
 
 LINKS={
 'assikel':'https://www.assikel.com/voyage-en-4x4',
@@ -44,7 +46,7 @@ def landmark_nodes(ids):
 
 def adventures(records,geo,render,articles):
     places={r['id']:r for r in records}
-    entries=[s.split('|') for s in (ROOT/'adventure_sites.txt').read_text(encoding='utf8').splitlines() if s and not s.startswith('#')]
+    entries=[s.split('|') for s in (CONFIG/'adventure_sites.txt').read_text(encoding='utf8').splitlines() if s and not s.startswith('#')]
     nodes=landmark_nodes([int(s[0]) for s in entries if s[0].isdigit()])
     # Distinct source pins for the same Iherir valley are about 80 km apart.
     # Keep the village point and quarantine the misplaced gazetteer point.

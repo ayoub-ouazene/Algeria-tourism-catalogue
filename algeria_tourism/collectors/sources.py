@@ -1,13 +1,12 @@
 """Public data downloads. Files are reusable for offline builds."""
 import json
 import time
-from pathlib import Path
 import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-ROOT = Path(__file__).resolve().parent
-RAW = ROOT / 'data' / 'raw'
+from ..paths import RAW
+
 RAW.mkdir(exist_ok=True, parents=True)
 HTTP = requests.Session()
 HTTP.headers['User-Agent'] = 'DzTripCatalog/1.0 (tourism database, Python requests; personal research)'

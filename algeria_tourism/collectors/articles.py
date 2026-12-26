@@ -1,6 +1,14 @@
 """Optional separately licensed Wikipedia introduction excerpts by language."""
-from entities import *
+import hashlib
+import json
 import re
+import time
+
+import requests
+
+from ..paths import RAW
+from .entities import labels, wanted
+from .sources import fetch
 
 def article_data(entities):
     result={}
