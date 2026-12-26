@@ -1,5 +1,5 @@
 """Find and cache place-specific Wikimedia Commons photographs and credits."""
-import json, hashlib, re, io, time
+import argparse, json, hashlib, re, io, time
 import requests
 from collections import defaultdict,Counter
 from urllib.parse import unquote,urlsplit
@@ -77,6 +77,7 @@ def commons(titles,errors,width=960):
 def getphoto(pair):
     uid,meta=pair
     try:
+        if not re.fullmatch('[A-Za-z0-9_-]+',uid):raise ValueError('Unexpected place ID')
         if urlsplit(meta['url']).hostname not in ('thumb.wikimedia.org','upload.wikimedia.org'):raise ValueError('Unexpected host')
         path=MEDIA/(uid+'.jpg')
         if urlsplit(meta['url']).hostname!='thumb.wikimedia.org' and not path.exists():
@@ -88,6 +89,9 @@ def getphoto(pair):
             resp=requests.get(meta['url'],headers=HTTP.headers,timeout=(10,25))
             resp.raise_for_status()
             content=resp.content
+        digest=hashlib.sha256(content).hexdigest()
+        if meta.get('sha256') and digest!=meta['sha256']:
+            raise ValueError('Downloaded photo differs from the indexed version')
         with Image.open(io.BytesIO(content)) as im:
             if im.format!='JPEG': raise ValueError('Expected JPEG')
             im.load()
@@ -95,13 +99,29 @@ def getphoto(pair):
         tmp=path.with_suffix('.part')
         tmp.write_bytes(content)
         tmp.replace(path)
-        return uid,dict(meta,sha256=hashlib.sha256(content).hexdigest(),width=w,height=h,path='images/'+path.name),None
+        return uid,dict(meta,sha256=digest,width=w,height=h,path='images/'+path.name),None
     except Exception as e: return uid,None,str(e)[:190]
 
-def collect(supplement=False):
+def restore(existing):
+    """Recover missing JPEGs on a fresh clone without changing the tracked index."""
+    missing=[(uid,meta) for uid,meta in existing.items() if not (MEDIA/(uid+'.jpg')).is_file()]
+    errors={}
+    with ThreadPoolExecutor(2) as pool:
+        for uid,_,error in pool.map(getphoto,missing):
+            if error:errors[uid]=error
+    print('Restored',len(missing)-len(errors),'of',len(missing),'missing photos')
+    if errors:
+        ERRORS.write_text(json.dumps(errors,ensure_ascii=False,indent=2),encoding='utf8')
+        raise SystemExit('Some photos could not be restored. See reports/image_errors.json')
+
+def collect(supplement=False,restore_only=False):
     MEDIA.mkdir(exist_ok=True,parents=True)
-    rows=json.loads((ROOT/'exports'/'algeria_tourism.json').read_bytes())
+    ERRORS.parent.mkdir(exist_ok=True,parents=True)
+    if restore_only and not MANIFEST.exists():raise SystemExit('Missing exports/images.json')
     existing=json.loads(MANIFEST.read_bytes()) if MANIFEST.exists() else {}
+    restore(existing)
+    if restore_only:return
+    rows=json.loads((ROOT/'exports'/'algeria_tourism.json').read_bytes())
     rejected=set(json.loads((ROOT/'photo_exclusions.json').read_bytes()))
     ids={r['id'] for r in rows}
     options=images([r for r in rows if r['adventure'] and r['id'] not in existing] if supplement else rows)
@@ -133,4 +153,7 @@ def collect(supplement=False):
                 MANIFEST.write_text(json.dumps(existing,ensure_ascii=False,indent=2),encoding='utf8')
                 ERRORS.write_text(json.dumps(errors,ensure_ascii=False,indent=2),encoding='utf8')
     print('Saved',len(existing))
-if __name__=='__main__': collect()
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--restore',action='store_true',help='Download missing indexed photos only')
+    collect(restore_only=parser.parse_args().restore)

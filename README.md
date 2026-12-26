@@ -4,6 +4,10 @@ The 26 December 2026 snapshot covers all 69 wilayas. The project uses public sou
 
 ## Choose an export
 
+Git includes the main JSON and CSV, the photo ZIP and index, and the Wikipedia excerpts. Use `exports/algeria_tourism.json` directly after cloning. Filter by `wilaya_code`, `selection_reason` or `adventure` for smaller selections. See [Rebuild](#rebuild) for the remaining exports.
+
+Extract `exports/algeria_photos.zip` into `exports/` to use the indexed JPEGs offline. The ZIP includes a copy of `images.json`. The loose photos stay local. After installing dependencies, `python photos.py --restore` can download any missing JPEGs from the indexed sources.
+
 | File | Use |
 | --- | --- |
 | exports/highlights.json | Start here for trip suggestions. Each of the 139 entries has a selection reason. |
