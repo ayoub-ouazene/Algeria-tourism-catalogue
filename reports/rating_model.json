@@ -1,0 +1,29 @@
+{
+  "training_count": 131,
+  "estimated_count": 957,
+  "mean_observed": 8.84,
+  "leave_one_out_mean_absolute_error": 0.332,
+  "leave_one_out_global_mean_error": 0.391,
+  "observed_by_category": {
+    "archaeology": 8,
+    "monument": 18,
+    "beach": 21,
+    "coast": 3,
+    "fort": 2,
+    "mountain": 1,
+    "museum": 16,
+    "national_park": 3,
+    "waterfall": 4,
+    "palace": 5,
+    "park": 6,
+    "religious": 22,
+    "viewpoint": 5,
+    "culture": 4,
+    "garden": 6,
+    "lighthouse": 2,
+    "forest": 2,
+    "ksar": 2,
+    "market": 1
+  },
+  "limitation": "Tested on the observed subset only. Sparse and remote categories are poorly represented."
+}

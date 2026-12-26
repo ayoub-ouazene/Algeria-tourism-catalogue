@@ -1,0 +1,5550 @@
+[
+  {
+    "id": "osm-n8644064352",
+    "name": "Abri d’Ihéren",
+    "names": {
+      "ar": null,
+      "fr": "Abri d’Ihéren",
+      "en": null
+    },
+    "aliases": [
+      "Iheren Rockpaintings"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.3812407,
+    "longitude": 8.2655789,
+    "coordinate_source": "https://www.openstreetmap.org/node/8644064352",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "The paintings here give their name to a distinctive style of Saharan pastoral rock art. Check conservation restrictions before planning a visit.",
+      "fr": "Abri d’Ihéren — site archéologique dans la wilaya de Djanet, Algérie.",
+      "ar": "Abri d’Ihéren — موقع أثري في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n8644064352",
+        "url": "https://www.openstreetmap.org/node/8644064352",
+        "name": "Iheren Rockpaintings",
+        "lon": 8.2655789,
+        "lat": 25.3812407,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Abri d’Ihéren",
+        "url": "https://www.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/abs/rockpaintings-of-tikadiouine-tassili-najjer-algeria-and-the-iherentahilahi-group/1E8A98028C60E280148198D99E4E585A"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "The paintings here give their name to a distinctive style of Saharan pastoral rock art. Check conservation restrictions before planning a visit.",
+      "effort_estimate": "variable",
+      "approach": "protected_site",
+      "planning_note": "Contact the park about protective restrictions and guided visits. Do not route to the art directly.",
+      "source": "https://www.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/abs/rockpaintings-of-tikadiouine-tassili-najjer-algeria-and-the-iherentahilahi-group/1E8A98028C60E280148198D99E4E585A",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "variable",
+    "approach": "protected_site",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "osm-n316499806",
+    "name": "Art rupestre de Bouhadian",
+    "names": {
+      "ar": "اللوحات الصخرية بوادي أبو هديان",
+      "fr": "Peintures rupestres vallée Bouhadian",
+      "en": null
+    },
+    "aliases": [
+      "Peintures rupestres vallée Bouhadian",
+      "اللوحات الصخرية بوادي أبو هديان"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.200283,
+    "longitude": 10.876935,
+    "coordinate_source": "https://www.openstreetmap.org/node/316499806",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Rock paintings lie near paired natural openings formed by erosion in the surrounding sandstone.",
+      "fr": "Peintures rupestres vallée Bouhadian — site archéologique à Djanet, Algérie.",
+      "ar": "اللوحات الصخرية بوادي أبو هديان — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316499806",
+        "url": "https://www.openstreetmap.org/node/316499806",
+        "name": "اللوحات الصخرية بوادي أبو هديان",
+        "lon": 10.876935,
+        "lat": 24.200283,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Art rupestre de Bouhadian",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "Rock paintings lie near paired natural openings formed by erosion in the surrounding sandstone.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n7077832040",
+    "name": "Jabbaren",
+    "names": {
+      "ar": null,
+      "fr": "Jabbaren",
+      "en": null
+    },
+    "aliases": [
+      "Jabbaren Rock City"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.4717435,
+    "longitude": 9.7123793,
+    "coordinate_source": "https://www.openstreetmap.org/node/7077832040",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "A steep approach leads onto the plateau to see prehistoric paintings among sandstone outcrops.",
+      "fr": "Jabbaren — site archéologique dans la wilaya de Djanet, Algérie.",
+      "ar": "Jabbaren — موقع أثري في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7077832040",
+        "url": "https://www.openstreetmap.org/node/7077832040",
+        "name": "Jabbaren Rock City",
+        "lon": 9.7123793,
+        "lat": 24.4717435,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Jabbaren",
+        "url": "https://www.assikel.com/voyage-en-4x4"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili plateau",
+      "why_visit": "A steep approach leads onto the plateau to see prehistoric paintings among sandstone outcrops.",
+      "effort_estimate": "hard",
+      "approach": "trek",
+      "planning_note": "Plan a guided ascent on foot. Check current park access, heat and the return schedule before setting out.",
+      "source": "https://www.assikel.com/voyage-en-4x4",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "trek",
+    "circuit": "Tassili plateau"
+  },
+  {
+    "id": "osm-n316496842",
+    "name": "La vache qui pleure",
+    "names": {
+      "ar": "البقرة البكاء",
+      "fr": "La vache qui pleure",
+      "en": "Crying Cows"
+    },
+    "aliases": [
+      "البقرة البكاء"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.380277,
+    "longitude": 9.4323492,
+    "coordinate_source": "https://www.openstreetmap.org/node/316496842",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Crying Cows — archaeological site in Djanet, Algeria.",
+      "fr": "La vache qui pleure — site archéologique à Djanet, Algérie.",
+      "ar": "البقرة البكاء — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316496842",
+        "url": "https://www.openstreetmap.org/node/316496842",
+        "name": "البقرة البكاء",
+        "lon": 9.4323492,
+        "lat": 24.380277,
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/djanet-wilaya/",
+        "name": "La Vache qui pleure"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:La Vache qui pleure (Tigharghart).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Vache_qui_pleure_(Tigharghart).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/La_Vache_qui_pleure_%28Tigharghart%29.jpg/960px-La_Vache_qui_pleure_%28Tigharghart%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Extraanis",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e2/La_Vache_qui_pleure_%28Tigharghart%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "476f846c4b0ffeb9e0b32c9b08728918faa2d54fc36bb387c79a7a34ce9c1650",
+      "width": 960,
+      "height": 720,
+      "path": "images/osm-n316496842.jpg"
+    },
+    "image_path": "images/osm-n316496842.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/La_Vache_qui_pleure_%28Tigharghart%29.jpg/960px-La_Vache_qui_pleure_%28Tigharghart%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7105709188",
+    "name": "Plateau de Dider",
+    "names": {
+      "ar": null,
+      "fr": "Plateau de Dider",
+      "en": null
+    },
+    "aliases": [
+      "Dider"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.2052258,
+    "longitude": 8.4473362,
+    "coordinate_source": "https://www.openstreetmap.org/node/7105709188",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Rock engravings and open stone plains form a striking contrast with the nearby oasis valleys.",
+      "fr": "Plateau de Dider — site archéologique dans la wilaya de Djanet, Algérie.",
+      "ar": "Plateau de Dider — موقع أثري في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7105709188",
+        "url": "https://www.openstreetmap.org/node/7105709188",
+        "name": "Dider",
+        "lon": 8.4473362,
+        "lat": 25.2052258,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Plateau de Dider",
+        "url": "https://www.terres-touareg.com/en/circuits/iherir-journey/"
+      }
+    ],
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "Rock engravings and open stone plains form a striking contrast with the nearby oasis valleys.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.terres-touareg.com/en/circuits/iherir-journey/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "Q22689835",
+    "name": "Séfar",
+    "names": {
+      "ar": "مدينة سفار",
+      "fr": "Séfar",
+      "en": "Séfar"
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.687,
+    "longitude": 9.651,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q22689835",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Natural sandstone passageways surround painted shelters. A multi-day walk and a guide familiar with protected sites are central to this visit.",
+      "fr": "ancienne cité perdue au cœur du massif montagneux du Tassili n'Ajjer, en Algérie",
+      "ar": "مدينة كهفية وموقع أثري جزائري"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q22689835",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%81%D8%A7%D8%B1",
+      "fr": "https://fr.wikipedia.org/wiki/S%C3%A9far"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q22689835",
+        "url": "https://www.wikidata.org/wiki/Q22689835",
+        "name": "Séfar",
+        "lon": 9.651,
+        "lat": 24.687,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Séfar",
+        "url": "https://www.terres-touareg.com/circuits/sefar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili plateau",
+      "why_visit": "Natural sandstone passageways surround painted shelters. A multi-day walk and a guide familiar with protected sites are central to this visit.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://www.terres-touareg.com/circuits/sefar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited multi-day circuit describes 4–5 walking hours per day and up to 800 m of elevation change. These are circuit figures.",
+      "location_note": "Broad plateau reference only. The rock city and shelters have separate mapped points."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Great god of Sefar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_god_of_Sefar.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Great_god_of_Sefar.jpg/330px-Great_god_of_Sefar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ancient men",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/de/Great_god_of_Sefar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "afd753757739f9859f782ff12446514b194e92c53f658169d9312bf3d3b7e1c8",
+      "width": 330,
+      "height": 219,
+      "path": "images/Q22689835.jpg"
+    },
+    "image_path": "images/Q22689835.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Great_god_of_Sefar.jpg/330px-Great_god_of_Sefar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Tassili plateau"
+  },
+  {
+    "id": "Q131825711",
+    "name": "Tin Taghirt",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Tin Taghirt"
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.1486444,
+    "longitude": 8.5059639,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q131825711",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "major rock engravings",
+      "fr": "Tin Taghirt — site archéologique à Bordj El Haouas, Djanet, Algérie.",
+      "ar": "موقع أثري في طاسيلي ناجر، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "osm"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q131825711",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q131825711",
+        "url": "https://www.wikidata.org/wiki/Q131825711",
+        "name": "Tin Taghirt",
+        "lon": 8.5059639,
+        "lat": 25.1486444,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n2571925549",
+        "url": "https://www.openstreetmap.org/node/2571925549",
+        "name": "Tin Taghirt",
+        "lon": 8.5058441,
+        "lat": 25.1486739,
+        "distance_m": 12
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23782808",
+    "name": "Erg Tihodaine",
+    "names": {
+      "ar": "عرق تيهودين",
+      "fr": "Erg Tihodaine",
+      "en": "Erg Tihodaïne"
+    },
+    "aliases": [
+      "Erg Tihodaïne",
+      "Erg Tihodaïne عرق تيهودين"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.3333333,
+    "longitude": 7.0,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23782808",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "desert",
+    "category_labels": {
+      "en": "Desert landscape",
+      "fr": "Paysage désertique",
+      "ar": "منظر صحراوي"
+    },
+    "description": {
+      "en": "Erg Tihodaïne — desert landscape in Bordj El Haouas, Djanet, Algeria.",
+      "fr": "Erg Tihodaine — paysage désertique à Bordj El Haouas, Djanet, Algérie.",
+      "ar": "عرق تيهودين — منظر صحراوي في برج الحواس، جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23782808",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "sand",
+      "wikidata": "Q23782808",
+      "wikipedia": "de:Erg Tihodaïne"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23782808",
+        "url": "https://www.wikidata.org/wiki/Q23782808",
+        "name": "Erg Tihodaïne",
+        "lon": 7.0,
+        "lat": 25.3333333,
+        "types": [
+          "Q8514"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-r7399073",
+        "url": "https://www.openstreetmap.org/relation/7399073",
+        "name": "Erg Tihodaïne عرق تيهودين",
+        "lon": 7.096533,
+        "lat": 25.3614392,
+        "distance_m": 10191
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n316496849",
+    "name": "Dunes de Moul n’Aga",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [
+      "Dunes of Moul n`Aga"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0123527,
+    "longitude": 10.9543674,
+    "coordinate_source": "https://www.openstreetmap.org/node/316496849",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "Golden dunes meet cliffs and the entrance to In Djerane. Walking stages can be combined with a supported vehicle circuit.",
+      "fr": "Dunes of Moul n`Aga — dunes de sable à Djanet, Algérie.",
+      "ar": "Dunes of Moul n`Aga — كثبان رملية في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316496849",
+        "url": "https://www.openstreetmap.org/node/316496849",
+        "name": "Dunes of Moul n`Aga",
+        "lon": 10.9543674,
+        "lat": 24.0123527,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Dunes de Moul n’Aga",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "Golden dunes meet cliffs and the entrance to In Djerane. Walking stages can be combined with a supported vehicle circuit.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:TADRART - Rock formation and dunes at Moul n'Aga in Tadrart Rouge, Algeria, 2005.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge,_Algeria,_2005.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg/960px-TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Josep M. Gracia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "32b8808c9399e9ec70a636a572ebe74dc105ebe6681e0fc9620b068dadfd0156",
+      "width": 960,
+      "height": 640,
+      "path": "images/osm-n316496849.jpg"
+    },
+    "image_path": "images/osm-n316496849.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg/960px-TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n316499809",
+    "name": "Dunes de Tin Merzouga",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [
+      "Large dunes of Tin Merzouga"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.2978054,
+    "longitude": 10.9278772,
+    "coordinate_source": "https://www.openstreetmap.org/node/316499809",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "A broad amphitheatre of red dunes surrounds a high sand ridge. The optional climb through loose sand is strenuous.",
+      "fr": "Large dunes of Tin Merzouga — dunes de sable à Djanet, Algérie.",
+      "ar": "Large dunes of Tin Merzouga — كثبان رملية في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316499809",
+        "url": "https://www.openstreetmap.org/node/316499809",
+        "name": "Large dunes of Tin Merzouga",
+        "lon": 10.9278772,
+        "lat": 24.2978054,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Dunes de Tin Merzouga",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "A broad amphitheatre of red dunes surrounds a high sand ridge. The optional climb through loose sand is strenuous.",
+      "effort_estimate": "hard",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:TINMERZOUGA.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:TINMERZOUGA.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/TINMERZOUGA.jpg/960px-TINMERZOUGA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Salim Daouadji",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/TINMERZOUGA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "c9201bd2ff3965e46993893c75c84deacd1e87e7c2ead8801ec889b0571cec43",
+      "width": 960,
+      "height": 720,
+      "path": "images/osm-n316499809.jpg"
+    },
+    "image_path": "images/osm-n316499809.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/TINMERZOUGA.jpg/960px-TINMERZOUGA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n7305459189",
+    "name": "Canyon d’Essendilène",
+    "names": {
+      "ar": "أخدود إسنديلن",
+      "fr": "Canyon d'Essendilène",
+      "en": "Essendilene Canyon"
+    },
+    "aliases": [
+      "Canyon d'Essendilène",
+      "Essendilene Canyon أخدود إسنديلن"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.9514701,
+    "longitude": 9.0017783,
+    "coordinate_source": "https://www.openstreetmap.org/node/7305459189",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Erosion has cut deep sandstone passages around an oleander-lined wadi. The canyon and the guelta belong on the same outing.",
+      "fr": "Canyon d'Essendilène — formation géologique à Djanet, Algérie.",
+      "ar": "أخدود إسنديلن — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7305459189",
+        "url": "https://www.openstreetmap.org/node/7305459189",
+        "name": "Essendilene Canyon أخدود إسنديلن",
+        "lon": 9.0017783,
+        "lat": 24.9514701,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Canyon d’Essendilène",
+        "url": "https://www.terres-touareg.com/en/circuits/iherir-journey/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "Erosion has cut deep sandstone passages around an oleander-lined wadi. The canyon and the guelta belong on the same outing.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.terres-touareg.com/en/circuits/iherir-journey/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Djanet - Essendilène جانت - اسنديلن - panoramio (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_(1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_%281%29.jpg/960px-Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "habib kaki",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "c8fb84c7edf2c11936bc68d905d1f17c5e8c801427ae394595bf9180ee7b014c",
+      "width": 960,
+      "height": 540,
+      "path": "images/osm-n7305459189.jpg"
+    },
+    "image_path": "images/osm-n7305459189.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_%281%29.jpg/960px-Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "osm-n316501708",
+    "name": "Canyon de Tissataka",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [
+      "Tisseteka Canyon"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0790506,
+    "longitude": 10.8249924,
+    "coordinate_source": "https://www.openstreetmap.org/node/316501708",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "A narrow desert canyon on the return leg through the red sandstone formations of the Tadrart.",
+      "fr": "Tisseteka Canyon — formation géologique à Djanet, Algérie.",
+      "ar": "Tisseteka Canyon — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316501708",
+        "url": "https://www.openstreetmap.org/node/316501708",
+        "name": "Tisseteka Canyon",
+        "lon": 10.8249924,
+        "lat": 24.0790506,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Canyon de Tissataka",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "A narrow desert canyon on the return leg through the red sandstone formations of the Tadrart.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n7104424674",
+    "name": "Cathédrale de Tamezguida",
+    "names": {
+      "ar": null,
+      "fr": "Cathédrale de Tamezguida",
+      "en": null
+    },
+    "aliases": [
+      "Tamezguida"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0315484,
+    "longitude": 10.905377,
+    "coordinate_source": "https://www.openstreetmap.org/node/7104424674",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Several large natural arches form a cathedral-like opening on the approach to Tissataka.",
+      "fr": "Cathédrale de Tamezguida — formation géologique dans la wilaya de Djanet, Algérie.",
+      "ar": "Cathédrale de Tamezguida — تكوين جيولوجي في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "description": "natural arch (großer Felsbogen)"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7104424674",
+        "url": "https://www.openstreetmap.org/node/7104424674",
+        "name": "Tamezguida",
+        "lon": 10.905377,
+        "lat": 24.0315484,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Cathédrale de Tamezguida",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "Several large natural arches form a cathedral-like opening on the approach to Tissataka.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:TADRART - Natural arch of La Cathedrale in Tadrart Rouge, Algeria, 2005.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge,_Algeria,_2005.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg/960px-TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Josep M. Gracia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "6422e466c12194e317d761cfd4fefda96211d9428c3c170aa3b19ec887741b70",
+      "width": 960,
+      "height": 1440,
+      "path": "images/osm-n7104424674.jpg"
+    },
+    "image_path": "images/osm-n7104424674.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg/960px-TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n7981159722",
+    "name": "Tamrit",
+    "names": {
+      "ar": null,
+      "fr": "Tamrit",
+      "en": null
+    },
+    "aliases": [
+      "Tamrit Rock City"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.6254808,
+    "longitude": 9.6461116,
+    "coordinate_source": "https://www.openstreetmap.org/node/7981159722",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Ancient Saharan cypresses survive between sandstone corridors near prehistoric rock shelters.",
+      "fr": "Tamrit — formation géologique dans la wilaya de Djanet, Algérie.",
+      "ar": "Tamrit — تكوين جيولوجي في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7981159722",
+        "url": "https://www.openstreetmap.org/node/7981159722",
+        "name": "Tamrit Rock City",
+        "lon": 9.6461116,
+        "lat": 24.6254808,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Tamrit",
+        "url": "https://www.terres-touareg.com/circuits/sefar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili plateau",
+      "why_visit": "Ancient Saharan cypresses survive between sandstone corridors near prehistoric rock shelters.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://www.terres-touareg.com/circuits/sefar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited multi-day circuit describes 4–5 walking hours per day and up to 800 m of elevation change. These are circuit figures."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Tassili plateau"
+  },
+  {
+    "id": "osm-n1159638056",
+    "name": "Tikoubaouine",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.8205695,
+    "longitude": 9.0908667,
+    "coordinate_source": "https://www.openstreetmap.org/node/1159638056",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Sandstone needles and arches make a natural sculpture garden where sandy tracks give way to short walks.",
+      "fr": "Tikoubaouine — formation géologique à Djanet, Algérie.",
+      "ar": "Tikoubaouine — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1159638056",
+        "url": "https://www.openstreetmap.org/node/1159638056",
+        "name": "Tikoubaouine",
+        "lon": 9.0908667,
+        "lat": 24.8205695,
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/djanet-wilaya/",
+        "name": "Tikoubaouine"
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Tikoubaouine",
+        "url": "https://www.terres-touareg.com/en/circuits/iherir-journey/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "Sandstone needles and arches make a natural sculpture garden where sandy tracks give way to short walks.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.terres-touareg.com/en/circuits/iherir-journey/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Canyon de Tikoubaouine.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Canyon_de_Tikoubaouine.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Canyon_de_Tikoubaouine.JPG/960px-Canyon_de_Tikoubaouine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Extraanis",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Canyon_de_Tikoubaouine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "da060f458b8d033a431ba3dd7c66f80e5acf9c98059ecc1a10f232b30137d982",
+      "width": 960,
+      "height": 739,
+      "path": "images/osm-n1159638056.jpg"
+    },
+    "image_path": "images/osm-n1159638056.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Canyon_de_Tikoubaouine.JPG/960px-Canyon_de_Tikoubaouine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "osm-n7640242700",
+    "name": "Akba Tafilalet",
+    "names": {
+      "ar": null,
+      "fr": "Akba Tafilalet",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.5973923,
+    "longitude": 9.6317749,
+    "coordinate_source": "https://www.openstreetmap.org/node/7640242700",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "The pass climbs through a steep canyon from the desert floor to the plateau, with views back towards Erg Admer.",
+      "fr": "Akba Tafilalet — paysage de montagne dans la wilaya de Djanet, Algérie.",
+      "ar": "Akba Tafilalet — منطقة جبلية في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7640242700",
+        "url": "https://www.openstreetmap.org/node/7640242700",
+        "name": "Akba Tafilalet",
+        "lon": 9.6317749,
+        "lat": 24.5973923,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Akba Tafilalet",
+        "url": "https://www.terres-touareg.com/circuits/sefar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili plateau",
+      "why_visit": "The pass climbs through a steep canyon from the desert floor to the plateau, with views back towards Erg Admer.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://www.terres-touareg.com/circuits/sefar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited multi-day circuit describes 4–5 walking hours per day and up to 800 m of elevation change. These are circuit figures."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Tassili plateau"
+  },
+  {
+    "id": "Q15229472",
+    "name": "Djebel Afao",
+    "names": {
+      "ar": "جبل أزاو",
+      "fr": "Djebel Afao",
+      "en": "Jebel Azao"
+    },
+    "aliases": [
+      "Adrar Afao"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.203427,
+    "longitude": 8.122673,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q15229472",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "Djebel Afao — paysage de montagne à Bordj El Haouas, Djanet, Algérie.",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q15229472",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A3%D8%B2%D8%A7%D9%88",
+      "en": "https://en.wikipedia.org/wiki/Jebel_Azao",
+      "fr": "https://fr.wikipedia.org/wiki/Adrar_Afao"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "2158",
+    "osm_tags": {
+      "natural": "peak",
+      "wikidata": "Q15229472",
+      "wikipedia": "ar:جبل أزاو"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q15229472",
+        "url": "https://www.wikidata.org/wiki/Q15229472",
+        "name": "Djebel Afao",
+        "lon": 8.122673,
+        "lat": 25.203427,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n5760249697",
+        "url": "https://www.openstreetmap.org/node/5760249697",
+        "name": "Adrar Afao",
+        "lon": 8.122848,
+        "lat": 25.203248,
+        "distance_m": 27
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q18210461",
+    "name": "Tadrart Rouge",
+    "names": {
+      "ar": "تادرارت الحمراء",
+      "fr": "Tadrart Rouge",
+      "en": "Tadrart Rouge"
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 23.6714,
+    "longitude": 10.8906,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q18210461",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "Red dunes, canyons and rock shelters span a multi-day desert circuit. This is a regional marker.",
+      "fr": "Massif montagneux dans le sud-est de l'Algérie",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q18210461",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AF%D8%B1%D8%A7%D8%B1%D8%AA_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1",
+      "en": "https://en.wikipedia.org/wiki/Tadrart_Rouge",
+      "fr": "https://fr.wikipedia.org/wiki/Tadrart_Rouge"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q18210461",
+        "url": "https://www.wikidata.org/wiki/Q18210461",
+        "name": "Tadrart Rouge",
+        "lon": 10.8906,
+        "lat": 23.6714,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Tadrart Rouge",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "Red dunes, canyons and rock shelters span a multi-day desert circuit. This is a regional marker.",
+      "effort_estimate": "variable",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Tadrart Rouge.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tadrart_Rouge.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tadrart_Rouge.jpg/330px-Tadrart_Rouge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Cap Djinet",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Tadrart_Rouge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "ac6fc59bd69c356a705bb0d528eaebc982f72671509a33d8d57985a4d19aa956",
+      "width": 330,
+      "height": 220,
+      "path": "images/Q18210461.jpg"
+    },
+    "image_path": "images/Q18210461.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tadrart_Rouge.jpg/330px-Tadrart_Rouge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "variable",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n5474276856",
+    "name": "Vallée d’Iherir",
+    "names": {
+      "ar": "إهرير",
+      "fr": "Vallée d’Iherir",
+      "en": null
+    },
+    "aliases": [
+      "Ihrir",
+      "إهرير ⵉⵀⵔⵉⵔ"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.396778,
+    "longitude": 8.4038957,
+    "coordinate_source": "https://www.openstreetmap.org/node/5474276856",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "oasis",
+    "category_labels": {
+      "en": "Oasis or palm grove",
+      "fr": "Oasis ou palmeraie",
+      "ar": "واحة أو بستان نخيل"
+    },
+    "description": {
+      "en": "Palm groves and pools lie between steep rock walls. The village marks the valley rather than a trail entrance.",
+      "fr": "Vallée d’Iherir — oasis ou palmeraie dans la wilaya de Djanet, Algérie.",
+      "ar": "إهرير — واحة أو بستان نخيل في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q13401531",
+      "wikipedia": "fr:Iherir"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5474276856",
+        "url": "https://www.openstreetmap.org/node/5474276856",
+        "name": "إهرير ⵉⵀⵔⵉⵔ",
+        "lon": 8.4038957,
+        "lat": 25.396778,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Vallée d’Iherir",
+        "url": "https://www.terres-touareg.com/en/circuits/iherir-journey/"
+      }
+    ],
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "Palm groves and pools lie between steep rock walls. The village marks the valley rather than a trail entrance.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.terres-touareg.com/en/circuits/iherir-journey/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:IherirVallee.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:IherirVallee.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/IherirVallee.jpg/960px-IherirVallee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Clemens Schmillen",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/IherirVallee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "76e0d8b04bbd899eda1910739dc7cbc8328ad37e6b8ef5cfdb13b32489ba56d8",
+      "width": 960,
+      "height": 755,
+      "path": "images/osm-n5474276856.jpg"
+    },
+    "image_path": "images/osm-n5474276856.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/IherirVallee.jpg/960px-IherirVallee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "osm-n7072488783",
+    "name": "Canyon d’Idaran",
+    "names": {
+      "ar": null,
+      "fr": "Canyon d’Idaran",
+      "en": null
+    },
+    "aliases": [
+      "Idaran"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.3695491,
+    "longitude": 8.4358558,
+    "coordinate_source": "https://www.openstreetmap.org/node/7072488783",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "valley",
+    "category_labels": {
+      "en": "Valley",
+      "fr": "Vallée",
+      "ar": "واد"
+    },
+    "description": {
+      "en": "Explore a narrow side valley near Iherir where flat stone shelves alternate with seasonal pools.",
+      "fr": "Canyon d’Idaran — vallée dans la wilaya de Djanet, Algérie.",
+      "ar": "Canyon d’Idaran — واد في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7072488783",
+        "url": "https://www.openstreetmap.org/node/7072488783",
+        "name": "Idaran",
+        "lon": 8.4358558,
+        "lat": 25.3695491,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Canyon d’Idaran",
+        "url": "https://grotte-ambassadeurs.com/lgda_iherir.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "Explore a narrow side valley near Iherir where flat stone shelves alternate with seasonal pools.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://grotte-ambassadeurs.com/lgda_iherir.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "osm-n5622534124",
+    "name": "Guelta d’Essendilène",
+    "names": {
+      "ar": "قلتة إسنديلن",
+      "fr": "Guelta d’Essendilène",
+      "en": "Guelta of Essendîlene"
+    },
+    "aliases": [
+      "Guelta d'Essendilène",
+      "Guelta of Essendîlene قلتة إسنديلن"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.9610124,
+    "longitude": 9.0097559,
+    "coordinate_source": "https://www.openstreetmap.org/node/5622534124",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "wetland",
+    "category_labels": {
+      "en": "Wetland",
+      "fr": "Zone humide",
+      "ar": "منطقة رطبة"
+    },
+    "description": {
+      "en": "A walk between canyon walls and oleanders ends at a sheltered desert pool. The level of the pool varies.",
+      "fr": "Guelta d’Essendilène — zone humide dans la wilaya de Djanet, Algérie.",
+      "ar": "قلتة إسنديلن — منطقة رطبة في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "spring"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5622534124",
+        "url": "https://www.openstreetmap.org/node/5622534124",
+        "name": "Guelta of Essendîlene قلتة إسنديلن",
+        "lon": 9.0097559,
+        "lat": 24.9610124,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Guelta d’Essendilène",
+        "url": "https://www.terres-touareg.com/en/circuits/iherir-journey/"
+      }
+    ],
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "A walk between canyon walls and oleanders ends at a sheltered desert pool. The level of the pool varies.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.terres-touareg.com/en/circuits/iherir-journey/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:ELGUELTA SENDILAN DJANET ALGERIE.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg/960px-ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ali.MESSAOUDI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0d/ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "90b116c5af372ddeff747841f932365edce34e2085d89724fd7dd7e94e188d8d",
+      "width": 960,
+      "height": 640,
+      "path": "images/osm-n5622534124.jpg"
+    },
+    "image_path": "images/osm-n5622534124.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg/960px-ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "osm-n7852977880",
+    "name": "Elephant petroglyph",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0657945,
+    "longitude": 10.88279,
+    "coordinate_source": "https://www.openstreetmap.org/node/7852977880",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Elephant petroglyph — archaeological site in Djanet, Algeria.",
+      "fr": "Elephant petroglyph — site archéologique à Djanet, Algérie.",
+      "ar": "Elephant petroglyph — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7852977880",
+        "url": "https://www.openstreetmap.org/node/7852977880",
+        "name": "Elephant petroglyph",
+        "lon": 10.88279,
+        "lat": 24.0657945,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7072439585",
+    "name": "Elephant petroglyphs",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0599568,
+    "longitude": 10.8327346,
+    "coordinate_source": "https://www.openstreetmap.org/node/7072439585",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Elephant petroglyphs — archaeological site in Djanet, Algeria.",
+      "fr": "Elephant petroglyphs — site archéologique à Djanet, Algérie.",
+      "ar": "Elephant petroglyphs — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7072439585",
+        "url": "https://www.openstreetmap.org/node/7072439585",
+        "name": "Elephant petroglyphs",
+        "lon": 10.8327346,
+        "lat": 24.0599568,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7104354883",
+    "name": "Giraffe petroglyphs of Tisseteka",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0731266,
+    "longitude": 10.8234439,
+    "coordinate_source": "https://www.openstreetmap.org/node/7104354883",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Giraffe petroglyphs of Tisseteka — archaeological site in Djanet, Algeria.",
+      "fr": "Giraffe petroglyphs of Tisseteka — site archéologique à Djanet, Algérie.",
+      "ar": "Giraffe petroglyphs of Tisseteka — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7104354883",
+        "url": "https://www.openstreetmap.org/node/7104354883",
+        "name": "Giraffe petroglyphs of Tisseteka",
+        "lon": 10.8234439,
+        "lat": 24.0731266,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n14370509801",
+    "name": "Giraffes Petroglyphs",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Giraffes Petroglyphs"
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.047948,
+    "longitude": 10.8354381,
+    "coordinate_source": "https://www.openstreetmap.org/node/14370509801",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Giraffes Petroglyphs — archaeological site in Djanet, Algeria.",
+      "fr": "Giraffes Petroglyphs — site archéologique à Djanet, Algérie.",
+      "ar": "Giraffes Petroglyphs — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n14370509801",
+        "url": "https://www.openstreetmap.org/node/14370509801",
+        "name": "Giraffes Petroglyphs",
+        "lon": 10.8354381,
+        "lat": 24.047948,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n316499810",
+    "name": "Ouan Atan Felsmalereien",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.2695267,
+    "longitude": 10.8518936,
+    "coordinate_source": "https://www.openstreetmap.org/node/316499810",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Ouan Atan Felsmalereien — archaeological site in Djanet, Algeria.",
+      "fr": "Ouan Atan Felsmalereien — site archéologique à Djanet, Algérie.",
+      "ar": "Ouan Atan Felsmalereien — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316499810",
+        "url": "https://www.openstreetmap.org/node/316499810",
+        "name": "Ouan Atan Felsmalereien",
+        "lon": 10.8518936,
+        "lat": 24.2695267,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n316501704",
+    "name": "Ouan Ekli petroglyphs",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0648806,
+    "longitude": 10.84968,
+    "coordinate_source": "https://www.openstreetmap.org/node/316501704",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Ouan Ekli petroglyphs — archaeological site in Djanet, Algeria.",
+      "fr": "Ouan Ekli petroglyphs — site archéologique à Djanet, Algérie.",
+      "ar": "Ouan Ekli petroglyphs — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316501704",
+        "url": "https://www.openstreetmap.org/node/316501704",
+        "name": "Ouan Ekli petroglyphs",
+        "lon": 10.84968,
+        "lat": 24.0648806,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n316499807",
+    "name": "Ouan Takanessit Felsmalereien",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.2347282,
+    "longitude": 10.8838871,
+    "coordinate_source": "https://www.openstreetmap.org/node/316499807",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Ouan Takanessit Felsmalereien — archaeological site in Djanet, Algeria.",
+      "fr": "Ouan Takanessit Felsmalereien — site archéologique à Djanet, Algérie.",
+      "ar": "Ouan Takanessit Felsmalereien — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site",
+      "description": "neolithic rock paintings"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316499807",
+        "url": "https://www.openstreetmap.org/node/316499807",
+        "name": "Ouan Takanessit Felsmalereien",
+        "lon": 10.8838871,
+        "lat": 24.2347282,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4407133091",
+    "name": "Peintures rupestres Tassili N' Ajjer",
+    "names": {
+      "ar": "اللوحات الصخرية طاسيلي ناجر",
+      "fr": "Peintures rupestres Tassili N' Ajjer",
+      "en": "Tassili N' Ajjer Rock Paintings"
+    },
+    "aliases": [
+      "اللوحات الصخرية طاسيلي ناجر"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.0286191,
+    "longitude": 8.5567661,
+    "coordinate_source": "https://www.openstreetmap.org/node/4407133091",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Tassili N' Ajjer Rock Paintings — archaeological site in Bordj El Haouas, Djanet, Algeria.",
+      "fr": "Peintures rupestres Tassili N' Ajjer — site archéologique à Bordj El Haouas, Djanet, Algérie.",
+      "ar": "اللوحات الصخرية طاسيلي ناجر — موقع أثري في برج الحواس، جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4407133091",
+        "url": "https://www.openstreetmap.org/node/4407133091",
+        "name": "اللوحات الصخرية طاسيلي ناجر",
+        "lon": 8.5567661,
+        "lat": 25.0286191,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n316499804",
+    "name": "Pétroglyphes de Oued Tikal",
+    "names": {
+      "ar": "النقوش الصخرية بوان تيكال",
+      "fr": "Pétroglyphes de Oued Tikal",
+      "en": null
+    },
+    "aliases": [
+      "النقوش الصخرية بوان تيكال"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.1336841,
+    "longitude": 10.9314218,
+    "coordinate_source": "https://www.openstreetmap.org/node/316499804",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Pétroglyphes de Oued Tikal — archaeological site in Djanet, Algeria.",
+      "fr": "Pétroglyphes de Oued Tikal — site archéologique à Djanet, Algérie.",
+      "ar": "النقوش الصخرية بوان تيكال — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316499804",
+        "url": "https://www.openstreetmap.org/node/316499804",
+        "name": "النقوش الصخرية بوان تيكال",
+        "lon": 10.9314218,
+        "lat": 24.1336841,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n316496845",
+    "name": "Tin Akahem (Felsmalereien)",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 23.8523635,
+    "longitude": 10.3749837,
+    "coordinate_source": "https://www.openstreetmap.org/node/316496845",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Tin Akahem (Felsmalereien) — archaeological site in Djanet, Algeria.",
+      "fr": "Tin Akahem (Felsmalereien) — site archéologique à Djanet, Algérie.",
+      "ar": "Tin Akahem (Felsmalereien) — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316496845",
+        "url": "https://www.openstreetmap.org/node/316496845",
+        "name": "Tin Akahem (Felsmalereien)",
+        "lon": 10.3749837,
+        "lat": 23.8523635,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n1229448271",
+    "name": "Dunes Noires",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0155206,
+    "longitude": 10.6893616,
+    "coordinate_source": "https://www.openstreetmap.org/node/1229448271",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "Dunes Noires — sand dunes in Djanet, Algeria.",
+      "fr": "Dunes Noires — dunes de sable à Djanet, Algérie.",
+      "ar": "Dunes Noires — كثبان رملية في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1229448271",
+        "url": "https://www.openstreetmap.org/node/1229448271",
+        "name": "Dunes Noires",
+        "lon": 10.6893616,
+        "lat": 24.0155206,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7077800636",
+    "name": "Dunes of Egedi In Djerane",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0238157,
+    "longitude": 11.0110934,
+    "coordinate_source": "https://www.openstreetmap.org/node/7077800636",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "Dunes of Egedi In Djerane — sand dunes in Djanet, Algeria.",
+      "fr": "Dunes of Egedi In Djerane — dunes de sable à Djanet, Algérie.",
+      "ar": "Dunes of Egedi In Djerane — كثبان رملية في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "description": "high dunes"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7077800636",
+        "url": "https://www.openstreetmap.org/node/7077800636",
+        "name": "Dunes of Egedi In Djerane",
+        "lon": 11.0110934,
+        "lat": 24.0238157,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7104626138",
+    "name": "Dunes of In Tehak North",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.1328173,
+    "longitude": 10.9655069,
+    "coordinate_source": "https://www.openstreetmap.org/node/7104626138",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "Dunes of In Tehak North — sand dunes in Djanet, Algeria.",
+      "fr": "Dunes of In Tehak North — dunes de sable à Djanet, Algérie.",
+      "ar": "Dunes of In Tehak North — كثبان رملية في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7104626138",
+        "url": "https://www.openstreetmap.org/node/7104626138",
+        "name": "Dunes of In Tehak North",
+        "lon": 10.9655069,
+        "lat": 24.1328173,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7184596510",
+    "name": "Dunes of In Tehak South",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0871512,
+    "longitude": 10.9992449,
+    "coordinate_source": "https://www.openstreetmap.org/node/7184596510",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "Dunes of In Tehak South — sand dunes in Djanet, Algeria.",
+      "fr": "Dunes of In Tehak South — dunes de sable à Djanet, Algérie.",
+      "ar": "Dunes of In Tehak South — كثبان رملية في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7184596510",
+        "url": "https://www.openstreetmap.org/node/7184596510",
+        "name": "Dunes of In Tehak South",
+        "lon": 10.9992449,
+        "lat": 24.0871512,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n316499802",
+    "name": "Dunes of Ouan Zaouatan",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.1110339,
+    "longitude": 10.9538904,
+    "coordinate_source": "https://www.openstreetmap.org/node/316499802",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "Dunes of Ouan Zaouatan — sand dunes in Djanet, Algeria.",
+      "fr": "Dunes of Ouan Zaouatan — dunes de sable à Djanet, Algérie.",
+      "ar": "Dunes of Ouan Zaouatan — كثبان رملية في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316499802",
+        "url": "https://www.openstreetmap.org/node/316499802",
+        "name": "Dunes of Ouan Zaouatan",
+        "lon": 10.9538904,
+        "lat": 24.1110339,
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n7184580413",
+        "url": "https://www.openstreetmap.org/node/7184580413",
+        "name": "Dunes of Ouan Zaouatan",
+        "lon": 10.9467897,
+        "lat": 24.1162324,
+        "distance_m": 924
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n1159638161",
+    "name": "Erg Admer",
+    "names": {
+      "ar": "عرق آدمر",
+      "fr": "Erg Admer",
+      "en": "Erg Admer"
+    },
+    "aliases": [
+      "عرق آدمر"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.5324291,
+    "longitude": 9.2382213,
+    "coordinate_source": "https://www.openstreetmap.org/node/1159638161",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "Erg Admer — sand dunes in Djanet, Algeria.",
+      "fr": "Erg Admer — dunes de sable à Djanet, Algérie.",
+      "ar": "عرق آدمر — كثبان رملية في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1159638161",
+        "url": "https://www.openstreetmap.org/node/1159638161",
+        "name": "عرق آدمر",
+        "lon": 9.2382213,
+        "lat": 24.5324291,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w503806002",
+    "name": "Fort Charlet",
+    "names": {
+      "ar": "قلعة جانت",
+      "fr": "Fort Charlet",
+      "en": null
+    },
+    "aliases": [
+      "قلعة جانت Fort Charlet"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.551325,
+    "longitude": 9.48388,
+    "coordinate_source": "https://www.openstreetmap.org/way/503806002",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort Charlet — fortification in Djanet, Algeria.",
+      "fr": "Fort Charlet — fortification à Djanet, Algérie.",
+      "ar": "قلعة جانت — حصن في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w503806002",
+        "url": "https://www.openstreetmap.org/way/503806002",
+        "name": "قلعة جانت Fort Charlet",
+        "lon": 9.48388,
+        "lat": 24.551325,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7104493594",
+    "name": "Arc Bouhadian",
+    "names": {
+      "ar": "قوس أبو هديان",
+      "fr": "Arc Bouhadian",
+      "en": "Bouhadian Arch"
+    },
+    "aliases": [
+      "قوس أبو هديان"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.1651653,
+    "longitude": 10.8769788,
+    "coordinate_source": "https://www.openstreetmap.org/node/7104493594",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Bouhadian Arch — geological feature in Djanet, Algeria.",
+      "fr": "Arc Bouhadian — formation géologique à Djanet, Algérie.",
+      "ar": "قوس أبو هديان — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "natural": "arch"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7104493594",
+        "url": "https://www.openstreetmap.org/node/7104493594",
+        "name": "قوس أبو هديان",
+        "lon": 10.8769788,
+        "lat": 24.1651653,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7074484033",
+    "name": "Canyon of Tilelouene",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.8021611,
+    "longitude": 9.1617266,
+    "coordinate_source": "https://www.openstreetmap.org/node/7074484033",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Canyon of Tilelouene — geological feature in Djanet, Algeria.",
+      "fr": "Canyon of Tilelouene — formation géologique à Djanet, Algérie.",
+      "ar": "Canyon of Tilelouene — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7074484033",
+        "url": "https://www.openstreetmap.org/node/7074484033",
+        "name": "Canyon of Tilelouene",
+        "lon": 9.1617266,
+        "lat": 24.8021611,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7077811016",
+    "name": "Giant Arch",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 23.9769916,
+    "longitude": 10.9226232,
+    "coordinate_source": "https://www.openstreetmap.org/node/7077811016",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Giant Arch — geological feature in Djanet, Algeria.",
+      "fr": "Giant Arch — formation géologique à Djanet, Algérie.",
+      "ar": "Giant Arch — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7077811016",
+        "url": "https://www.openstreetmap.org/node/7077811016",
+        "name": "Giant Arch",
+        "lon": 10.9226232,
+        "lat": 23.9769916,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n6833155289",
+    "name": "In Tehak Arch",
+    "names": {
+      "ar": "قوس عين تهاك",
+      "fr": "In Tehak Arch",
+      "en": "In Tehak Arch"
+    },
+    "aliases": [
+      "قوس عين تهاك"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.159945,
+    "longitude": 10.9081337,
+    "coordinate_source": "https://www.openstreetmap.org/node/6833155289",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "In Tehak Arch — geological feature in Djanet, Algeria.",
+      "fr": "In Tehak Arch — formation géologique à Djanet, Algérie.",
+      "ar": "قوس عين تهاك — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "natural": "arch"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n6833155289",
+        "url": "https://www.openstreetmap.org/node/6833155289",
+        "name": "قوس عين تهاك",
+        "lon": 10.9081337,
+        "lat": 24.159945,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7104424675",
+    "name": "Keyhole Arch",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0237527,
+    "longitude": 10.9011932,
+    "coordinate_source": "https://www.openstreetmap.org/node/7104424675",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Keyhole Arch — geological feature in Djanet, Algeria.",
+      "fr": "Keyhole Arch — formation géologique à Djanet, Algérie.",
+      "ar": "Keyhole Arch — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7104424675",
+        "url": "https://www.openstreetmap.org/node/7104424675",
+        "name": "Keyhole Arch",
+        "lon": 10.9011932,
+        "lat": 24.0237527,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7072277641",
+    "name": "Oued el Berdj Arch",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 23.9939565,
+    "longitude": 10.9429835,
+    "coordinate_source": "https://www.openstreetmap.org/node/7072277641",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Oued el Berdj Arch — geological feature in Djanet, Algeria.",
+      "fr": "Oued el Berdj Arch — formation géologique à Djanet, Algérie.",
+      "ar": "Oued el Berdj Arch — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "description": "natural arch"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7072277641",
+        "url": "https://www.openstreetmap.org/node/7072277641",
+        "name": "Oued el Berdj Arch",
+        "lon": 10.9429835,
+        "lat": 23.9939565,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7072511264",
+    "name": "Ksar d’Aghram",
+    "names": {
+      "ar": "قصر أغرام",
+      "fr": "Ksar d’Aghram",
+      "en": "Ksar of Aghram"
+    },
+    "aliases": [
+      "Ksar of Aghram",
+      "Ksar of Aghram قصر أغرام"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.4251607,
+    "longitude": 8.4305104,
+    "coordinate_source": "https://www.openstreetmap.org/node/7072511264",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "ksar",
+    "category_labels": {
+      "en": "Historic settlement",
+      "fr": "Habitat historique",
+      "ar": "تجمع عمراني تاريخي"
+    },
+    "description": {
+      "en": "Ksar of Aghram — historic settlement in Bordj El Haouas, Djanet, Algeria.",
+      "fr": "Ksar d’Aghram — habitat historique à Bordj El Haouas, Djanet, Algérie.",
+      "ar": "قصر أغرام — تجمع عمراني تاريخي في برج الحواس، جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7072511264",
+        "url": "https://www.openstreetmap.org/node/7072511264",
+        "name": "Ksar of Aghram قصر أغرام",
+        "lon": 8.4305104,
+        "lat": 25.4251607,
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w768736202",
+        "url": "https://www.openstreetmap.org/way/768736202",
+        "name": "Ksar of Aghram",
+        "lon": 8.4304776,
+        "lat": 25.4251513,
+        "distance_m": 3
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4529065143",
+    "name": "Musée et direction du Parc culturel du Tassili",
+    "names": {
+      "ar": "متحف والتسجيل الطاسيلي",
+      "fr": "Musée et direction du Parc culturel du Tassili",
+      "en": "Tassili Museum & Registration"
+    },
+    "aliases": [
+      "متحف والتسجيل الطاسيلي"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.554138,
+    "longitude": 9.4862973,
+    "coordinate_source": "https://www.openstreetmap.org/node/4529065143",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Tassili Museum & Registration — museum in Djanet, Algeria.",
+      "fr": "Musée et direction du Parc culturel du Tassili — musée à Djanet, Algérie.",
+      "ar": "متحف والتسجيل الطاسيلي — متحف في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4529065143",
+        "url": "https://www.openstreetmap.org/node/4529065143",
+        "name": "متحف والتسجيل الطاسيلي",
+        "lon": 9.4862973,
+        "lat": 24.554138,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1462253398",
+    "name": "Musée Tassili",
+    "names": {
+      "ar": "متحف الطاسيلي",
+      "fr": "Musée Tassili",
+      "en": null
+    },
+    "aliases": [
+      "متحف الطاسيلي Musée Tassili"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.5543809,
+    "longitude": 9.4860629,
+    "coordinate_source": "https://www.openstreetmap.org/way/1462253398",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée Tassili — museum in Djanet, Algeria.",
+      "fr": "Musée Tassili — musée à Djanet, Algérie.",
+      "ar": "متحف الطاسيلي — متحف في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1462253398",
+        "url": "https://www.openstreetmap.org/way/1462253398",
+        "name": "متحف الطاسيلي Musée Tassili",
+        "lon": 9.4860629,
+        "lat": 24.5543809,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q14629434",
+    "name": "Parc culturel du Tassili",
+    "names": {
+      "ar": "الحظيرة الثقافية طاسيلي ناجر",
+      "fr": "Parc culturel du Tassili",
+      "en": "Tassili Cultural Park"
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.974,
+    "longitude": 9.012,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q14629434",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "nature_reserve",
+    "category_labels": {
+      "en": "Protected landscape",
+      "fr": "Espace protégé",
+      "ar": "منطقة محمية"
+    },
+    "description": {
+      "en": "Algerian national park, located near Djanet",
+      "fr": "parc national algérien, situé près de la ville de Djanet",
+      "ar": "حظيرة بالجزائر مصنفة كموقع تراث عالمي"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q14629434",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B8%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A%D8%A9_%D8%B7%D8%A7%D8%B3%D9%8A%D9%84%D9%8A_%D9%86%D8%A7%D8%AC%D8%B1",
+      "fr": "https://fr.wikipedia.org/wiki/Parc_culturel_du_Tassili"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q14629434",
+        "url": "https://www.wikidata.org/wiki/Q14629434",
+        "name": "Parc culturel du Tassili",
+        "lon": 9.012,
+        "lat": 24.974,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Sunrise Djanet.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunrise_Djanet.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Sunrise_Djanet.jpg/960px-Sunrise_Djanet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Chettouh Nabil",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Sunrise_Djanet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "79c2019e8198c407d5e8e5f225c73fe0ea853172e7944c69f5488793a0df4f45",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q14629434.jpg"
+    },
+    "image_path": "images/Q14629434.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Sunrise_Djanet.jpg/960px-Sunrise_Djanet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7640068485",
+    "name": "Place de la mosquée",
+    "names": {
+      "ar": null,
+      "fr": "Place de la mosquée",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.6632694,
+    "longitude": 9.7354275,
+    "coordinate_source": "https://www.openstreetmap.org/node/7640068485",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Place de la mosquée — religious heritage in Djanet, Algeria.",
+      "fr": "Place de la mosquée — patrimoine religieux à Djanet, Algérie.",
+      "ar": "Place de la mosquée — معلم ديني في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7640068485",
+        "url": "https://www.openstreetmap.org/node/7640068485",
+        "name": "Place de la mosquée",
+        "lon": 9.7354275,
+        "lat": 24.6632694,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n1158934035",
+    "name": "Idaran Viewpoint",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.3742424,
+    "longitude": 8.4328597,
+    "coordinate_source": "https://www.openstreetmap.org/node/1158934035",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "viewpoint",
+    "category_labels": {
+      "en": "Viewpoint",
+      "fr": "Point de vue",
+      "ar": "نقطة إطلالة"
+    },
+    "description": {
+      "en": "Idaran Viewpoint — viewpoint in Bordj El Haouas, Djanet, Algeria.",
+      "fr": "Idaran Viewpoint — point de vue à Bordj El Haouas, Djanet, Algérie.",
+      "ar": "Idaran Viewpoint — نقطة إطلالة في برج الحواس، جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "photography"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 20,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1158934035",
+        "url": "https://www.openstreetmap.org/node/1158934035",
+        "name": "Idaran Viewpoint",
+        "lon": 8.4328597,
+        "lat": 25.3742424,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 5,
+      "other_family_count": 4,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

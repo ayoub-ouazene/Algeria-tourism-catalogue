@@ -1,0 +1,232 @@
+[
+  {
+    "id": "Q1898305",
+    "name": "Atlas saharien",
+    "names": {
+      "ar": "الأطلس الصحراوي",
+      "fr": "Atlas saharien",
+      "en": "Saharan Atlas"
+    },
+    "aliases": [],
+    "wilaya_code": "59",
+    "wilaya": "Aflou",
+    "wilaya_ar": "آفلو",
+    "legacy_wilaya_code": "03",
+    "commune": "Sebgag",
+    "commune_ar": "سبقاق",
+    "latitude": 34.0,
+    "longitude": 2.0,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1898305",
+    "wilaya_osm_relation": 20442307,
+    "commune_osm_relation": 6546029,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountains in Algeria",
+      "fr": "chaîne de montagnes en Algérie",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1898305",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3_%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "en": "https://en.wikipedia.org/wiki/Saharan_Atlas",
+      "fr": "https://fr.wikipedia.org/wiki/Atlas_saharien"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1898305",
+        "url": "https://www.wikidata.org/wiki/Q1898305",
+        "name": "Atlas saharien",
+        "lon": 2.0,
+        "lat": 34.0,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q15179857",
+    "name": "djebel Amour",
+    "names": {
+      "ar": "جبال العمور",
+      "fr": "djebel Amour",
+      "en": "Amour Range"
+    },
+    "aliases": [],
+    "wilaya_code": "59",
+    "wilaya": "Aflou",
+    "wilaya_ar": "آفلو",
+    "legacy_wilaya_code": "03",
+    "commune": "Sebgag",
+    "commune_ar": "سبقاق",
+    "latitude": 34.0,
+    "longitude": 2.0,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q15179857",
+    "wilaya_osm_relation": 20442307,
+    "commune_osm_relation": 6546029,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain range in Algeria",
+      "fr": "chaîne montagneuse d'Algérie",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q15179857",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%B9%D9%85%D9%88%D8%B1",
+      "en": "https://en.wikipedia.org/wiki/Amour_Range",
+      "fr": "https://fr.wikipedia.org/wiki/Djebel_Amour"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q15179857",
+        "url": "https://www.wikidata.org/wiki/Q15179857",
+        "name": "djebel Amour",
+        "lon": 2.0,
+        "lat": 34.0,
+        "types": [
+          "Q46831",
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Aïn safsafa.21.site.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:A%C3%AFn_safsafa.21.site.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/A%C3%AFn_safsafa.21.site.jpg/330px-A%C3%AFn_safsafa.21.site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Michel-georges bernard",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/A%C3%AFn_safsafa.21.site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "af1f57d011b9723e07ad53bcbb8af315e1234baa285ae613b5b29137d21bde47",
+      "width": 330,
+      "height": 222,
+      "path": "images/Q15179857.jpg"
+    },
+    "image_path": "images/Q15179857.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/A%C3%AFn_safsafa.21.site.jpg/330px-A%C3%AFn_safsafa.21.site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

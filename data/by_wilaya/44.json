@@ -1,0 +1,809 @@
+[
+  {
+    "id": "Q2423720",
+    "name": "mont Zaccar",
+    "names": {
+      "ar": "جبل زكار",
+      "fr": "mont Zaccar",
+      "en": "Mont Zaccar"
+    },
+    "aliases": [
+      "Mont Zaccar"
+    ],
+    "wilaya_code": "44",
+    "wilaya": "Aïn Defla",
+    "wilaya_ar": "عين الدفلى",
+    "legacy_wilaya_code": "44",
+    "commune": "Miliana",
+    "commune_ar": "مليانة",
+    "latitude": 36.3312,
+    "longitude": 2.21334,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2423720",
+    "wilaya_osm_relation": 1283678,
+    "commune_osm_relation": 2783389,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "mont Zaccar — paysage de montagne à Miliana, Aïn Defla, Algérie.",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q2423720",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B2%D9%83%D8%A7%D8%B1",
+      "fr": "https://fr.wikipedia.org/wiki/Mont_Zaccar"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "1585",
+    "osm_tags": {
+      "natural": "peak",
+      "wikidata": "Q2423720",
+      "wikipedia": "fr:Mont Zaccar"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2423720",
+        "url": "https://www.wikidata.org/wiki/Q2423720",
+        "name": "mont Zaccar",
+        "lon": 2.21334,
+        "lat": 36.3312,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n10914958225",
+        "url": "https://www.openstreetmap.org/node/10914958225",
+        "name": "Mont Zaccar",
+        "lon": 2.2133743,
+        "lat": 36.331086,
+        "distance_m": 13
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/ain-defla-wilaya/",
+        "name": "Mont Zaccar"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Mont Zaccar.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Mont_Zaccar.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mont_Zaccar.JPG/960px-Mont_Zaccar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Waran18",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Mont_Zaccar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "c702ddb05c1d8d2846b924ebb897ca2fccdc6f468e670fbae4201026bc9a691c",
+      "width": 960,
+      "height": 540,
+      "path": "images/Q2423720.jpg"
+    },
+    "image_path": "images/Q2423720.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mont_Zaccar.JPG/960px-Mont_Zaccar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q131348582",
+    "name": "Gargara (Aïn Defla)",
+    "names": {
+      "ar": "آثار قرقرة",
+      "fr": "Gargara (Aïn Defla)",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "44",
+    "wilaya": "Aïn Defla",
+    "wilaya_ar": "عين الدفلى",
+    "legacy_wilaya_code": "44",
+    "commune": "El Amra",
+    "commune_ar": "العامرة",
+    "latitude": 36.3049,
+    "longitude": 1.8471,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q131348582",
+    "wilaya_osm_relation": 1283678,
+    "commune_osm_relation": 2755387,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Gargara (Aïn Defla) — archaeological site in El Amra, Aïn Defla, Algeria.",
+      "fr": "site archéologique en Algérie",
+      "ar": "موقع أثري في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q131348582",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D9%82%D8%B1%D8%A9_(%D9%85%D9%88%D9%82%D8%B9_%D8%A3%D8%AB%D8%B1%D9%8A)",
+      "fr": "https://fr.wikipedia.org/wiki/Site_Gargara"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q131348582",
+        "url": "https://www.wikidata.org/wiki/Q131348582",
+        "name": "Gargara (Aïn Defla)",
+        "lon": 1.8471,
+        "lat": 36.3049,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q1478180",
+    "name": "Atlas tellien",
+    "names": {
+      "ar": "الأطلس التلي",
+      "fr": "Atlas tellien",
+      "en": "Tell Atlas"
+    },
+    "aliases": [],
+    "wilaya_code": "44",
+    "wilaya": "Aïn Defla",
+    "wilaya_ar": "عين الدفلى",
+    "legacy_wilaya_code": "44",
+    "commune": "El Hassania",
+    "commune_ar": "الحسنية",
+    "latitude": 36.0,
+    "longitude": 2.0,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1478180",
+    "wilaya_osm_relation": 1283678,
+    "commune_osm_relation": 2740818,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain range",
+      "fr": "chaîne de montagnes d'Afrique du Nord",
+      "ar": "سلسلة جبلية"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1478180",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3_%D8%A7%D9%84%D8%AA%D9%84%D9%8A",
+      "en": "https://en.wikipedia.org/wiki/Tell_Atlas",
+      "fr": "https://fr.wikipedia.org/wiki/Atlas_tellien"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1478180",
+        "url": "https://www.wikidata.org/wiki/Q1478180",
+        "name": "Atlas tellien",
+        "lon": 2.0,
+        "lat": 36.0,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Haizeryel.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Haizeryel.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Haizeryel.JPG/960px-Haizeryel.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Haizeryel.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "4daa04580b410b04305ba3898c50951d04f2d257c56b31ad69f1b42620e4fd6d",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q1478180.jpg"
+    },
+    "image_path": "images/Q1478180.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Haizeryel.JPG/960px-Haizeryel.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3011989",
+    "name": "Dahra",
+    "names": {
+      "ar": "جبال الظهرة",
+      "fr": "Dahra",
+      "en": "Dahra Range"
+    },
+    "aliases": [],
+    "wilaya_code": "44",
+    "wilaya": "Aïn Defla",
+    "wilaya_ar": "عين الدفلى",
+    "legacy_wilaya_code": "44",
+    "commune": "Tacheta Zoughagha",
+    "commune_ar": "تاشتة زقاغة",
+    "latitude": 36.4,
+    "longitude": 1.6833333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3011989",
+    "wilaya_osm_relation": 1283678,
+    "commune_osm_relation": 2752239,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "région montagneuse du nord de l'Algérie",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3011989",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%B8%D9%87%D8%B1%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Dahra_Range",
+      "fr": "https://fr.wikipedia.org/wiki/Dahra_(massif)"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3011989",
+        "url": "https://www.wikidata.org/wiki/Q3011989",
+        "name": "Dahra",
+        "lon": 1.6833333,
+        "lat": 36.4,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Cap Ténès.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Cap_T%C3%A9n%C3%A8s.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cap_T%C3%A9n%C3%A8s.JPG/960px-Cap_T%C3%A9n%C3%A8s.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Cap_T%C3%A9n%C3%A8s.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "af93dfdf09fe0aee73d4974f0962b74445e0387d65ed444c2e2bead0af67290e",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q3011989.jpg"
+    },
+    "image_path": "images/Q3011989.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cap_T%C3%A9n%C3%A8s.JPG/960px-Cap_T%C3%A9n%C3%A8s.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3032853",
+    "name": "djebel Tsili",
+    "names": {
+      "ar": "تسيلي",
+      "fr": "djebel Tsili",
+      "en": "Djebel Tsili"
+    },
+    "aliases": [],
+    "wilaya_code": "44",
+    "wilaya": "Aïn Defla",
+    "wilaya_ar": "عين الدفلى",
+    "legacy_wilaya_code": "44",
+    "commune": "El Amra",
+    "commune_ar": "العامرة",
+    "latitude": 36.3352,
+    "longitude": 1.84144,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3032853",
+    "wilaya_osm_relation": 1283678,
+    "commune_osm_relation": 2755387,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "djebel Tsili — paysage de montagne à El Amra, Aïn Defla, Algérie.",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q3032853",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B3%D9%8A%D9%84%D9%8A",
+      "fr": "https://fr.wikipedia.org/wiki/Djebel_Tsili"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3032853",
+        "url": "https://www.wikidata.org/wiki/Q3032853",
+        "name": "djebel Tsili",
+        "lon": 1.84144,
+        "lat": 36.3352,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:El Amra et Djebel Tsili (Algérie).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:El_Amra_et_Djebel_Tsili_(Alg%C3%A9rie).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/El_Amra_et_Djebel_Tsili_%28Alg%C3%A9rie%29.jpg/960px-El_Amra_et_Djebel_Tsili_%28Alg%C3%A9rie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Brahim foussali",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/El_Amra_et_Djebel_Tsili_%28Alg%C3%A9rie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "fb2bde57c785f1b2b882cfc4491099ebf6603d7cc54973e2e0acbe3e4299f777",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q3032853.jpg"
+    },
+    "image_path": "images/Q3032853.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/El_Amra_et_Djebel_Tsili_%28Alg%C3%A9rie%29.jpg/960px-El_Amra_et_Djebel_Tsili_%28Alg%C3%A9rie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w245387863",
+    "name": "Musée Emir Abdelkader",
+    "names": {
+      "ar": "متحف الأمير عبد القادر",
+      "fr": "Musée Emir Abdelkader",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "44",
+    "wilaya": "Aïn Defla",
+    "wilaya_ar": "عين الدفلى",
+    "legacy_wilaya_code": "44",
+    "commune": "Miliana",
+    "commune_ar": "مليانة",
+    "latitude": 36.3043801,
+    "longitude": 2.2266513,
+    "coordinate_source": "https://www.openstreetmap.org/way/245387863",
+    "wilaya_osm_relation": 1283678,
+    "commune_osm_relation": 2783389,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée Emir Abdelkader — museum in Miliana, Aïn Defla, Algeria.",
+      "fr": "Musée Emir Abdelkader — musée à Miliana, Aïn Defla, Algérie.",
+      "ar": "متحف الأمير عبد القادر — متحف في مليانة، عين الدفلى، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": "8:30-12:00,13:00-16:00",
+    "fee": "yes",
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w245387863",
+        "url": "https://www.openstreetmap.org/way/245387863",
+        "name": "Musée Emir Abdelkader",
+        "lon": 2.2266513,
+        "lat": 36.3043801,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n10897194593",
+    "name": "Cascade de Dhahra Arib",
+    "names": {
+      "ar": null,
+      "fr": "Cascade de Dhahra Arib",
+      "en": null
+    },
+    "aliases": [
+      "Dhahra WaterfallArib CASCADE شلال الظهرة عريب"
+    ],
+    "wilaya_code": "44",
+    "wilaya": "Aïn Defla",
+    "wilaya_ar": "عين الدفلى",
+    "legacy_wilaya_code": "44",
+    "commune": "Arib",
+    "commune_ar": "عريب",
+    "latitude": 36.4348138,
+    "longitude": 2.1246421,
+    "coordinate_source": "https://www.openstreetmap.org/node/10897194593",
+    "wilaya_osm_relation": 1283678,
+    "commune_osm_relation": 2781482,
+    "category": "waterfall",
+    "category_labels": {
+      "en": "Waterfall",
+      "fr": "Cascade",
+      "ar": "شلال"
+    },
+    "description": {
+      "en": "Cascade de Dhahra Arib — waterfall in Arib, Aïn Defla, Algeria.",
+      "fr": "Cascade de Dhahra Arib — cascade à Arib, Aïn Defla, Algérie.",
+      "ar": "Dhahra WaterfallArib CASCADE شلال الظهرة عريب — شلال في عريب، عين الدفلى، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "waterway": "waterfall"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n10897194593",
+        "url": "https://www.openstreetmap.org/node/10897194593",
+        "name": "Dhahra WaterfallArib CASCADE شلال الظهرة عريب",
+        "lon": 2.1246421,
+        "lat": 36.4348138,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 4,
+      "other_family_count": 2,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

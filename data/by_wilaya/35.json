@@ -1,0 +1,2678 @@
+[
+  {
+    "id": "Q125496468",
+    "name": "Marsa al-Djaje",
+    "names": {
+      "ar": "مرسى الدجاج",
+      "fr": "Marsa al-Djaje",
+      "en": "Marsa al-Djaje"
+    },
+    "aliases": [
+      "Marsa al Dejjaj مرسى الدجاج"
+    ],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Zemmouri",
+    "commune_ar": "زموري",
+    "latitude": 36.8002658,
+    "longitude": 3.5651722,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q125496468",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 1457972,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Old city in Algeria",
+      "fr": "ancienne ville en Algérie",
+      "ar": "مدينة قديمة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q125496468",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%A7%D9%84%D8%AF%D8%AC%D8%A7%D8%AC",
+      "en": "https://en.wikipedia.org/wiki/Marsa_al-Dajaj",
+      "fr": "https://fr.wikipedia.org/wiki/Marsa_al-Dajaj"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q125496468",
+        "url": "https://www.wikidata.org/wiki/Q125496468",
+        "name": "Marsa al-Djaje",
+        "lon": 3.5651722,
+        "lat": 36.8002658,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w1376564101",
+        "url": "https://www.openstreetmap.org/way/1376564101",
+        "name": "Marsa al Dejjaj مرسى الدجاج",
+        "lon": 3.5665313,
+        "lat": 36.7994555,
+        "distance_m": 151
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q133374157",
+    "name": "jardin de la Victoire",
+    "names": {
+      "ar": "حديقة النصر",
+      "fr": "jardin de la Victoire",
+      "en": "Victory Garden"
+    },
+    "aliases": [
+      "Jardin de la Victoire (ennasser)"
+    ],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Boumerdès",
+    "commune_ar": "بومرداس",
+    "latitude": 36.7659344,
+    "longitude": 3.4602347,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q133374157",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272680,
+    "category": "garden",
+    "category_labels": {
+      "en": "Garden",
+      "fr": "Jardin",
+      "ar": "حديقة"
+    },
+    "description": {
+      "en": "garden in Boumerdès, Algeria",
+      "fr": "jardin à Boumerdès en Algérie",
+      "ar": "حديقة في مدينة بومرداس بالجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q133374157",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "leisure": "park",
+      "wikidata": "Q133374157"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q133374157",
+        "url": "https://www.wikidata.org/wiki/Q133374157",
+        "name": "jardin de la Victoire",
+        "lon": 3.4602347,
+        "lat": 36.7659344,
+        "types": [
+          "Q1107656"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w439279436",
+        "url": "https://www.openstreetmap.org/way/439279436",
+        "name": "Jardin de la Victoire (ennasser)",
+        "lon": 3.4599581,
+        "lat": 36.7660762,
+        "distance_m": 29
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 6,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Jardin Boumerdes.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jardin_Boumerdes.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Jardin_Boumerdes.jpg/960px-Jardin_Boumerdes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Youss_DZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Jardin_Boumerdes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "b4e48fb9b89b29ec9e3461503480515262ba8c17038f726ba99acee3d25b5620",
+      "width": 960,
+      "height": 541,
+      "path": "images/Q133374157.jpg"
+    },
+    "image_path": "images/Q133374157.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Jardin_Boumerdes.jpg/960px-Jardin_Boumerdes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23013082",
+    "name": "phare du Cap Bengut",
+    "names": {
+      "ar": "منارة رأس بنقوت",
+      "fr": "phare du Cap Bengut",
+      "en": "Cap Bengut Lighthouse"
+    },
+    "aliases": [
+      "Cap Benngut Lighthouse",
+      "Phare cap Bengut"
+    ],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Dellys",
+    "commune_ar": "دلس",
+    "latitude": 36.92194,
+    "longitude": 3.89278,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23013082",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4274775,
+    "category": "lighthouse",
+    "category_labels": {
+      "en": "Lighthouse",
+      "fr": "Phare",
+      "ar": "منارة بحرية"
+    },
+    "description": {
+      "en": "lighthouses in Algeria",
+      "fr": "phare en Algérie",
+      "ar": "منارة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q23013082",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%B1%D8%A3%D8%B3_%D8%A8%D9%86_%D8%BA%D9%88%D8%AA",
+      "fr": "https://fr.wikipedia.org/wiki/Phare_de_Cap_Bengut"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23013082",
+        "url": "https://www.wikidata.org/wiki/Q23013082",
+        "name": "phare du Cap Bengut",
+        "lon": 3.89278,
+        "lat": 36.92194,
+        "types": [
+          "Q39715"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n2322135465",
+        "url": "https://www.openstreetmap.org/node/2322135465",
+        "name": "Phare cap Bengut",
+        "lon": 3.8932857,
+        "lat": 36.9222718,
+        "distance_m": 58
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-9853768",
+        "url": "https://www.geonames.org/9853768",
+        "name": "Cap Benngut Lighthouse",
+        "lon": 3.8927,
+        "lat": 36.92224,
+        "code": "LTHSE",
+        "distance_m": 34
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 2,
+      "other_family_count": 24,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Bengut 2.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Bengut_2.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Bengut_2.JPG/960px-Bengut_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Bengut_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "c33871f9c1ca8aca440a8ef5659f3b7d79394b8fbaf21a881c5bdfb897ada10e",
+      "width": 960,
+      "height": 1280,
+      "path": "images/Q23013082.jpg"
+    },
+    "image_path": "images/Q23013082.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Bengut_2.JPG/960px-Bengut_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w431901868",
+    "name": "Corso Beach",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Corso",
+    "commune_ar": "قورصو",
+    "latitude": 36.7683515,
+    "longitude": 3.438134,
+    "coordinate_source": "https://www.openstreetmap.org/way/431901868",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272665,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Corso Beach — beach in Corso, Boumerdès, Algeria.",
+      "fr": "Corso Beach — plage à Corso, Boumerdès, Algérie.",
+      "ar": "Corso Beach — شاطئ في قورصو، بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w431901868",
+        "url": "https://www.openstreetmap.org/way/431901868",
+        "name": "Corso Beach",
+        "lon": 3.438134,
+        "lat": 36.7683515,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5870990875",
+    "name": "Oulad bounwa plage familiale",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Sidi Daoud",
+    "commune_ar": "سيدي داود",
+    "latitude": 36.9066008,
+    "longitude": 3.8317809,
+    "coordinate_source": "https://www.openstreetmap.org/node/5870990875",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4274575,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Oulad bounwa plage familiale — beach in Sidi Daoud, Boumerdès, Algeria.",
+      "fr": "Oulad bounwa plage familiale — plage à Sidi Daoud, Boumerdès, Algérie.",
+      "ar": "Oulad bounwa plage familiale — شاطئ في سيدي داود، بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5870990875",
+        "url": "https://www.openstreetmap.org/node/5870990875",
+        "name": "Oulad bounwa plage familiale",
+        "lon": 3.8317809,
+        "lat": 36.9066008,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5873930456",
+    "name": "Plage AIN SANIA",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Sidi Daoud",
+    "commune_ar": "سيدي داود",
+    "latitude": 36.8983853,
+    "longitude": 3.7877574,
+    "coordinate_source": "https://www.openstreetmap.org/node/5873930456",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4274575,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage AIN SANIA — beach in Sidi Daoud, Boumerdès, Algeria.",
+      "fr": "Plage AIN SANIA — plage à Sidi Daoud, Boumerdès, Algérie.",
+      "ar": "Plage AIN SANIA — شاطئ في سيدي داود، بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5873930456",
+        "url": "https://www.openstreetmap.org/node/5873930456",
+        "name": "Plage AIN SANIA",
+        "lon": 3.7877574,
+        "lat": 36.8983853,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5873932005",
+    "name": "Plage Ala",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Sidi Daoud",
+    "commune_ar": "سيدي داود",
+    "latitude": 36.901563,
+    "longitude": 3.8031135,
+    "coordinate_source": "https://www.openstreetmap.org/node/5873932005",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4274575,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Ala — beach in Sidi Daoud, Boumerdès, Algeria.",
+      "fr": "Plage Ala — plage à Sidi Daoud, Boumerdès, Algérie.",
+      "ar": "Plage Ala — شاطئ في سيدي داود، بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5873932005",
+        "url": "https://www.openstreetmap.org/node/5873932005",
+        "name": "Plage Ala",
+        "lon": 3.8031135,
+        "lat": 36.901563,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5818197170",
+    "name": "Plage Dauphin",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Boumerdès",
+    "commune_ar": "بومرداس",
+    "latitude": 36.7664448,
+    "longitude": 3.4754176,
+    "coordinate_source": "https://www.openstreetmap.org/node/5818197170",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272680,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Dauphin — beach in Boumerdès, Algeria.",
+      "fr": "Plage Dauphin — plage à Boumerdès, Algérie.",
+      "ar": "Plage Dauphin — شاطئ في بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5818197170",
+        "url": "https://www.openstreetmap.org/node/5818197170",
+        "name": "Plage Dauphin",
+        "lon": 3.4754176,
+        "lat": 36.7664448,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q133501994",
+    "name": "plage de Boumerdès",
+    "names": {
+      "ar": "شاطئ مدينة بومرداس",
+      "fr": "plage de Boumerdès",
+      "en": "Boumerdès beach"
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Boumerdès",
+    "commune_ar": "بومرداس",
+    "latitude": 36.7673116,
+    "longitude": 3.4716116,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q133501994",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272680,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "beach in the city of Boumerdès, Algeria",
+      "fr": "plage de la ville de Boumerdès en Algérie",
+      "ar": "شاطئ في مدينة بومرداس، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q133501994",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q133501994",
+        "url": "https://www.wikidata.org/wiki/Q133501994",
+        "name": "plage de Boumerdès",
+        "lon": 3.4716116,
+        "lat": 36.7673116,
+        "types": [
+          "Q18751767",
+          "Q40080",
+          "Q567998"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:صورة لشاطئ بومرداس.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B4%D8%A7%D8%B7%D8%A6_%D8%A8%D9%88%D9%85%D8%B1%D8%AF%D8%A7%D8%B3.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B4%D8%A7%D8%B7%D8%A6_%D8%A8%D9%88%D9%85%D8%B1%D8%AF%D8%A7%D8%B3.jpg/960px-%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B4%D8%A7%D8%B7%D8%A6_%D8%A8%D9%88%D9%85%D8%B1%D8%AF%D8%A7%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Hini bo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B4%D8%A7%D8%B7%D8%A6_%D8%A8%D9%88%D9%85%D8%B1%D8%AF%D8%A7%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "61d675950b0a229e0576e36e9e3f6fb07f91848da86842c98a1416f51421c6d9",
+      "width": 960,
+      "height": 1705,
+      "path": "images/Q133501994.jpg"
+    },
+    "image_path": "images/Q133501994.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B4%D8%A7%D8%B7%D8%A6_%D8%A8%D9%88%D9%85%D8%B1%D8%AF%D8%A7%D8%B3.jpg/960px-%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B4%D8%A7%D8%B7%D8%A6_%D8%A8%D9%88%D9%85%D8%B1%D8%AF%D8%A7%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w466142462",
+    "name": "Plage de Cap Djinet",
+    "names": {
+      "ar": "شاطئ رأس جنات",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Djenet",
+    "commune_ar": "جنات",
+    "latitude": 36.870242,
+    "longitude": 3.7195965,
+    "coordinate_source": "https://www.openstreetmap.org/way/466142462",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4274526,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage de Cap Djinet — beach in Djenet, Boumerdès, Algeria.",
+      "fr": "Plage de Cap Djinet — plage à Djenet, Boumerdès, Algérie.",
+      "ar": "شاطئ رأس جنات — شاطئ في جنات، بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach",
+      "leisure": "beach_resort"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w466142462",
+        "url": "https://www.openstreetmap.org/way/466142462",
+        "name": "Plage de Cap Djinet",
+        "lon": 3.7195965,
+        "lat": 36.870242,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w227186386",
+    "name": "Plage de Reghaia",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Boudouaou El Bahri",
+    "commune_ar": "بودواو البحري",
+    "latitude": 36.7806153,
+    "longitude": 3.364981,
+    "coordinate_source": "https://www.openstreetmap.org/way/227186386",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 3018662,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage de Reghaia — beach in Boudouaou El Bahri, Boumerdès, Algeria.",
+      "fr": "Plage de Reghaia — plage à Boudouaou El Bahri, Boumerdès, Algérie.",
+      "ar": "Plage de Reghaia — شاطئ في بودواو البحري، بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach",
+      "leisure": "beach_resort"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w227186386",
+        "url": "https://www.openstreetmap.org/way/227186386",
+        "name": "Plage de Reghaia",
+        "lon": 3.364981,
+        "lat": 36.7806153,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w298289550",
+    "name": "Plage du Grand Bleu",
+    "names": {
+      "ar": "شاطئ 1",
+      "fr": "Plage du Grand Bleu",
+      "en": null
+    },
+    "aliases": [
+      "Tabḥirt n Grand Blu"
+    ],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Boumerdès",
+    "commune_ar": "بومرداس",
+    "latitude": 36.767009,
+    "longitude": 3.473185,
+    "coordinate_source": "https://www.openstreetmap.org/way/298289550",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272680,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage du Grand Bleu — beach in Boumerdès, Algeria.",
+      "fr": "Plage du Grand Bleu — plage à Boumerdès, Algérie.",
+      "ar": "شاطئ 1 — شاطئ في بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w298289550",
+        "url": "https://www.openstreetmap.org/way/298289550",
+        "name": "Tabḥirt n Grand Blu",
+        "lon": 3.473185,
+        "lat": 36.767009,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w390845181",
+    "name": "Plage Hadjret El zaouach",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Dellys",
+    "commune_ar": "دلس",
+    "latitude": 36.90422,
+    "longitude": 3.9275766,
+    "coordinate_source": "https://www.openstreetmap.org/way/390845181",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4274775,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Hadjret El zaouach — beach in Dellys, Boumerdès, Algeria.",
+      "fr": "Plage Hadjret El zaouach — plage à Dellys, Boumerdès, Algérie.",
+      "ar": "Plage Hadjret El zaouach — شاطئ في دلس، بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w390845181",
+        "url": "https://www.openstreetmap.org/way/390845181",
+        "name": "Plage Hadjret El zaouach",
+        "lon": 3.9275766,
+        "lat": 36.90422,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w440938459",
+    "name": "Plage la Guiouaz",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Dellys",
+    "commune_ar": "دلس",
+    "latitude": 36.9231332,
+    "longitude": 3.8939832,
+    "coordinate_source": "https://www.openstreetmap.org/way/440938459",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4274775,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage la Guiouaz — beach in Dellys, Boumerdès, Algeria.",
+      "fr": "Plage la Guiouaz — plage à Dellys, Boumerdès, Algérie.",
+      "ar": "Plage la Guiouaz — شاطئ في دلس، بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w440938459",
+        "url": "https://www.openstreetmap.org/way/440938459",
+        "name": "Plage la Guiouaz",
+        "lon": 3.8939832,
+        "lat": 36.9231332,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w354828437",
+    "name": "Plage Le figuier 1 - Boumerdas",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Boumerdès",
+    "commune_ar": "بومرداس",
+    "latitude": 36.7732761,
+    "longitude": 3.5066081,
+    "coordinate_source": "https://www.openstreetmap.org/way/354828437",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272680,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Le figuier 1 - Boumerdas — beach in Boumerdès, Algeria.",
+      "fr": "Plage Le figuier 1 - Boumerdas — plage à Boumerdès, Algérie.",
+      "ar": "Plage Le figuier 1 - Boumerdas — شاطئ في بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w354828437",
+        "url": "https://www.openstreetmap.org/way/354828437",
+        "name": "Plage Le figuier 1 - Boumerdas",
+        "lon": 3.5066081,
+        "lat": 36.7732761,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w354828446",
+    "name": "Plage Le figuier 2",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Boumerdès",
+    "commune_ar": "بومرداس",
+    "latitude": 36.778168,
+    "longitude": 3.5160189,
+    "coordinate_source": "https://www.openstreetmap.org/way/354828446",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272680,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Le figuier 2 — beach in Boumerdès, Algeria.",
+      "fr": "Plage Le figuier 2 — plage à Boumerdès, Algérie.",
+      "ar": "Plage Le figuier 2 — شاطئ في بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w354828446",
+        "url": "https://www.openstreetmap.org/way/354828446",
+        "name": "Plage Le figuier 2",
+        "lon": 3.5160189,
+        "lat": 36.778168,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w316216400",
+    "name": "Plage Les Salines",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Dellys",
+    "commune_ar": "دلس",
+    "latitude": 36.8987539,
+    "longitude": 3.9443103,
+    "coordinate_source": "https://www.openstreetmap.org/way/316216400",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4274775,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Les Salines — beach in Dellys, Boumerdès, Algeria.",
+      "fr": "Plage Les Salines — plage à Dellys, Boumerdès, Algérie.",
+      "ar": "Plage Les Salines — شاطئ في دلس، بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w316216400",
+        "url": "https://www.openstreetmap.org/way/316216400",
+        "name": "Plage Les Salines",
+        "lon": 3.9443103,
+        "lat": 36.8987539,
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w316216429",
+        "url": "https://www.openstreetmap.org/way/316216429",
+        "name": "Plage Les Salines",
+        "lon": 3.9507978,
+        "lat": 36.8977649,
+        "distance_m": 587
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q105200775",
+    "name": "plage Sghirat",
+    "names": {
+      "ar": "الصخيرات",
+      "fr": "plage Sghirat",
+      "en": "Skhirat, Boumerdès"
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Boumerdès",
+    "commune_ar": "بومرداس",
+    "latitude": 36.7730528,
+    "longitude": 3.5045056,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q105200775",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272680,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "place in Thénia District, Thénia",
+      "fr": "plage",
+      "ar": "الصخيرات — شاطئ في بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q105200775",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B7%D8%A6_%D8%A7%D9%84%D8%B5%D8%AE%D9%8A%D8%B1%D8%A7%D8%AA_(%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1)",
+      "en": "https://en.wikipedia.org/wiki/Skhirat,_Boumerd%C3%A8s",
+      "fr": "https://fr.wikipedia.org/wiki/Plage_Sghirat"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q105200775",
+        "url": "https://www.wikidata.org/wiki/Q105200775",
+        "name": "plage Sghirat",
+        "lon": 3.5045056,
+        "lat": 36.7730528,
+        "types": [
+          "Q40080",
+          "Q56061"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Figuier2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Figuier2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Figuier2.jpg/960px-Figuier2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Cdnawel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Figuier2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "ab3b2c9fc41cc156710db674bf1a9c38aac3b9846281f86a5c5cd9e4d0b84430",
+      "width": 960,
+      "height": 716,
+      "path": "images/Q105200775.jpg"
+    },
+    "image_path": "images/Q105200775.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Figuier2.jpg/960px-Figuier2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w364252880",
+    "name": "Plage Zemmouri",
+    "names": {
+      "ar": "شاطئ زموري",
+      "fr": "Plage Zemmouri",
+      "en": null
+    },
+    "aliases": [
+      "Plage Zemmouri شاطئ زموري"
+    ],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Zemmouri",
+    "commune_ar": "زموري",
+    "latitude": 36.8092348,
+    "longitude": 3.5930818,
+    "coordinate_source": "https://www.openstreetmap.org/way/364252880",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 1457972,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Zemmouri — beach in Zemmouri, Boumerdès, Algeria.",
+      "fr": "Plage Zemmouri — plage à Zemmouri, Boumerdès, Algérie.",
+      "ar": "شاطئ زموري — شاطئ في زموري، بومرداس، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w364252880",
+        "url": "https://www.openstreetmap.org/way/364252880",
+        "name": "Plage Zemmouri شاطئ زموري",
+        "lon": 3.5930818,
+        "lat": 36.8092348,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23795852",
+    "name": "forêt de Réghaïa",
+    "names": {
+      "ar": "غابة الرغاية",
+      "fr": "forêt de Réghaïa",
+      "en": "Forêt de Reghaïa"
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Boudouaou El Bahri",
+    "commune_ar": "بودواو البحري",
+    "latitude": 36.75,
+    "longitude": 3.38333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23795852",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 3018662,
+    "category": "forest",
+    "category_labels": {
+      "en": "Forest",
+      "fr": "Forêt",
+      "ar": "غابة"
+    },
+    "description": {
+      "en": "forest in Algeria",
+      "fr": "forêt de Réghaïa — forêt à Boudouaou El Bahri, Boumerdès, Algérie.",
+      "ar": "غابة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q23795852",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%B1%D8%BA%D8%A7%D9%8A%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/R%C3%A9gha%C3%AFa_forest",
+      "fr": "https://fr.wikipedia.org/wiki/For%C3%AAt_de_R%C3%A9gha%C3%AFa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23795852",
+        "url": "https://www.wikidata.org/wiki/Q23795852",
+        "name": "forêt de Réghaïa",
+        "lon": 3.38333,
+        "lat": 36.75,
+        "types": [
+          "Q4421"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 2,
+      "other_family_count": 4,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q28716895",
+    "name": "Bouzegza",
+    "names": {
+      "ar": "بوزقزة",
+      "fr": "Bouzegza",
+      "en": "Bouzegza"
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Kherrouba",
+    "commune_ar": "الخروبة",
+    "latitude": 36.607807,
+    "longitude": 3.4443945,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q28716895",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272566,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "montagne en Algérie",
+      "ar": "قمة جبلية في جبال الخشنة ضمن الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q28716895",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B2%D9%82%D8%B2%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Bouzegza_Mountain"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q28716895",
+        "url": "https://www.wikidata.org/wiki/Q28716895",
+        "name": "Bouzegza",
+        "lon": 3.4443945,
+        "lat": 36.607807,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q28716642",
+    "name": "Khachna",
+    "names": {
+      "ar": "جبال الخشنة",
+      "fr": "Khachna",
+      "en": "Khachna"
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Thenia",
+    "commune_ar": "الثنية",
+    "latitude": 36.7277778,
+    "longitude": 3.5538889,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q28716642",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272977,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain range of the Tell Atlas, part of the Atlas Mountain System, located in Kabylie, Algeria",
+      "fr": "chaîne montagneuse de l'Atlas Tellien en Algérie",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q28716642",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%AE%D8%B4%D9%86%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Khachna"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q28716642",
+        "url": "https://www.wikidata.org/wiki/Q28716642",
+        "name": "Khachna",
+        "lon": 3.5538889,
+        "lat": 36.7277778,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Mont Bouzegza vue du village zouggara.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Mont_Bouzegza_vue_du_village_zouggara.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Mont_Bouzegza_vue_du_village_zouggara.JPG/330px-Mont_Bouzegza_vue_du_village_zouggara.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Gloogloo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/Mont_Bouzegza_vue_du_village_zouggara.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "5d6ae4727838f9403cfc07bffbc95fbb7e066846381ad222f03ec4f4466990f4",
+      "width": 330,
+      "height": 247,
+      "path": "images/Q28716642.jpg"
+    },
+    "image_path": "images/Q28716642.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Mont_Bouzegza_vue_du_village_zouggara.JPG/330px-Mont_Bouzegza_vue_du_village_zouggara.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q21529169",
+    "name": "mausolée de Blad Guitoun",
+    "names": {
+      "ar": "ضريح بلاد قيطون",
+      "fr": "mausolée de Blad Guitoun",
+      "en": "Mausoleum of Blad Guitoun"
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Si Mustapha",
+    "commune_ar": "سي مصطفى",
+    "latitude": 36.722897,
+    "longitude": 3.620128,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q21529169",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272821,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "building in Algeria",
+      "fr": "bâtiment en Algérie",
+      "ar": "موقع أثري وضريح تاريخي أمازيغي في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q21529169",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Mausol%C3%A9e_de_Blad_Guitoun"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q21529169",
+        "url": "https://www.wikidata.org/wiki/Q21529169",
+        "name": "mausolée de Blad Guitoun",
+        "lon": 3.620128,
+        "lat": 36.722897,
+        "types": [
+          "Q162875"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q42342903",
+    "name": "zaouïa de Sidi Amar Cherif",
+    "names": {
+      "ar": "زاوية سيدي داود",
+      "fr": "zaouïa de Sidi Amar Cherif",
+      "en": "Zawiyet Sidi Amar Cherif"
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Sidi Daoud",
+    "commune_ar": "سيدي داود",
+    "latitude": 36.864822,
+    "longitude": 3.844095,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q42342903",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4274575,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Zawiya of Rahmaniyya Sufi Order in Algeria",
+      "fr": "zaouïa de la confrérie soufie Rahmania en Algérie",
+      "ar": "زاوية صوفية من الطريقة الرحمانية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q42342903",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B2%D8%A7%D9%88%D9%8A%D8%A9_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%AF%D8%A7%D9%88%D8%AF",
+      "en": "https://en.wikipedia.org/wiki/Zawiyet_Sidi_Amar_Cherif"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q42342903",
+        "url": "https://www.wikidata.org/wiki/Q42342903",
+        "name": "zaouïa de Sidi Amar Cherif",
+        "lon": 3.844095,
+        "lat": 36.864822,
+        "types": [
+          "Q2001465"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q42332257",
+    "name": "Zaouïa de Sidi Boumerdassi",
+    "names": {
+      "ar": "زاوية أولاد بومرداس",
+      "fr": "Zaouïa de Sidi Boumerdassi",
+      "en": "Zawiyet Sidi Boumerdassi"
+    },
+    "aliases": [],
+    "wilaya_code": "35",
+    "wilaya": "Boumerdès",
+    "wilaya_ar": "بومرداس",
+    "legacy_wilaya_code": "35",
+    "commune": "Tidjelabine",
+    "commune_ar": "تيجلابين",
+    "latitude": 36.6777325,
+    "longitude": 3.5107029,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q42332257",
+    "wilaya_osm_relation": 1283608,
+    "commune_osm_relation": 4272917,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Zawiya of Rahmaniyya Sufi Order in Algeria",
+      "fr": "Zaouïa de la confrérie soufie Rahmania en Algérie",
+      "ar": "زاوية صوفية رحمانية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q42332257",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B2%D8%A7%D9%88%D9%8A%D8%A9_%D8%A3%D9%88%D9%84%D8%A7%D8%AF_%D8%A8%D9%88%D9%85%D8%B1%D8%AF%D8%A7%D8%B3",
+      "en": "https://en.wikipedia.org/wiki/Zawiyet_Sidi_Boumerdassi"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q42332257",
+        "url": "https://www.wikidata.org/wiki/Q42332257",
+        "name": "Zaouïa de Sidi Boumerdassi",
+        "lon": 3.5107029,
+        "lat": 36.6777325,
+        "types": [
+          "Q2001465"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

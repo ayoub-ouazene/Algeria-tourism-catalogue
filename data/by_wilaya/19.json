@@ -1,0 +1,3088 @@
+[
+  {
+    "id": "Q457362",
+    "name": "Djemila",
+    "names": {
+      "ar": "جميلة",
+      "fr": "Djemila",
+      "en": "Djemila"
+    },
+    "aliases": [
+      "Djémila"
+    ],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.32056,
+    "longitude": 5.73667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q457362",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "archaeological site of ancient Cuicul in Algeria UNESCO World Heritage since 1982.",
+      "fr": "site archéologique en Algérie Patrimoine mondial de l’UNESCO depuis 1982.",
+      "ar": "موقع أثري بالجزائر مدرج في قائمة اليونسكو للتراث العالمي منذ 1982."
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q457362",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%8A%D9%84%D8%A9_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9)",
+      "en": "https://en.wikipedia.org/wiki/Dj%C3%A9mila",
+      "fr": "https://fr.wikipedia.org/wiki/Djemila"
+    },
+    "unesco_id": "191",
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": "https://whc.unesco.org/en/list/191",
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "heritage": "1",
+      "wikidata": "Q457362",
+      "wikipedia": "fr:Djemila"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q457362",
+        "url": "https://www.wikidata.org/wiki/Q457362",
+        "name": "Djemila",
+        "lon": 5.73667,
+        "lat": 36.32056,
+        "types": [
+          "Q2202509",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w257564804",
+        "url": "https://www.openstreetmap.org/way/257564804",
+        "name": "Djémila",
+        "lon": 5.7367902,
+        "lat": 36.3208994,
+        "distance_m": 39
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-4d5d46599e614d0a",
+        "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+        "name": "Djémila",
+        "lon": 5.73667,
+        "lat": 36.32056,
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-12110470",
+        "url": "https://www.geonames.org/12110470",
+        "name": "Djémila",
+        "lon": 5.73667,
+        "lat": 36.31908,
+        "code": "RUIN",
+        "distance_m": 165
+      },
+      {
+        "provider": "unesco",
+        "id": "191",
+        "url": "https://whc.unesco.org/en/list/191",
+        "name": "Djémila",
+        "lon": 5.73667,
+        "lat": 36.32056,
+        "year": "1982",
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/setif-wilaya/",
+        "name": "Vestiges de Djemila"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Roman Ruins of Djemila in Sétif, Algeria.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roman_Ruins_of_Djemila_in_S%C3%A9tif,_Algeria.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Roman_Ruins_of_Djemila_in_S%C3%A9tif%2C_Algeria.jpg/960px-Roman_Ruins_of_Djemila_in_S%C3%A9tif%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Alioueche Mokhtar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Roman_Ruins_of_Djemila_in_S%C3%A9tif%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "8a355a054059f1f394cde583b46de5a56eabd4de6e96aa48f78fd641e875d8bc",
+      "width": 960,
+      "height": 638,
+      "path": "images/Q457362.jpg"
+    },
+    "image_path": "images/Q457362.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Roman_Ruins_of_Djemila_in_S%C3%A9tif%2C_Algeria.jpg/960px-Roman_Ruins_of_Djemila_in_S%C3%A9tif%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "world_heritage",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-40cc86b8ddebe325",
+    "name": "Severan Temple",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Severan Temple"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.320748,
+    "longitude": 5.736457,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Severan Temple — archaeological site in Djemila, Sétif, Algeria.",
+      "fr": "Severan Temple — site archéologique à Djemila, Sétif, Algérie.",
+      "ar": "Severan Temple — موقع أثري في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-40cc86b8ddebe325",
+        "url": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+        "name": "Severan Temple",
+        "lon": 5.736457,
+        "lat": 36.320748,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://www.top-rated.online/countries/Algeria/cities/Algeria/%40tourist_attraction/top-rated"
+      }
+    ],
+    "rating_10": 9.4,
+    "rating_5": 4.7,
+    "review_count": 110,
+    "review_count_display": "110",
+    "rating_provider": "Top-Rated.Online",
+    "rating_source": "https://www.top-rated.online/countries/Algeria/cities/Algeria/%40tourist_attraction/top-rated",
+    "rating_as_of": null,
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": null,
+    "visitor_rating_10": 9.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q1952148",
+    "name": "arc de Caracalla",
+    "names": {
+      "ar": null,
+      "fr": "arc de Caracalla",
+      "en": "Arch of Caracalla"
+    },
+    "aliases": [
+      "Arc de Caracalla",
+      "Arch of Caracalla"
+    ],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.3206,
+    "longitude": 5.73556,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1952148",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "3rd-century Roman triumphal arch at Djémila in Algeria (Cuicul)",
+      "fr": "arc de Caracalla — monument historique à Djemila, Sétif, Algérie.",
+      "ar": "arc de Caracalla — معلم تاريخي في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1952148",
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Arch_of_Caracalla_(Dj%C3%A9mila)",
+      "fr": "https://fr.wikipedia.org/wiki/Arc_de_Caracalla_(Djemila)"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "ruins",
+      "wikidata": "Q1952148",
+      "wikipedia": "en:Arch of Caracalla (Djémila)"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1952148",
+        "url": "https://www.wikidata.org/wiki/Q1952148",
+        "name": "arc de Caracalla",
+        "lon": 5.73556,
+        "lat": 36.3206,
+        "types": [
+          "Q143912"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w209622856",
+        "url": "https://www.openstreetmap.org/way/209622856",
+        "name": "Arc de Caracalla",
+        "lon": 5.735567,
+        "lat": 36.320462,
+        "distance_m": 15
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-cd510199b0b9608b",
+        "url": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+        "name": "Arch of Caracalla",
+        "lon": 5.73556,
+        "lat": 36.32052,
+        "distance_m": 9
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 18,
+      "other_family_count": 39,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Arch of Caracalla (Djemila) 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Arch_of_Caracalla_(Djemila)_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Arch_of_Caracalla_%28Djemila%29_01.jpg/960px-Arch_of_Caracalla_%28Djemila%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Arch_of_Caracalla_%28Djemila%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "466142cccef28f2ebd9850c70ef6fd519768ebfc232dcdd7be4c9bb19e3d4a31",
+      "width": 960,
+      "height": 686,
+      "path": "images/Q1952148.jpg"
+    },
+    "image_path": "images/Q1952148.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Arch_of_Caracalla_%28Djemila%29_01.jpg/960px-Arch_of_Caracalla_%28Djemila%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4637947041",
+    "name": "Fontaine d'Aïn El Fouara",
+    "names": {
+      "ar": "عين الفوارة",
+      "fr": "Fontaine d'Aïn El Fouara",
+      "en": "Ain El Fouara Statue"
+    },
+    "aliases": [
+      "Ain El Fouara Fountain",
+      "Aïn El Fouara; عين الفوارة"
+    ],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Sétif",
+    "commune_ar": "سطيف",
+    "latitude": 36.1893905,
+    "longitude": 5.4048812,
+    "coordinate_source": "https://www.openstreetmap.org/node/4637947041",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1617602,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Ain El Fouara Statue — historic landmark in Sétif, Algeria.",
+      "fr": "Fontaine d'Aïn El Fouara — monument historique à Sétif, Algérie.",
+      "ar": "عين الفوارة — معلم تاريخي في سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "artwork",
+      "historic": "monument",
+      "heritage": "yes",
+      "wikidata": "Q3076109",
+      "wikipedia": "ar:نافورة عين الفوارة",
+      "description": "Statue de marbre blanc surmontant la fontaine d'Aïn El Fouara."
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4637947041",
+        "url": "https://www.openstreetmap.org/node/4637947041",
+        "name": "Aïn El Fouara; عين الفوارة",
+        "lon": 5.4048812,
+        "lat": 36.1893905,
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-938fe043e4e15bee",
+        "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+        "name": "Ain El Fouara Fountain",
+        "lon": 5.405,
+        "lat": 36.189444,
+        "distance_m": 12
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/setif-wilaya/",
+        "name": "Aïn El Fouara"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 18,
+      "other_family_count": 39,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Ain El Fouara - Setif عين الفوارة - سطيف (48374418556).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ain_El_Fouara_-_Setif_%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B1%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_(48374418556).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ain_El_Fouara_-_Setif_%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B1%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_%2848374418556%29.jpg/960px-Ain_El_Fouara_-_Setif_%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B1%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_%2848374418556%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "habib kaki 2 from Zeralda",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ain_El_Fouara_-_Setif_%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B1%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_%2848374418556%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "e8bb09d1ec5e076ddc8e6b8a182e204c9f009e0721cd1ef807273472ef926ca8",
+      "width": 960,
+      "height": 1280,
+      "path": "images/osm-n4637947041.jpg"
+    },
+    "image_path": "images/osm-n4637947041.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ain_El_Fouara_-_Setif_%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B1%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_%2848374418556%29.jpg/960px-Ain_El_Fouara_-_Setif_%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B1%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_%2848374418556%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1296445991",
+    "name": "Djémila Museum",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Djémila Museum"
+    },
+    "aliases": [
+      "Archaeological Museum of Djmila"
+    ],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.3170155,
+    "longitude": 5.7361728,
+    "coordinate_source": "https://www.openstreetmap.org/way/1296445991",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Djémila Museum — museum in Djemila, Sétif, Algeria.",
+      "fr": "Djémila Museum — musée à Djemila, Sétif, Algérie.",
+      "ar": "Archaeological Museum of Djmila — متحف في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1296445991",
+        "url": "https://www.openstreetmap.org/way/1296445991",
+        "name": "Archaeological Museum of Djmila",
+        "lon": 5.7361728,
+        "lat": 36.3170155,
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-0bea9ce41a0adca2",
+        "url": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+        "name": "Djémila Museum",
+        "lon": 5.73622,
+        "lat": 36.31693,
+        "distance_m": 10
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://www.top-rated.online/countries/Algeria/cities/El%2BHasbia/all"
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 503,
+    "review_count_display": "503",
+    "rating_provider": "Top-Rated.Online",
+    "rating_source": "https://www.top-rated.online/countries/Algeria/cities/El%2BHasbia/all",
+    "rating_as_of": null,
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": null,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:DJAMILA MUSEUM.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:DJAMILA_MUSEUM.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/DJAMILA_MUSEUM.JPG/960px-DJAMILA_MUSEUM.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Elwardiyouness",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/DJAMILA_MUSEUM.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "f72090add800727624cffba6b8bd9213e621cd5fbba4db2cc08c6636eedf2c74",
+      "width": 960,
+      "height": 540,
+      "path": "images/osm-w1296445991.jpg"
+    },
+    "image_path": "images/osm-w1296445991.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/DJAMILA_MUSEUM.JPG/960px-DJAMILA_MUSEUM.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q106834544",
+    "name": "musée archéologique de Sétif",
+    "names": {
+      "ar": "المتحف الأثري في سطيف",
+      "fr": "musée archéologique de Sétif",
+      "en": "Sétif Museum"
+    },
+    "aliases": [
+      "Musée Archéologique de Sétif;المتحف العمومي الوطني سطيف"
+    ],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Sétif",
+    "commune_ar": "سطيف",
+    "latitude": 36.1918037,
+    "longitude": 5.4099165,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q106834544",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1617602,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Sétif Museum — museum in Sétif, Algeria.",
+      "fr": "musée en Algérie",
+      "ar": "متحف في سطيف، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q106834544",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A_%D9%81%D9%8A_%D8%B3%D8%B7%D9%8A%D9%81",
+      "fr": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_public_national_de_S%C3%A9tif"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum",
+      "wikidata": "Q106834544",
+      "wikipedia": "ar:المتحف الأثري في سطيف"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q106834544",
+        "url": "https://www.wikidata.org/wiki/Q106834544",
+        "name": "musée archéologique de Sétif",
+        "lon": 5.4099165,
+        "lat": 36.1918037,
+        "types": [
+          "Q33506"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w314916286",
+        "url": "https://www.openstreetmap.org/way/314916286",
+        "name": "Musée Archéologique de Sétif;المتحف العمومي الوطني سطيف",
+        "lon": 5.4098939,
+        "lat": 36.1919204,
+        "distance_m": 13
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/setif-wilaya/",
+        "name": "Musée de Sétif"
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Museo di Sétif, Algeria 02.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Museo_di_S%C3%A9tif,_Algeria_02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Museo_di_S%C3%A9tif%2C_Algeria_02.jpg/960px-Museo_di_S%C3%A9tif%2C_Algeria_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Dan Sloan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/Museo_di_S%C3%A9tif%2C_Algeria_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "c32ffcbd50a9e68dd487eaebb16cb52d041694ba191cda4559bc73304e2283a4",
+      "width": 960,
+      "height": 638,
+      "path": "images/Q106834544.jpg"
+    },
+    "image_path": "images/Q106834544.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Museo_di_S%C3%A9tif%2C_Algeria_02.jpg/960px-Museo_di_S%C3%A9tif%2C_Algeria_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q60851742",
+    "name": "Aïn Boucherit",
+    "names": {
+      "ar": "عين بوشريط",
+      "fr": "Aïn Boucherit",
+      "en": "Ain Boucherit"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Guelta Zerga",
+    "commune_ar": "القلتة الزرقاء",
+    "latitude": 36.200833,
+    "longitude": 5.650278,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q60851742",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618503,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "archaeological site in Algeria",
+      "fr": "site archéologique en Algérie",
+      "ar": "موقع أثري في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q60851742",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D9%86_%D8%A8%D9%88%D8%B4%D8%B1%D9%8A%D8%B7",
+      "fr": "https://fr.wikipedia.org/wiki/A%C3%AFn_Boucherit"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q60851742",
+        "url": "https://www.wikidata.org/wiki/Q60851742",
+        "name": "Aïn Boucherit",
+        "lon": 5.650278,
+        "lat": 36.200833,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q2876290",
+    "name": "Aïn El Ahnech",
+    "names": {
+      "ar": "عين لحنش",
+      "fr": "Aïn El Ahnech",
+      "en": "Ain El Ahnech"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Guelta Zerga",
+    "commune_ar": "القلتة الزرقاء",
+    "latitude": 36.2038889,
+    "longitude": 5.6527778,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2876290",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618503,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "archaeological site in Algeria",
+      "fr": "site archéologique algérien",
+      "ar": "موقع أثري في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q2876290",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%AD%D9%86%D8%B4",
+      "en": "https://en.wikipedia.org/wiki/A%C3%AFn_Hanech",
+      "fr": "https://fr.wikipedia.org/wiki/A%C3%AFn_Hanech"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2876290",
+        "url": "https://www.wikidata.org/wiki/Q2876290",
+        "name": "Aïn El Ahnech",
+        "lon": 5.6527778,
+        "lat": 36.2038889,
+        "types": [
+          "Q23397",
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-6f7f00c4880dcc9c",
+    "name": "Byzantine citadel",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Byzantine citadel"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Sétif",
+    "commune_ar": "سطيف",
+    "latitude": 36.191276,
+    "longitude": 5.404071,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1617602,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Byzantine citadel — archaeological site in Sétif, Algeria.",
+      "fr": "Byzantine citadel — site archéologique à Sétif, Algérie.",
+      "ar": "Byzantine citadel — موقع أثري في سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-6f7f00c4880dcc9c",
+        "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+        "name": "Byzantine citadel",
+        "lon": 5.404071,
+        "lat": 36.191276,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-e7f66444c30a6a8e",
+    "name": "Christian Quarter",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Christian Quarter"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.31901,
+    "longitude": 5.73744,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Christian Quarter — archaeological site in Djemila, Sétif, Algeria.",
+      "fr": "Christian Quarter — site archéologique à Djemila, Sétif, Algérie.",
+      "ar": "Christian Quarter — موقع أثري في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-e7f66444c30a6a8e",
+        "url": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+        "name": "Christian Quarter",
+        "lon": 5.73744,
+        "lat": 36.31901,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-1ade1516d89d3c83",
+    "name": "Cosinus Market",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Cosinus Market"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.32247,
+    "longitude": 5.73475,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Cosinus Market — archaeological site in Djemila, Sétif, Algeria.",
+      "fr": "Cosinus Market — site archéologique à Djemila, Sétif, Algérie.",
+      "ar": "Cosinus Market — موقع أثري في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-1ade1516d89d3c83",
+        "url": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+        "name": "Cosinus Market",
+        "lon": 5.73475,
+        "lat": 36.32247,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-0674459ad6d4cb6b",
+    "name": "Forum",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Forum"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.3223,
+    "longitude": 5.73513,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Forum — archaeological site in Djemila, Sétif, Algeria.",
+      "fr": "Forum — site archéologique à Djemila, Sétif, Algérie.",
+      "ar": "Forum — موقع أثري في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-0674459ad6d4cb6b",
+        "url": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+        "name": "Forum",
+        "lon": 5.73513,
+        "lat": 36.3223,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-af89e408b8ff44b4",
+    "name": "Grand Baths",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Grand Baths"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.31909,
+    "longitude": 5.73618,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Grand Baths — archaeological site in Djemila, Sétif, Algeria.",
+      "fr": "Grand Baths — site archéologique à Djemila, Sétif, Algérie.",
+      "ar": "Grand Baths — موقع أثري في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-af89e408b8ff44b4",
+        "url": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+        "name": "Grand Baths",
+        "lon": 5.73618,
+        "lat": 36.31909,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-418a114d94d817f9",
+    "name": "House of Bacchus",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "House of Bacchus"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.31871,
+    "longitude": 5.73639,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "House of Bacchus — archaeological site in Djemila, Sétif, Algeria.",
+      "fr": "House of Bacchus — site archéologique à Djemila, Sétif, Algérie.",
+      "ar": "House of Bacchus — موقع أثري في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-418a114d94d817f9",
+        "url": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+        "name": "House of Bacchus",
+        "lon": 5.73639,
+        "lat": 36.31871,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-4c5975d7aa5869b8",
+    "name": "Place des Sévères",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Place des Sévères"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.32074,
+    "longitude": 5.73589,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Place des Sévères — archaeological site in Djemila, Sétif, Algeria.",
+      "fr": "Place des Sévères — site archéologique à Djemila, Sétif, Algérie.",
+      "ar": "Place des Sévères — موقع أثري في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-4c5975d7aa5869b8",
+        "url": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+        "name": "Place des Sévères",
+        "lon": 5.73589,
+        "lat": 36.32074,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-11145fa7475b7ff8",
+    "name": "Prison",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Prison"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.32245,
+    "longitude": 5.73455,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Prison — archaeological site in Djemila, Sétif, Algeria.",
+      "fr": "Prison — site archéologique à Djemila, Sétif, Algérie.",
+      "ar": "Prison — موقع أثري في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-11145fa7475b7ff8",
+        "url": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+        "name": "Prison",
+        "lon": 5.73455,
+        "lat": 36.32245,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-5f14b914ce76a4bc",
+    "name": "Sitifis Roman circus",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Sitifis Roman circus"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Sétif",
+    "commune_ar": "سطيف",
+    "latitude": 36.197105,
+    "longitude": 5.405214,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1617602,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Sitifis Roman circus — archaeological site in Sétif, Algeria.",
+      "fr": "Sitifis Roman circus — site archéologique à Sétif, Algérie.",
+      "ar": "Sitifis Roman circus — موقع أثري في سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-5f14b914ce76a4bc",
+        "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+        "name": "Sitifis Roman circus",
+        "lon": 5.405214,
+        "lat": 36.197105,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q19830974",
+    "name": "Théâtre romain de Djemila",
+    "names": {
+      "ar": null,
+      "fr": "Théâtre romain de Djemila",
+      "en": "Roman theatre of Cuicul"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.320766,
+    "longitude": 5.737664,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q19830974",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient Roman theatre in Djemila, Algeria",
+      "fr": "théâtre antique en Algérie",
+      "ar": "Théâtre romain de Djemila — موقع أثري في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q19830974",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_romain_de_Djemila"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q19830974",
+        "url": "https://www.wikidata.org/wiki/Q19830974",
+        "name": "Théâtre romain de Djemila",
+        "lon": 5.737664,
+        "lat": 36.320766,
+        "types": [
+          "Q14752696",
+          "Q19757",
+          "Q811979"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Theatre - Djemila (Cuicul) جميلة - سطيف - panoramio.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Theatre_-_Djemila_(Cuicul)_%D8%AC%D9%85%D9%8A%D9%84%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Theatre_-_Djemila_%28Cuicul%29_%D8%AC%D9%85%D9%8A%D9%84%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_-_panoramio.jpg/960px-Theatre_-_Djemila_%28Cuicul%29_%D8%AC%D9%85%D9%8A%D9%84%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "habib kaki",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/81/Theatre_-_Djemila_%28Cuicul%29_%D8%AC%D9%85%D9%8A%D9%84%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "20aef9d73fbec6aa5ce257c1ef209f6a2aabba03bafa475e2558f6415d761aa4",
+      "width": 960,
+      "height": 540,
+      "path": "images/Q19830974.jpg"
+    },
+    "image_path": "images/Q19830974.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Theatre_-_Djemila_%28Cuicul%29_%D8%AC%D9%85%D9%8A%D9%84%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_-_panoramio.jpg/960px-Theatre_-_Djemila_%28Cuicul%29_%D8%AC%D9%85%D9%8A%D9%84%D8%A9_-_%D8%B3%D8%B7%D9%8A%D9%81_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-89be0ed5bc1c30ae",
+    "name": "Theatre",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Theatre"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Djemila",
+    "commune_ar": "جميلة",
+    "latitude": 36.32071,
+    "longitude": 5.73766,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618540,
+    "category": "culture",
+    "category_labels": {
+      "en": "Cultural venue",
+      "fr": "Lieu culturel",
+      "ar": "فضاء ثقافي"
+    },
+    "description": {
+      "en": "Theatre — cultural venue in Djemila, Sétif, Algeria.",
+      "fr": "Theatre — lieu culturel à Djemila, Sétif, Algérie.",
+      "ar": "Theatre — فضاء ثقافي في جميلة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-89be0ed5bc1c30ae",
+        "url": "https://en.wikivoyage.org/wiki/Dj%C3%A9mila",
+        "name": "Theatre",
+        "lon": 5.73766,
+        "lat": 36.32071,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 4,
+      "other_family_count": 17,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q2964555",
+    "name": "Chott El Beïdha Hammam Essoukhna",
+    "names": {
+      "ar": "سبخة السخنة",
+      "fr": "Chott El Beïdha Hammam Essoukhna",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Hammam Sokhna",
+    "commune_ar": "حمام السخنة",
+    "latitude": 35.9263889,
+    "longitude": 5.8055556,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2964555",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618534,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "Chott El Beïdha Hammam Essoukhna — lake in Hammam Sokhna, Sétif, Algeria.",
+      "fr": "Chott El Beïdha Hammam Essoukhna — lac à Hammam Sokhna, Sétif, Algérie.",
+      "ar": "سبخة السخنة — بحيرة في حمام السخنة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q2964555",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B7_%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1_-_%D8%AD%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%B3%D8%AE%D9%86%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/Chott_El_Be%C3%AFdha-Hammam_Essoukhna"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2964555",
+        "url": "https://www.wikidata.org/wiki/Q2964555",
+        "name": "Chott El Beïdha Hammam Essoukhna",
+        "lon": 5.8055556,
+        "lat": 35.9263889,
+        "types": [
+          "Q188025"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q12208685",
+    "name": "Hammam Ouled Tebben",
+    "names": {
+      "ar": "حمام أولاد تبان",
+      "fr": null,
+      "en": "Hammam Ouled Tebben"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Ouled Tebben",
+    "commune_ar": "اوﻻد تبان",
+    "latitude": 35.7875,
+    "longitude": 5.1230556,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q12208685",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 4308847,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Hammam Ouled Tebben — historic landmark in Ouled Tebben, Sétif, Algeria.",
+      "fr": "Hammam Ouled Tebben — monument historique à Ouled Tebben, Sétif, Algérie.",
+      "ar": "حمام معدني طبيعي في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q12208685",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%A7%D9%85_%D8%A3%D9%88%D9%84%D8%A7%D8%AF_%D8%AA%D8%A8%D8%A7%D9%86"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q12208685",
+        "url": "https://www.wikidata.org/wiki/Q12208685",
+        "name": "Hammam Ouled Tebben",
+        "lon": 5.1230556,
+        "lat": 35.7875,
+        "types": [
+          "Q28077",
+          "Q4989906"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 18,
+      "other_family_count": 39,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q2877938",
+    "name": "Babors",
+    "names": {
+      "ar": "جبال البابور",
+      "fr": "Babors",
+      "en": "Babors"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Babor",
+    "commune_ar": "بابور",
+    "latitude": 36.55,
+    "longitude": 5.4666667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2877938",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1620770,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountainous landform in Algeria",
+      "fr": "chaîne de montagnes en Algérie",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q2877938",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%D9%88%D8%B1",
+      "en": "https://en.wikipedia.org/wiki/Babor_Mountains",
+      "fr": "https://fr.wikipedia.org/wiki/Babors"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2877938",
+        "url": "https://www.wikidata.org/wiki/Q2877938",
+        "name": "Babors",
+        "lon": 5.4666667,
+        "lat": 36.55,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Bougaa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bougaa.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bougaa.jpg/960px-Bougaa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Bougaa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "c2724a5c8bba71449032269b5037a068fd0346d3b1450ca3416935bdb1964460",
+      "width": 960,
+      "height": 643,
+      "path": "images/Q2877938.jpg"
+    },
+    "image_path": "images/Q2877938.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bougaa.jpg/960px-Bougaa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q12204921",
+    "name": "Megres",
+    "names": {
+      "ar": "جبل مقرس",
+      "fr": "Megres",
+      "en": "Megres"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Aïn Abessa",
+    "commune_ar": "عين عباسة",
+    "latitude": 36.3309,
+    "longitude": 5.35446,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q12204921",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1620848,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "Megres — paysage de montagne à Aïn Abessa, Sétif, Algérie.",
+      "ar": "جبل"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q12204921",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%82%D8%B1%D8%B3",
+      "en": "https://en.wikipedia.org/wiki/Muqras_Mountain"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q12204921",
+        "url": "https://www.wikidata.org/wiki/Q12204921",
+        "name": "Megres",
+        "lon": 5.35446,
+        "lat": 36.3309,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:مقرس من جهة عين عباسة (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%82%D8%B1%D8%B3_%D9%85%D9%86_%D8%AC%D9%87%D8%A9_%D8%B9%D9%8A%D9%86_%D8%B9%D8%A8%D8%A7%D8%B3%D8%A9_(1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%D9%85%D9%82%D8%B1%D8%B3_%D9%85%D9%86_%D8%AC%D9%87%D8%A9_%D8%B9%D9%8A%D9%86_%D8%B9%D8%A8%D8%A7%D8%B3%D8%A9_%281%29.jpg/960px-%D9%85%D9%82%D8%B1%D8%B3_%D9%85%D9%86_%D8%AC%D9%87%D8%A9_%D8%B9%D9%8A%D9%86_%D8%B9%D8%A8%D8%A7%D8%B3%D8%A9_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Nehaoua",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/%D9%85%D9%82%D8%B1%D8%B3_%D9%85%D9%86_%D8%AC%D9%87%D8%A9_%D8%B9%D9%8A%D9%86_%D8%B9%D8%A8%D8%A7%D8%B3%D8%A9_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "2f66d90b329d4261e422f239420701a8a18e2fb3e064661cf2e62b33b1fc3767",
+      "width": 960,
+      "height": 467,
+      "path": "images/Q12204921.jpg"
+    },
+    "image_path": "images/Q12204921.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%D9%85%D9%82%D8%B1%D8%B3_%D9%85%D9%86_%D8%AC%D9%87%D8%A9_%D8%B9%D9%8A%D9%86_%D8%B9%D8%A8%D8%A7%D8%B3%D8%A9_%281%29.jpg/960px-%D9%85%D9%82%D8%B1%D8%B3_%D9%85%D9%86_%D8%AC%D9%87%D8%A9_%D8%B9%D9%8A%D9%86_%D8%B9%D8%A8%D8%A7%D8%B3%D8%A9_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3321676",
+    "name": "mont Babor",
+    "names": {
+      "ar": "جبل بابور",
+      "fr": "mont Babor",
+      "en": "mount Babor"
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Babor",
+    "commune_ar": "بابور",
+    "latitude": 36.5017,
+    "longitude": 5.47417,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3321676",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1620770,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "montagne de la chaîne des Babors",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q3321676",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A8%D8%A7%D8%A8%D9%88%D8%B1",
+      "fr": "https://fr.wikipedia.org/wiki/Mont_Babor"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3321676",
+        "url": "https://www.wikidata.org/wiki/Q3321676",
+        "name": "mont Babor",
+        "lon": 5.47417,
+        "lat": 36.5017,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Adrar n Babor seg igenni.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Adrar_n_Babor_seg_igenni.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Adrar_n_Babor_seg_igenni.jpg/330px-Adrar_n_Babor_seg_igenni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bilalbouyahia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/03/Adrar_n_Babor_seg_igenni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "4dcfa371018a91d7005aea9f474c8ede3317d2a537bb75fab988096f2ccac948",
+      "width": 330,
+      "height": 186,
+      "path": "images/Q3321676.jpg"
+    },
+    "image_path": "images/Q3321676.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Adrar_n_Babor_seg_igenni.jpg/330px-Adrar_n_Babor_seg_igenni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4824306221",
+    "name": "Musée Beni fouda Allalouche Hamadi",
+    "names": {
+      "ar": "متحف علالوش حمادي",
+      "fr": "Musée Beni fouda Allalouche Hamadi",
+      "en": null
+    },
+    "aliases": [
+      "متحف علالوش حمادي"
+    ],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Beni Fouda",
+    "commune_ar": "بني فودة",
+    "latitude": 36.2832898,
+    "longitude": 5.6112635,
+    "coordinate_source": "https://www.openstreetmap.org/node/4824306221",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1618261,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée Beni fouda Allalouche Hamadi — museum in Beni Fouda, Sétif, Algeria.",
+      "fr": "Musée Beni fouda Allalouche Hamadi — musée à Beni Fouda, Sétif, Algérie.",
+      "ar": "متحف علالوش حمادي — متحف في بني فودة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4824306221",
+        "url": "https://www.openstreetmap.org/node/4824306221",
+        "name": "متحف علالوش حمادي",
+        "lon": 5.6112635,
+        "lat": 36.2832898,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w181330946",
+    "name": "Musée municipal",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "El Eulma",
+    "commune_ar": "العلمة",
+    "latitude": 36.1532291,
+    "longitude": 5.6880071,
+    "coordinate_source": "https://www.openstreetmap.org/way/181330946",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1617600,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée municipal — museum in El Eulma, Sétif, Algeria.",
+      "fr": "Musée municipal — musée à El Eulma, Sétif, Algérie.",
+      "ar": "Musée municipal — متحف في العلمة، سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w181330946",
+        "url": "https://www.openstreetmap.org/way/181330946",
+        "name": "Musée municipal",
+        "lon": 5.6880071,
+        "lat": 36.1532291,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w277170491",
+    "name": "Parc d'Attraction Sétifis",
+    "names": {
+      "ar": "حديقة التسلية سيتيفيس",
+      "fr": "Parc d'Attraction Sétifis",
+      "en": null
+    },
+    "aliases": [
+      "Parc d'Attraction Sétifis; حديقة التسلية سيتيفيس"
+    ],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Sétif",
+    "commune_ar": "سطيف",
+    "latitude": 36.1926433,
+    "longitude": 5.4068008,
+    "coordinate_source": "https://www.openstreetmap.org/way/277170491",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1617602,
+    "category": "theme_park",
+    "category_labels": {
+      "en": "Amusement park",
+      "fr": "Parc de loisirs",
+      "ar": "حديقة ترفيهية"
+    },
+    "description": {
+      "en": "Parc d'Attraction Sétifis — amusement park in Sétif, Algeria.",
+      "fr": "Parc d'Attraction Sétifis — parc de loisirs à Sétif, Algérie.",
+      "ar": "حديقة التسلية سيتيفيس — حديقة ترفيهية في سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "leisure",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 180,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "fee": "yes",
+    "charge": null,
+    "difficulty": null,
+    "website": "https://parkmallsetif-dz.com/",
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "theme_park",
+      "description": "Parc de 47 ha comprenant des attractions, un zoo et un lac artificie"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w277170491",
+        "url": "https://www.openstreetmap.org/way/277170491",
+        "name": "Parc d'Attraction Sétifis; حديقة التسلية سيتيفيس",
+        "lon": 5.4068008,
+        "lat": 36.1926433,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n1576520380",
+    "name": "Zoo de Sétif",
+    "names": {
+      "ar": "حديقة حيوانات سطيف",
+      "fr": "Zoo de Sétif",
+      "en": null
+    },
+    "aliases": [
+      "Zoo de Sétif;حديقة حيوانات"
+    ],
+    "wilaya_code": "19",
+    "wilaya": "Sétif",
+    "wilaya_ar": "سطيف",
+    "legacy_wilaya_code": "19",
+    "commune": "Sétif",
+    "commune_ar": "سطيف",
+    "latitude": 36.1945329,
+    "longitude": 5.4067468,
+    "coordinate_source": "https://www.openstreetmap.org/node/1576520380",
+    "wilaya_osm_relation": 1278747,
+    "commune_osm_relation": 1617602,
+    "category": "zoo",
+    "category_labels": {
+      "en": "Wildlife park or aquarium",
+      "fr": "Parc animalier ou aquarium",
+      "ar": "حديقة حيوانات أو أكواريوم"
+    },
+    "description": {
+      "en": "Zoo de Sétif — wildlife park or aquarium in Sétif, Algeria.",
+      "fr": "Zoo de Sétif — parc animalier ou aquarium à Sétif, Algérie.",
+      "ar": "حديقة حيوانات سطيف — حديقة حيوانات أو أكواريوم في سطيف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "wildlife",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": "yes",
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "zoo"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1576520380",
+        "url": "https://www.openstreetmap.org/node/1576520380",
+        "name": "Zoo de Sétif;حديقة حيوانات",
+        "lon": 5.4067468,
+        "lat": 36.1945329,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

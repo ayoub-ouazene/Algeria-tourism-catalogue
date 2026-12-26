@@ -1,0 +1,44 @@
+# Place ID or OSM node | display name | category | circuit | source | estimated physical effort | access | why visit
+5483793267|Assekrem|mountain|Atakor|assikel|moderate|4wd_walk|Look across a skyline of volcanic towers from the plateau above the Atakor. The mapped summit is separate from the refuge.
+8329606618|Gueltas d’Afilal|wetland|Atakor|assikel|moderate|4wd_walk|A chain of pools occupies hollows in dark lava. Water levels change with recent rains.
+2737380733|Akar-Akar|mountain|Atakor|tanez|hard|supported_trek|Volcanic rock towers rise from the plateau at the start of an Atakor walking circuit. The point marks the mountain, not a climbing route.
+5178496637|Oued Tameskrest|waterfall|Atakor|tame|moderate|4wd_walk|A seasonal cascade cuts through a rocky desert valley. Expect exposed rock when the channel is dry.
+1574871522|Oasis de Tazrouk|oasis|Atakor|assikel|moderate|4wd_walk|Market gardens and fruit trees occupy a high valley among the volcanic mountains. The village is a reference point for the oasis.
+316488456|El Ghessour|geology|Tassili du Hoggar|tanez|hard|supported_trek|Explore the plateau on foot between eroded formations, a cave and a natural pool.
+316488457|Tin Akachaker|geology|Tassili du Hoggar|tanez|hard|supported_trek|Sand gathers around isolated towers of weathered stone along the trek from El Ghessour.
+316488458|Tagrera|geology|Tassili du Hoggar|tanez|hard|supported_trek|A walking stage through sandstone formations and dunes between Tin Akachaker and the Tin Tarabine valley.
+316491235|Youf Ahakit|valley|Tassili du Hoggar|tanez|hard|supported_trek|The wadi opens a route through the sculpted rock of the Tin Tarabine region, reached by a mix of desert driving and walking.
+316491238|Youf Aghlal|valley|Tassili du Hoggar|tanez|hard|supported_trek|An overnight trekking stage follows a dry valley through isolated sandstone outcrops.
+Q822326|Tahat|mountain|Atakor|tahat|hard|supported_trek|The highest summit in Algeria rises over the volcanic Atakor. Treat the ascent as a separate mountain objective.
+Q26399|Hoggar|mountain|Atakor|assikel|variable|4wd_walk|A broad volcanic massif with lava flows, high plateaus and isolated rock spires. Choose a specific excursion before routing.
+7640242700|Akba Tafilalet|mountain|Tassili plateau|sefar|hard|supported_trek|The pass climbs through a steep canyon from the desert floor to the plateau, with views back towards Erg Admer.
+7981159722|Tamrit|geology|Tassili plateau|sefar|hard|supported_trek|Ancient Saharan cypresses survive between sandstone corridors near prehistoric rock shelters.
+Q22689835|Séfar|archaeology|Tassili plateau|sefar|hard|supported_trek|Natural sandstone passageways surround painted shelters. A multi-day walk and a guide familiar with protected sites are central to this visit.
+7077832040|Jabbaren|archaeology|Tassili plateau|assikel|hard|trek|A steep approach leads onto the plateau to see prehistoric paintings among sandstone outcrops.
+8644064352|Abri d’Ihéren|archaeology|North Tassili|iheren|variable|protected_site|The paintings here give their name to a distinctive style of Saharan pastoral rock art. Check conservation restrictions before planning a visit.
+7105709188|Plateau de Dider|archaeology|North Tassili|iherir|moderate|4wd_walk|Rock engravings and open stone plains form a striking contrast with the nearby oasis valleys.
+5474276856|Vallée d’Iherir|oasis|North Tassili|iherir|moderate|4wd_walk|Palm groves and pools lie between steep rock walls. The village marks the valley rather than a trail entrance.
+7072488783|Canyon d’Idaran|valley|North Tassili|idaran|moderate|4wd_walk|Explore a narrow side valley near Iherir where flat stone shelves alternate with seasonal pools.
+5622534124|Guelta d’Essendilène|wetland|North Tassili|iherir|moderate|4wd_walk|A walk between canyon walls and oleanders ends at a sheltered desert pool. The level of the pool varies.
+osm-n7305459189|Canyon d’Essendilène|geology|North Tassili|iherir|moderate|4wd_walk|Erosion has cut deep sandstone passages around an oleander-lined wadi. The canyon and the guelta belong on the same outing.
+osm-n1159638056|Tikoubaouine|geology|North Tassili|iherir|moderate|4wd_walk|Sandstone needles and arches make a natural sculpture garden where sandy tracks give way to short walks.
+7104424674|Cathédrale de Tamezguida|geology|Tadrart Rouge|red|moderate|4wd_walk|Several large natural arches form a cathedral-like opening on the approach to Tissataka.
+osm-n316501708|Canyon de Tissataka|geology|Tadrart Rouge|red|moderate|4wd_walk|A narrow desert canyon on the return leg through the red sandstone formations of the Tadrart.
+osm-n316499809|Dunes de Tin Merzouga|dunes|Tadrart Rouge|red|hard|4wd_walk|A broad amphitheatre of red dunes surrounds a high sand ridge. The optional climb through loose sand is strenuous.
+osm-n316496849|Dunes de Moul n’Aga|dunes|Tadrart Rouge|red|moderate|4wd_walk|Golden dunes meet cliffs and the entrance to In Djerane. Walking stages can be combined with a supported vehicle circuit.
+osm-n316499806|Art rupestre de Bouhadian|archaeology|Tadrart Rouge|red|moderate|4wd_walk|Rock paintings lie near paired natural openings formed by erosion in the surrounding sandstone.
+Q18210461|Tadrart Rouge|mountain|Tadrart Rouge|red|variable|4wd_walk|Red dunes, canyons and rock shelters span a multi-day desert circuit. This is a regional marker.
+5399361157|Plateau de Tikjda|mountain|Djurdjura|dj|moderate|mountain_walk|A high cedar plateau near the national sports centre offers shorter forest outings and access to limestone mountain trails.
+1182372902|Djebel Haïzer|mountain|Djurdjura|hai|hard|mountain_trek|The high limestone massif rises above the Tala Guilef approach. The plateau walk and summit are different objectives.
+1194355952|Pic Timedouine|mountain|Djurdjura|tim|hard|mountain_trek|The high crest above Tikjda overlooks the deeply folded limestone relief. Check snow and visibility before considering a summit day.
+6533778785|Plateau d’Aswel|mountain|Djurdjura|aswel|moderate|mountain_walk|An open upland meadow surrounded by karst formations. Stay on established surface trails near the cave shafts.
+Q3216533|Lalla Khedidja|mountain|Djurdjura|dj|hard|mountain_trek|The highest summit of the Djurdjura rewards a sustained climb with wide views of the surrounding ridges.
+Q23812148|Lac Agoulmim|lake|Djurdjura|dj|moderate|mountain_trek|A seasonal mountain lake in a limestone basin. Water levels and snow cover change substantially through the year.
+Q4115846|Djebel Chélia|mountain|Aurès|chelia|hard|mountain_trek|Cedar woodland gives way to higher, exposed slopes on the ascent to the summit of the Aurès.
+Q2852383|Anou Boussouil|cave|Djurdjura|aswel|technical|specialist_only|A deep vertical karst system under the Aswel plateau. Underground access is a specialist caving expedition.
+1573475014|Ksar d’Aghlad|ksar|Gourara|agh|moderate|oasis_walk|Explore earthen architecture above the palm grove and compare the old fortified settlement with its cultivated surroundings.
+1573475056|Palmeraie d’Ouled Saïd|oasis|Gourara|agh|moderate|oasis_walk|Traditional underground water channels supply the palm gardens. Visit the irrigation works with a local host.
+1573475071|Ksar d’Ighzer|ksar|Gourara|igh|moderate|oasis_walk|An earthen settlement above the oasis offers a close look at Gourara building traditions and the surrounding palm gardens.
+264575953|Vieille ville de Timimoun|ksar|Gourara|timimoun|moderate|oasis_walk|Red earthen streets and the edge of the palm groves show how the town developed around its oasis.
+1316612080|Oasis de Brézina|oasis|El Bayadh|brezina|moderate|oasis_walk|Rocky desert ridges frame a palm oasis where the high steppe gives way to the Sahara.
+7188629085|Cascades de Tifrit|waterfall|Saïda|tifrit|variable|nature_walk|The cascades and surrounding rock make a natural stop outside Saïda. Check seasonal flow before setting out.

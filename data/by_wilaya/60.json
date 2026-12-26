@@ -1,0 +1,108 @@
+[
+  {
+    "id": "osm-w745689500",
+    "name": "Site archéologique de Tobna",
+    "names": {
+      "ar": "المنطقة الاثرية طبنة",
+      "fr": "Site archéologique de Tobna",
+      "en": null
+    },
+    "aliases": [
+      "المنطقة الاثرية طبنة"
+    ],
+    "wilaya_code": "60",
+    "wilaya": "Barika",
+    "wilaya_ar": "بريكة",
+    "legacy_wilaya_code": "05",
+    "commune": "Barika",
+    "commune_ar": "بريكة",
+    "latitude": 35.3546322,
+    "longitude": 5.3538359,
+    "coordinate_source": "https://www.openstreetmap.org/way/745689500",
+    "wilaya_osm_relation": 20419608,
+    "commune_osm_relation": 5176213,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Site archéologique de Tobna — archaeological site in Barika, Algeria.",
+      "fr": "Site archéologique de Tobna — site archéologique à Barika, Algérie.",
+      "ar": "المنطقة الاثرية طبنة — موقع أثري في بريكة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "leisure": "park"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w745689500",
+        "url": "https://www.openstreetmap.org/way/745689500",
+        "name": "المنطقة الاثرية طبنة",
+        "lon": 5.3538359,
+        "lat": 35.3546322,
+        "distance_m": 0
+      },
+      {
+        "provider": "horizons",
+        "url": "https://www.horizons.dz/wp-content/uploads/2024/07/21-07-2024.pdf#page=10",
+        "name": "Site archéologique de Tobna"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

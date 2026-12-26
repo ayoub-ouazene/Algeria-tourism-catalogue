@@ -1,0 +1,351 @@
+﻿legacy_wilaya_code,name,source,linked_id,status
+01,Ksour du Touat,https://ont.dz/fr/destination/adrar-wilaya/,,unmatched
+01,Foggaras,https://ont.dz/fr/destination/adrar-wilaya/,,unmatched
+01,Oasis de palmiers,https://ont.dz/fr/destination/adrar-wilaya/,,unmatched
+01,Ville d'Adrar,https://ont.dz/fr/destination/adrar-wilaya/,,unmatched
+01,Reggane et les oasis du Sud,https://ont.dz/fr/destination/adrar-wilaya/,,unmatched
+01,Erg Chech et les hamadas,https://ont.dz/fr/destination/adrar-wilaya/,,unmatched
+02,Ténès,https://ont.dz/fr/destination/chlef-wilaya/,,unmatched
+02,Plages de Beni Haoua et d'El Keltat,https://ont.dz/fr/destination/chlef-wilaya/,,unmatched
+02,Oued Chélif,https://ont.dz/fr/destination/chlef-wilaya/,,unmatched
+02,Monts Ouarsenis,https://ont.dz/fr/destination/chlef-wilaya/,,unmatched
+02,Ville de Chlef,https://ont.dz/fr/destination/chlef-wilaya/,,unmatched
+02,Littoral de la wilaya,https://ont.dz/fr/destination/chlef-wilaya/,,unmatched
+03,Le vieux ksar de Laghouat,https://ont.dz/fr/destination/laghouat-wilaya/,,unmatched
+03,Les palmeraies et l'oued Mzi,https://ont.dz/fr/destination/laghouat-wilaya/,,unmatched
+03,Aïn Madhi,https://ont.dz/fr/destination/laghouat-wilaya/,,unmatched
+03,Ksar El Hirane,https://ont.dz/fr/destination/laghouat-wilaya/,,unmatched
+03,Les monts de l'Atlas saharien,https://ont.dz/fr/destination/laghouat-wilaya/,,unmatched
+03,Les gravures rupestres,https://ont.dz/fr/destination/laghouat-wilaya/,,unmatched
+04,Aïn Beïda,https://ont.dz/fr/destination/oum-el-bouaghi-wilaya/,,unmatched
+04,Aïn M'lila,https://ont.dz/fr/destination/oum-el-bouaghi-wilaya/,,unmatched
+04,Siga antique,https://ont.dz/fr/destination/oum-el-bouaghi-wilaya/,,unmatched
+04,Reliefs de la wilaya,https://ont.dz/fr/destination/oum-el-bouaghi-wilaya/,,unmatched
+04,Sebkhas méridionales,https://ont.dz/fr/destination/oum-el-bouaghi-wilaya/,,unmatched
+04,Plaines d'Oum El Bouaghi,https://ont.dz/fr/destination/oum-el-bouaghi-wilaya/,,unmatched
+05,Ruines de Timgad,https://ont.dz/fr/destination/batna-wilaya/,Q459629,corroborated
+05,Lambèse,https://ont.dz/fr/destination/batna-wilaya/,Q1309744,corroborated
+05,Gorges de Ghoufi,https://ont.dz/fr/destination/batna-wilaya/,Q960102,corroborated
+05,Monts Aurès,https://ont.dz/fr/destination/batna-wilaya/,Q62624,corroborated
+05,Oued Abdi,https://ont.dz/fr/destination/batna-wilaya/,,unmatched
+05,Ville de Batna,https://ont.dz/fr/destination/batna-wilaya/,,unmatched
+06,Yemma Gouraya,https://ont.dz/fr/destination/bejaia-wilaya/,Q3572154,corroborated
+06,Cap Carbon,https://ont.dz/fr/destination/bejaia-wilaya/,,unmatched
+06,Casbah de Béjaïa et Bab El Bahr,https://ont.dz/fr/destination/bejaia-wilaya/,Q21511925,corroborated
+06,Tour Moussa,https://ont.dz/fr/destination/bejaia-wilaya/,Q124425851,corroborated
+06,Cascades de Kefrida,https://ont.dz/fr/destination/bejaia-wilaya/,Q2940882,corroborated
+06,Ziama Mansouriah et les grottes merveilleuses,https://ont.dz/fr/destination/bejaia-wilaya/,,unmatched
+06,Plages de Tighremt et d'Aokas,https://ont.dz/fr/destination/bejaia-wilaya/,,unmatched
+07,Oasis des Ziban,https://ont.dz/fr/destination/biskra-wilaya/,,unmatched
+07,Sidi Okba,https://ont.dz/fr/destination/biskra-wilaya/,,unmatched
+07,Balcons d'El Kantara,https://ont.dz/fr/destination/biskra-wilaya/,,unmatched
+07,Tolga,https://ont.dz/fr/destination/biskra-wilaya/,,unmatched
+07,Thermes minéraux de Biskra,https://ont.dz/fr/destination/biskra-wilaya/,,unmatched
+07,Vieille ville de Biskra,https://ont.dz/fr/destination/biskra-wilaya/,,unmatched
+08,Oasis de Taghit,https://ont.dz/fr/destination/bechar-wilaya/,,unmatched
+08,Oued Saoura,https://ont.dz/fr/destination/bechar-wilaya/,,unmatched
+08,Ksour de la région,https://ont.dz/fr/destination/bechar-wilaya/,,unmatched
+08,Gravures rupestres,https://ont.dz/fr/destination/bechar-wilaya/,,unmatched
+08,Ville de Béchar,https://ont.dz/fr/destination/bechar-wilaya/,,unmatched
+08,Hamadas et dunes,https://ont.dz/fr/destination/bechar-wilaya/,,unmatched
+09,Parc national de Chréa,https://ont.dz/fr/destination/blida-wilaya/,Q2671600,corroborated
+09,Village de Chréa,https://ont.dz/fr/destination/blida-wilaya/,,unmatched
+09,Place des Mûriers de Blida,https://ont.dz/fr/destination/blida-wilaya/,,unmatched
+09,Oued El Kébir,https://ont.dz/fr/destination/blida-wilaya/,,unmatched
+09,Vergers de la Mitidja,https://ont.dz/fr/destination/blida-wilaya/,,unmatched
+09,Hammam Melouane,https://ont.dz/fr/destination/blida-wilaya/,wv-e46ed2eed64f7407,corroborated
+10,Tikjda,https://ont.dz/fr/destination/bouira-wilaya/,,unmatched
+10,Monts du Djurdjura,https://ont.dz/fr/destination/bouira-wilaya/,,unmatched
+10,Sour El Ghozlane,https://ont.dz/fr/destination/bouira-wilaya/,,unmatched
+10,Forêts de la wilaya,https://ont.dz/fr/destination/bouira-wilaya/,,unmatched
+10,El Achir et l'oued Isser,https://ont.dz/fr/destination/bouira-wilaya/,,unmatched
+10,Villages de montagne,https://ont.dz/fr/destination/bouira-wilaya/,,unmatched
+11,Assekrem,https://ont.dz/fr/destination/tamanrasset-wilaya/,,unmatched
+11,Monts du Hoggar,https://ont.dz/fr/destination/tamanrasset-wilaya/,Q26399,corroborated
+11,Mont Tahat,https://ont.dz/fr/destination/tamanrasset-wilaya/,Q822326,corroborated
+11,Oasis de Tamanrasset,https://ont.dz/fr/destination/tamanrasset-wilaya/,,unmatched
+11,Abalessa et le tombeau de Tin Hinan,https://ont.dz/fr/destination/tamanrasset-wilaya/,Q3531165,corroborated
+11,Vallées et oasis du Hoggar,https://ont.dz/fr/destination/tamanrasset-wilaya/,,unmatched
+12,Arc de Caracalla,https://ont.dz/fr/destination/tebessa-wilaya/,Q3621773,corroborated
+12,Rempart byzantin,https://ont.dz/fr/destination/tebessa-wilaya/,,unmatched
+12,Temple de Minerve,https://ont.dz/fr/destination/tebessa-wilaya/,osm-w262617548,corroborated
+12,Basilique chrétienne,https://ont.dz/fr/destination/tebessa-wilaya/,,unmatched
+12,Monts des Nemencha,https://ont.dz/fr/destination/tebessa-wilaya/,,unmatched
+12,Oasis de Negrine,https://ont.dz/fr/destination/tebessa-wilaya/,,unmatched
+13,Palais de Mechouar,https://ont.dz/fr/destination/tlemcen-wilaya/,Q3360854,corroborated
+13,Mosquée et mausolée de Sidi Boumediene,https://ont.dz/fr/destination/tlemcen-wilaya/,Q3324878,corroborated
+13,Mansourah,https://ont.dz/fr/destination/tlemcen-wilaya/,,unmatched
+13,Grande Mosquée,https://ont.dz/fr/destination/tlemcen-wilaya/,,unmatched
+13,Cascades d'El Ourit,https://ont.dz/fr/destination/tlemcen-wilaya/,Q38428,corroborated
+13,Grottes de Beni Add,https://ont.dz/fr/destination/tlemcen-wilaya/,Q16640177,corroborated
+13,Plateau de Lalla Setti,https://ont.dz/fr/destination/tlemcen-wilaya/,osm-n1154360333,corroborated
+14,Mausolées de Djedar,https://ont.dz/fr/destination/tiaret-wilaya/,,unmatched
+14,Haras de Chaouchaoua,https://ont.dz/fr/destination/tiaret-wilaya/,,unmatched
+14,Frenda,https://ont.dz/fr/destination/tiaret-wilaya/,,unmatched
+14,Monts Nador,https://ont.dz/fr/destination/tiaret-wilaya/,,unmatched
+14,Steppes de Tiaret,https://ont.dz/fr/destination/tiaret-wilaya/,,unmatched
+14,Ksar Chellala et Sougueur,https://ont.dz/fr/destination/tiaret-wilaya/,,unmatched
+15,Montagnes du Djurdjura,https://ont.dz/fr/destination/tizi-ouzou-wilaya/,,unmatched
+15,Parc national du Djurdjura,https://ont.dz/fr/destination/tizi-ouzou-wilaya/,Q2580089,corroborated
+15,Villages amazighs,https://ont.dz/fr/destination/tizi-ouzou-wilaya/,,unmatched
+15,Tigzirt et Azeffoun,https://ont.dz/fr/destination/tizi-ouzou-wilaya/,,unmatched
+15,Ville de Tizi Ouzou,https://ont.dz/fr/destination/tizi-ouzou-wilaya/,,unmatched
+15,Oueds et forêts de la wilaya,https://ont.dz/fr/destination/tizi-ouzou-wilaya/,,unmatched
+16,Casbah d'Alger,https://ont.dz/fr/destination/algiers-wilaya/,Q662102,corroborated
+16,Mémorial du Martyr,https://ont.dz/fr/destination/algiers-wilaya/,Q3056085,corroborated
+16,Jardin d'essai du Hamma,https://ont.dz/fr/destination/algiers-wilaya/,Q608638,corroborated
+16,Palais des Raïs (Bastion 23),https://ont.dz/fr/destination/algiers-wilaya/,Q3361082,corroborated
+16,Grande Mosquée et mosquée Ketchaoua,https://ont.dz/fr/destination/algiers-wilaya/,Q2471799,corroborated
+16,La Grande Poste,https://ont.dz/fr/destination/algiers-wilaya/,wv-b65fa0a50b8af88f,corroborated
+16,Musée du Bardo et musée des Antiquités,https://ont.dz/fr/destination/algiers-wilaya/,Q3330730,corroborated
+17,Monts des Ouled Naïl,https://ont.dz/fr/destination/djelfa-wilaya/,Q17747302,corroborated
+17,Gravures rupestres,https://ont.dz/fr/destination/djelfa-wilaya/,,unmatched
+17,Forêts de la wilaya,https://ont.dz/fr/destination/djelfa-wilaya/,,unmatched
+17,Steppes de Djelfa,https://ont.dz/fr/destination/djelfa-wilaya/,,unmatched
+17,Ville de Djelfa,https://ont.dz/fr/destination/djelfa-wilaya/,,unmatched
+17,Oasis et villages du Sud,https://ont.dz/fr/destination/djelfa-wilaya/,,unmatched
+18,Les Grottes Merveilleuses,https://ont.dz/fr/destination/jijel-wilaya/,Q23802378,corroborated
+18,La corniche de Jijel,https://ont.dz/fr/destination/jijel-wilaya/,,unmatched
+18,Le parc zoologique d'El Aouana,https://ont.dz/fr/destination/jijel-wilaya/,,unmatched
+18,Les plages d'El Aouana et de Kaâta,https://ont.dz/fr/destination/jijel-wilaya/,,unmatched
+18,Sidi Abdelaziz et Beni Belaïd,https://ont.dz/fr/destination/jijel-wilaya/,,unmatched
+18,Montagnes et forêts de la wilaya,https://ont.dz/fr/destination/jijel-wilaya/,,unmatched
+19,Vestiges de Djemila,https://ont.dz/fr/destination/setif-wilaya/,Q457362,corroborated
+19,Aïn El Fouara,https://ont.dz/fr/destination/setif-wilaya/,osm-n4637947041,corroborated
+19,Monts du Babor,https://ont.dz/fr/destination/setif-wilaya/,,unmatched
+19,Musée de Sétif,https://ont.dz/fr/destination/setif-wilaya/,Q106834544,corroborated
+19,Plaines des Hauts Plateaux,https://ont.dz/fr/destination/setif-wilaya/,,unmatched
+19,Thermes de la wilaya,https://ont.dz/fr/destination/setif-wilaya/,,unmatched
+20,Cascades de Tifrit,https://ont.dz/fr/destination/saida-wilaya/,,unmatched
+20,Hammam Rabbi,https://ont.dz/fr/destination/saida-wilaya/,,unmatched
+20,Montagnes et forêts de Saïda,https://ont.dz/fr/destination/saida-wilaya/,,unmatched
+20,Ville de Saïda,https://ont.dz/fr/destination/saida-wilaya/,,unmatched
+20,Aïn El Hadjar et El Hassasna,https://ont.dz/fr/destination/saida-wilaya/,,unmatched
+20,Sources et oueds de la wilaya,https://ont.dz/fr/destination/saida-wilaya/,,unmatched
+21,Stora,https://ont.dz/fr/destination/skikda-wilaya/,,unmatched
+21,Plage d'Oued El Hajar,https://ont.dz/fr/destination/skikda-wilaya/,,unmatched
+21,Corniche de Skikda,https://ont.dz/fr/destination/skikda-wilaya/,,unmatched
+21,Vieille ville,https://ont.dz/fr/destination/skikda-wilaya/,,unmatched
+21,Collo,https://ont.dz/fr/destination/skikda-wilaya/,,unmatched
+21,Plages de Filfila et Tamenart,https://ont.dz/fr/destination/skikda-wilaya/,,unmatched
+22,Ville de Sidi Bel Abbès,https://ont.dz/fr/destination/sidi-bel-abbes-wilaya/,,unmatched
+22,Monts de Tessala,https://ont.dz/fr/destination/sidi-bel-abbes-wilaya/,,unmatched
+22,Lac de Tessala,https://ont.dz/fr/destination/sidi-bel-abbes-wilaya/,,unmatched
+22,Oued Mekerra,https://ont.dz/fr/destination/sidi-bel-abbes-wilaya/,,unmatched
+22,Telagh et Ibn Badis,https://ont.dz/fr/destination/sidi-bel-abbes-wilaya/,,unmatched
+22,Forêts et plaines de la wilaya,https://ont.dz/fr/destination/sidi-bel-abbes-wilaya/,,unmatched
+23,Vestiges d'Hippone,https://ont.dz/fr/destination/annaba-wilaya/,Q858024,corroborated
+23,Basilique Saint-Augustin,https://ont.dz/fr/destination/annaba-wilaya/,Q1015167,corroborated
+23,Corniche d'Annaba,https://ont.dz/fr/destination/annaba-wilaya/,,unmatched
+23,La vieille ville,https://ont.dz/fr/destination/annaba-wilaya/,,unmatched
+23,Seraïdi et le mont Edough,https://ont.dz/fr/destination/annaba-wilaya/,,unmatched
+23,Chetaïbi,https://ont.dz/fr/destination/annaba-wilaya/,,unmatched
+24,Cascade de Hammam Debagh,https://ont.dz/fr/destination/guelma-wilaya/,osm-w316743940,corroborated
+24,Théâtre romain de Guelma,https://ont.dz/fr/destination/guelma-wilaya/,Q101116126,corroborated
+24,Stations thermales de la wilaya,https://ont.dz/fr/destination/guelma-wilaya/,,unmatched
+24,Oued Seybouse,https://ont.dz/fr/destination/guelma-wilaya/,,unmatched
+24,Vestiges antiques de la wilaya,https://ont.dz/fr/destination/guelma-wilaya/,,unmatched
+24,Montagnes et forêts de la wilaya,https://ont.dz/fr/destination/guelma-wilaya/,,unmatched
+25,Les ponts de Constantine,https://ont.dz/fr/destination/constantine-wilaya/,,unmatched
+25,Le palais d'Ahmed Bey,https://ont.dz/fr/destination/constantine-wilaya/,osm-w312325317,corroborated
+25,La vieille ville et la Souika,https://ont.dz/fr/destination/constantine-wilaya/,,unmatched
+25,La mosquée de l'Émir Abdelkader,https://ont.dz/fr/destination/constantine-wilaya/,Q3846204,corroborated
+25,Le monument commémoratif,https://ont.dz/fr/destination/constantine-wilaya/,,unmatched
+25,Tiddis,https://ont.dz/fr/destination/constantine-wilaya/,Q1396850,corroborated
+26,La vieille ville de Médéa,https://ont.dz/fr/destination/medea-wilaya/,,unmatched
+26,Les monts du Titteri,https://ont.dz/fr/destination/medea-wilaya/,,unmatched
+26,Le parc national de Chréa,https://ont.dz/fr/destination/medea-wilaya/,,unmatched
+26,Tibhirine,https://ont.dz/fr/destination/medea-wilaya/,,unmatched
+26,Mouzaïa et Berrouaghia,https://ont.dz/fr/destination/medea-wilaya/,,unmatched
+26,Vallées et forêts de la wilaya,https://ont.dz/fr/destination/medea-wilaya/,,unmatched
+27,Quartier de Tijditt,https://ont.dz/fr/destination/mostaganem-wilaya/,,unmatched
+27,Tour des Turcs,https://ont.dz/fr/destination/mostaganem-wilaya/,,unmatched
+27,Plages de Salamandre et Kharouba,https://ont.dz/fr/destination/mostaganem-wilaya/,,unmatched
+27,Sidi Lakhdar,https://ont.dz/fr/destination/mostaganem-wilaya/,,unmatched
+27,Port de Mostaganem,https://ont.dz/fr/destination/mostaganem-wilaya/,,unmatched
+27,Oued Chélif et son embouchure,https://ont.dz/fr/destination/mostaganem-wilaya/,,unmatched
+28,Qal'a des Beni Hammad,https://ont.dz/fr/destination/msila-wilaya/,Q500367,corroborated
+28,Bou Saâda,https://ont.dz/fr/destination/msila-wilaya/,,unmatched
+28,Chott el-Hodna,https://ont.dz/fr/destination/msila-wilaya/,,unmatched
+28,Monts des Maadid,https://ont.dz/fr/destination/msila-wilaya/,,unmatched
+28,Ville de M'Sila,https://ont.dz/fr/destination/msila-wilaya/,,unmatched
+28,Oasis et ksour de la wilaya,https://ont.dz/fr/destination/msila-wilaya/,,unmatched
+29,Vieille ville de Mascara,https://ont.dz/fr/destination/mascara-wilaya/,,unmatched
+29,El Guettana,https://ont.dz/fr/destination/mascara-wilaya/,,unmatched
+29,Bouhanifia,https://ont.dz/fr/destination/mascara-wilaya/,,unmatched
+29,Tighennif,https://ont.dz/fr/destination/mascara-wilaya/,Q7801608,corroborated
+29,Plaine de Ghriss,https://ont.dz/fr/destination/mascara-wilaya/,,unmatched
+29,Monts des Beni Chougrane,https://ont.dz/fr/destination/mascara-wilaya/,Q557016,corroborated
+30,Vieux ksar de Ouargla,https://ont.dz/fr/destination/ouargla-wilaya/,,unmatched
+30,Palmeraies,https://ont.dz/fr/destination/ouargla-wilaya/,,unmatched
+30,Lacs de Ouargla,https://ont.dz/fr/destination/ouargla-wilaya/,,unmatched
+30,Sedrata,https://ont.dz/fr/destination/ouargla-wilaya/,,unmatched
+30,Hassi Messaoud,https://ont.dz/fr/destination/ouargla-wilaya/,,unmatched
+30,Dunes et hamadas,https://ont.dz/fr/destination/ouargla-wilaya/,,unmatched
+31,Fort de Santa Cruz et sa chapelle,https://ont.dz/fr/destination/oran-wilaya/,Q524667,corroborated
+31,Quartier de Sidi El Houari,https://ont.dz/fr/destination/oran-wilaya/,,unmatched
+31,La façade maritime,https://ont.dz/fr/destination/oran-wilaya/,,unmatched
+31,Cathédrale du Sacré-Cœur,https://ont.dz/fr/destination/oran-wilaya/,wv-1d3b5ad4763884ca,corroborated
+31,Plages d'Aïn El Turk et des Andalouses,https://ont.dz/fr/destination/oran-wilaya/,,unmatched
+31,Mont Murdjadjo,https://ont.dz/fr/destination/oran-wilaya/,Q687029,corroborated
+32,Oasis de Brézina,https://ont.dz/fr/destination/el-bayadh-wilaya/,,unmatched
+32,Gravures rupestres de Rqassa,https://ont.dz/fr/destination/el-bayadh-wilaya/,,unmatched
+32,Montagnes de l'Atlas saharien,https://ont.dz/fr/destination/el-bayadh-wilaya/,,unmatched
+32,Ville d'El Bayadh,https://ont.dz/fr/destination/el-bayadh-wilaya/,,unmatched
+32,Ksour et villages de la wilaya,https://ont.dz/fr/destination/el-bayadh-wilaya/,,unmatched
+32,Steppes d'El Bayadh,https://ont.dz/fr/destination/el-bayadh-wilaya/,,unmatched
+33,Tassili n'Ajjer,https://ont.dz/fr/destination/illizi-wilaya/,Q190048,corroborated
+33,Peintures et gravures rupestres,https://ont.dz/fr/destination/illizi-wilaya/,,unmatched
+33,Oasis d'Iherir,https://ont.dz/fr/destination/illizi-wilaya/,gn-2493547,review
+33,Forêts de pierre,https://ont.dz/fr/destination/illizi-wilaya/,,unmatched
+33,Ville d'Illizi,https://ont.dz/fr/destination/illizi-wilaya/,,unmatched
+33,Oueds et dunes de la wilaya,https://ont.dz/fr/destination/illizi-wilaya/,,unmatched
+34,Monts des Bibans,https://ont.dz/fr/destination/bordj-bou-arreridj-wilaya/,,unmatched
+34,Medjana,https://ont.dz/fr/destination/bordj-bou-arreridj-wilaya/,,unmatched
+34,Hammam El Biban,https://ont.dz/fr/destination/bordj-bou-arreridj-wilaya/,,unmatched
+34,Barrage d'Aïn Zada,https://ont.dz/fr/destination/bordj-bou-arreridj-wilaya/,,unmatched
+34,Ville de Bordj Bou Arreridj,https://ont.dz/fr/destination/bordj-bou-arreridj-wilaya/,,unmatched
+34,Plaines de la wilaya,https://ont.dz/fr/destination/bordj-bou-arreridj-wilaya/,,unmatched
+35,Dellys la vieille,https://ont.dz/fr/destination/boumerdes-wilaya/,,unmatched
+35,Plages de Zemmouri,https://ont.dz/fr/destination/boumerdes-wilaya/,,unmatched
+35,Corso et Bordj Menaïel,https://ont.dz/fr/destination/boumerdes-wilaya/,,unmatched
+35,Ville de Boumerdès,https://ont.dz/fr/destination/boumerdes-wilaya/,,unmatched
+35,Forêts et collines de la wilaya,https://ont.dz/fr/destination/boumerdes-wilaya/,,unmatched
+35,Port de Dellys,https://ont.dz/fr/destination/boumerdes-wilaya/,,unmatched
+36,Parc national d'El Kala,https://ont.dz/fr/destination/el-tarf-wilaya/,Q650992,corroborated
+36,Ville d'El Kala,https://ont.dz/fr/destination/el-tarf-wilaya/,,unmatched
+36,"Lacs Tonga, Mellah et Oubeïra",https://ont.dz/fr/destination/el-tarf-wilaya/,,unmatched
+36,Plages de la wilaya,https://ont.dz/fr/destination/el-tarf-wilaya/,,unmatched
+36,Forêts de la wilaya,https://ont.dz/fr/destination/el-tarf-wilaya/,,unmatched
+36,Hammam Sidi Trad,https://ont.dz/fr/destination/el-tarf-wilaya/,,unmatched
+37,Ville de Tindouf,https://ont.dz/fr/destination/tindouf-wilaya/,,unmatched
+37,Hamadas et oueds,https://ont.dz/fr/destination/tindouf-wilaya/,,unmatched
+37,Patrimoine bédouin,https://ont.dz/fr/destination/tindouf-wilaya/,,unmatched
+37,Anciennes routes caravanières,https://ont.dz/fr/destination/tindouf-wilaya/,,unmatched
+37,Paysages sahariens,https://ont.dz/fr/destination/tindouf-wilaya/,,unmatched
+38,Parc national de Theniet El Had,https://ont.dz/fr/destination/tissemsilt-wilaya/,Q429470,corroborated
+38,Forêts de cèdres,https://ont.dz/fr/destination/tissemsilt-wilaya/,,unmatched
+38,Monts de l'Ouarsenis,https://ont.dz/fr/destination/tissemsilt-wilaya/,,unmatched
+38,Ville de Tissemsilt,https://ont.dz/fr/destination/tissemsilt-wilaya/,,unmatched
+38,Bordj Bounaama et Lardjem,https://ont.dz/fr/destination/tissemsilt-wilaya/,,unmatched
+38,Sources et oueds de la wilaya,https://ont.dz/fr/destination/tissemsilt-wilaya/,,unmatched
+39,Les ghoutan,https://ont.dz/fr/destination/el-oued-wilaya/,,unmatched
+39,Les coupoles de la ville d'El Oued,https://ont.dz/fr/destination/el-oued-wilaya/,,unmatched
+39,Le marché d'El Oued,https://ont.dz/fr/destination/el-oued-wilaya/,,unmatched
+39,Le Grand Erg Oriental,https://ont.dz/fr/destination/el-oued-wilaya/,,unmatched
+39,Les villages anciens du Souf,https://ont.dz/fr/destination/el-oued-wilaya/,,unmatched
+39,Le musée d'El Oued,https://ont.dz/fr/destination/el-oued-wilaya/,,unmatched
+40,Sommet du Chélia,https://ont.dz/fr/destination/khenchela-wilaya/,,unmatched
+40,Forêts de cèdres,https://ont.dz/fr/destination/khenchela-wilaya/,,unmatched
+40,Hammam Essalihine,https://ont.dz/fr/destination/khenchela-wilaya/,Q2058233,corroborated
+40,Baghaï archéologique,https://ont.dz/fr/destination/khenchela-wilaya/,,unmatched
+40,Oasis de Chechar,https://ont.dz/fr/destination/khenchela-wilaya/,,unmatched
+40,Vallées des Aurès,https://ont.dz/fr/destination/khenchela-wilaya/,,unmatched
+41,Ancienne Thagaste,https://ont.dz/fr/destination/souk-ahras-wilaya/,,unmatched
+41,Madaure archéologique,https://ont.dz/fr/destination/souk-ahras-wilaya/,Q11936307,corroborated
+41,Forêts de la wilaya,https://ont.dz/fr/destination/souk-ahras-wilaya/,,unmatched
+41,Montagnes de Souk Ahras,https://ont.dz/fr/destination/souk-ahras-wilaya/,,unmatched
+41,Sources de la Medjerda,https://ont.dz/fr/destination/souk-ahras-wilaya/,,unmatched
+41,Ville de Souk Ahras,https://ont.dz/fr/destination/souk-ahras-wilaya/,,unmatched
+42,Ruines romaines de Tipaza,https://ont.dz/fr/destination/tipasa-wilaya/,Q3529269,corroborated
+42,Mausolée royal maurétanien,https://ont.dz/fr/destination/tipasa-wilaya/,Q3301866,corroborated
+42,Cherchell,https://ont.dz/fr/destination/tipasa-wilaya/,,unmatched
+42,Mont Chenoua et ses plages,https://ont.dz/fr/destination/tipasa-wilaya/,,unmatched
+42,Port de Tipaza,https://ont.dz/fr/destination/tipasa-wilaya/,,unmatched
+42,Plages de la wilaya,https://ont.dz/fr/destination/tipasa-wilaya/,,unmatched
+43,La vieille ville de Mila,https://ont.dz/fr/destination/mila-wilaya/,,unmatched
+43,Barrage de Beni Haroun,https://ont.dz/fr/destination/mila-wilaya/,,unmatched
+43,Montagnes de Mila,https://ont.dz/fr/destination/mila-wilaya/,,unmatched
+43,Oued Rhumel,https://ont.dz/fr/destination/mila-wilaya/,,unmatched
+43,Chelghoum Laïd et Ferdjioua,https://ont.dz/fr/destination/mila-wilaya/,,unmatched
+43,Villages et vallées de la wilaya,https://ont.dz/fr/destination/mila-wilaya/,,unmatched
+44,Miliana,https://ont.dz/fr/destination/ain-defla-wilaya/,,unmatched
+44,Mont Zaccar,https://ont.dz/fr/destination/ain-defla-wilaya/,Q2423720,corroborated
+44,Hammam Righa,https://ont.dz/fr/destination/ain-defla-wilaya/,,unmatched
+44,Oued Chélif,https://ont.dz/fr/destination/ain-defla-wilaya/,,unmatched
+44,Khemis Miliana,https://ont.dz/fr/destination/ain-defla-wilaya/,,unmatched
+44,Plaines et vergers de la wilaya,https://ont.dz/fr/destination/ain-defla-wilaya/,,unmatched
+45,Aïn Sefra,https://ont.dz/fr/destination/naama-wilaya/,,unmatched
+45,Oasis de Tiout,https://ont.dz/fr/destination/naama-wilaya/,,unmatched
+45,Gravures rupestres,https://ont.dz/fr/destination/naama-wilaya/,,unmatched
+45,Monts des Ksour,https://ont.dz/fr/destination/naama-wilaya/,,unmatched
+45,Moghrar,https://ont.dz/fr/destination/naama-wilaya/,,unmatched
+45,Steppes de Naâma,https://ont.dz/fr/destination/naama-wilaya/,,unmatched
+46,Béni Saf,https://ont.dz/fr/destination/ain-temouchent-wilaya/,,unmatched
+46,Plage de Rechgoun et son île,https://ont.dz/fr/destination/ain-temouchent-wilaya/,,unmatched
+46,Plages de Sassel et Madagh,https://ont.dz/fr/destination/ain-temouchent-wilaya/,,unmatched
+46,Thermes de Bou Hadjar,https://ont.dz/fr/destination/ain-temouchent-wilaya/,,unmatched
+46,Plaines de la wilaya,https://ont.dz/fr/destination/ain-temouchent-wilaya/,,unmatched
+46,Oued Tafna et son embouchure,https://ont.dz/fr/destination/ain-temouchent-wilaya/,,unmatched
+47,Ksar de Ghardaïa,https://ont.dz/fr/destination/ghardaia-wilaya/,Q89427445,corroborated
+47,Beni Isguen,https://ont.dz/fr/destination/ghardaia-wilaya/,Q817274,corroborated
+47,"El Atteuf, Melika et Bou Noura",https://ont.dz/fr/destination/ghardaia-wilaya/,,unmatched
+47,Oasis de palmiers,https://ont.dz/fr/destination/ghardaia-wilaya/,,unmatched
+47,Marchés de Ghardaïa,https://ont.dz/fr/destination/ghardaia-wilaya/,,unmatched
+47,Vallée du M'zab,https://ont.dz/fr/destination/ghardaia-wilaya/,Q724484,corroborated
+48,Mazouna,https://ont.dz/fr/destination/relizane-wilaya/,,unmatched
+48,Oued Mina,https://ont.dz/fr/destination/relizane-wilaya/,,unmatched
+48,Oued Rhiou et Zemmoura,https://ont.dz/fr/destination/relizane-wilaya/,,unmatched
+48,Reliefs du Dahra,https://ont.dz/fr/destination/relizane-wilaya/,,unmatched
+48,Plaines de Relizane,https://ont.dz/fr/destination/relizane-wilaya/,,unmatched
+48,Ville de Relizane,https://ont.dz/fr/destination/relizane-wilaya/,,unmatched
+49,La ville rouge de Timimoun,https://ont.dz/fr/destination/timimoun-wilaya/,,unmatched
+49,Ksar Eddraâ,https://ont.dz/fr/destination/timimoun-wilaya/,Q136723083,corroborated
+49,Oasis de palmiers et foggaras,https://ont.dz/fr/destination/timimoun-wilaya/,,unmatched
+49,Sebkha de Timimoun,https://ont.dz/fr/destination/timimoun-wilaya/,,unmatched
+49,Ksour du Gourara,https://ont.dz/fr/destination/timimoun-wilaya/,,unmatched
+49,Dunes du Grand Erg Occidental,https://ont.dz/fr/destination/timimoun-wilaya/,,unmatched
+50,Ville de Bordj Badji Mokhtar,https://ont.dz/fr/destination/bordj-badji-mokhtar-wilaya/,,unmatched
+50,Désert du Tanezrouft,https://ont.dz/fr/destination/bordj-badji-mokhtar-wilaya/,,unmatched
+50,Anciennes routes caravanières,https://ont.dz/fr/destination/bordj-badji-mokhtar-wilaya/,,unmatched
+50,Timiaouine,https://ont.dz/fr/destination/bordj-badji-mokhtar-wilaya/,,unmatched
+50,Dunes et oueds,https://ont.dz/fr/destination/bordj-badji-mokhtar-wilaya/,,unmatched
+50,Ciel du désert,https://ont.dz/fr/destination/bordj-badji-mokhtar-wilaya/,,unmatched
+51,Ville d'Ouled Djellal,https://ont.dz/fr/destination/ouled-djellal-wilaya/,,unmatched
+51,Sidi Khaled,https://ont.dz/fr/destination/ouled-djellal-wilaya/,,unmatched
+51,Doucen,https://ont.dz/fr/destination/ouled-djellal-wilaya/,,unmatched
+51,Oasis du Ziban occidental,https://ont.dz/fr/destination/ouled-djellal-wilaya/,,unmatched
+51,Oued Djedi,https://ont.dz/fr/destination/ouled-djellal-wilaya/,,unmatched
+51,Steppes et chotts,https://ont.dz/fr/destination/ouled-djellal-wilaya/,,unmatched
+52,Vieux ksar de Béni Abbès,https://ont.dz/fr/destination/beni-abbes-wilaya/,,unmatched
+52,Oasis de Béni Abbès,https://ont.dz/fr/destination/beni-abbes-wilaya/,,unmatched
+52,Dunes du Grand Erg Occidental,https://ont.dz/fr/destination/beni-abbes-wilaya/,,unmatched
+52,Oued Saoura,https://ont.dz/fr/destination/beni-abbes-wilaya/,,unmatched
+52,Ermitage Charles de Foucauld,https://ont.dz/fr/destination/beni-abbes-wilaya/,,unmatched
+52,Ksar El Ouata,https://ont.dz/fr/destination/beni-abbes-wilaya/,,unmatched
+53,Vieux ksar d'In Salah,https://ont.dz/fr/destination/in-salah-wilaya/,,unmatched
+53,Oasis de palmiers et foggaras,https://ont.dz/fr/destination/in-salah-wilaya/,,unmatched
+53,Plateau de Tademaït,https://ont.dz/fr/destination/in-salah-wilaya/,,unmatched
+53,Région du Tidikelt,https://ont.dz/fr/destination/in-salah-wilaya/,,unmatched
+53,Route transsaharienne,https://ont.dz/fr/destination/in-salah-wilaya/,,unmatched
+53,Dunes et plaines rocheuses,https://ont.dz/fr/destination/in-salah-wilaya/,,unmatched
+54,Ville d'In Guezzam,https://ont.dz/fr/destination/in-guezzam-wilaya/,,unmatched
+54,Route transsaharienne,https://ont.dz/fr/destination/in-guezzam-wilaya/,,unmatched
+54,Dunes et plaines rocheuses,https://ont.dz/fr/destination/in-guezzam-wilaya/,,unmatched
+54,Oueds asséchés,https://ont.dz/fr/destination/in-guezzam-wilaya/,,unmatched
+54,Tin Zaouatine,https://ont.dz/fr/destination/in-guezzam-wilaya/,,unmatched
+54,Ciel du désert,https://ont.dz/fr/destination/in-guezzam-wilaya/,,unmatched
+55,Mestaoua (Touggourt ancienne),https://ont.dz/fr/destination/touggourt-wilaya/,,unmatched
+55,Temacine,https://ont.dz/fr/destination/touggourt-wilaya/,,unmatched
+55,Oasis de l'oued Righ,https://ont.dz/fr/destination/touggourt-wilaya/,,unmatched
+55,N'Goussa,https://ont.dz/fr/destination/touggourt-wilaya/,,unmatched
+55,Megarine,https://ont.dz/fr/destination/touggourt-wilaya/,,unmatched
+55,Chotts et lacs de l'oued Righ,https://ont.dz/fr/destination/touggourt-wilaya/,,unmatched
+56,Tassili n'Ajjer,https://ont.dz/fr/destination/djanet-wilaya/,,unmatched
+56,La Vache qui pleure,https://ont.dz/fr/destination/djanet-wilaya/,osm-n316496842,corroborated
+56,Tikoubaouine,https://ont.dz/fr/destination/djanet-wilaya/,osm-n1159638056,corroborated
+56,Iherir,https://ont.dz/fr/destination/djanet-wilaya/,,unmatched
+56,Festival de Sebiba,https://ont.dz/fr/destination/djanet-wilaya/,,unmatched
+56,Oasis de Djanet,https://ont.dz/fr/destination/djanet-wilaya/,,unmatched
+57,Ville d'El M'Ghair,https://ont.dz/fr/destination/el-mghair-wilaya/,,unmatched
+57,Djamaa,https://ont.dz/fr/destination/el-mghair-wilaya/,,unmatched
+57,Chott Merouane,https://ont.dz/fr/destination/el-mghair-wilaya/,gn-2487877,corroborated
+57,Oasis de palmiers Deglet Nour,https://ont.dz/fr/destination/el-mghair-wilaya/,,unmatched
+57,Sidi Khelil,https://ont.dz/fr/destination/el-mghair-wilaya/,,unmatched
+57,Oued Righ,https://ont.dz/fr/destination/el-mghair-wilaya/,,unmatched
+58,Le vieux ksar (El Goléa),https://ont.dz/fr/destination/el-meniaa-wilaya/,,unmatched
+58,Tombeau de Charles de Foucauld,https://ont.dz/fr/destination/el-meniaa-wilaya/,,unmatched
+58,Palmeraie,https://ont.dz/fr/destination/el-meniaa-wilaya/,,unmatched
+58,Sebkha d'El Meniaa,https://ont.dz/fr/destination/el-meniaa-wilaya/,,unmatched
+58,Dunes du Grand Erg Occidental,https://ont.dz/fr/destination/el-meniaa-wilaya/,,unmatched
+58,Hassi El Gara,https://ont.dz/fr/destination/el-meniaa-wilaya/,,unmatched

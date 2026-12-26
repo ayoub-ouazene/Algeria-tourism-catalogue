@@ -1,0 +1,4904 @@
+[
+  {
+    "id": "Q28969516",
+    "name": "amphithéâtre de Lambaesis",
+    "names": {
+      "ar": "المدرج",
+      "fr": "amphithéâtre de Lambaesis",
+      "en": "Lambaesis amphitheatre"
+    },
+    "aliases": [
+      "Amphithéâtre المدرج"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Tazoult",
+    "commune_ar": "تازولت",
+    "latitude": 35.489,
+    "longitude": 6.26,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q28969516",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4650420,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Roman amphitheatre in Tazoult, Algeria",
+      "fr": "amphithéâtre romaine de Tazoult, Algérie",
+      "ar": "المدرج — موقع أثري في تازولت، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q28969516",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q28969516"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q28969516",
+        "url": "https://www.wikidata.org/wiki/Q28969516",
+        "name": "amphithéâtre de Lambaesis",
+        "lon": 6.26,
+        "lat": 35.489,
+        "types": [
+          "Q14752696",
+          "Q7362268"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w266444698",
+        "url": "https://www.openstreetmap.org/way/266444698",
+        "name": "Amphithéâtre المدرج",
+        "lon": 6.2598709,
+        "lat": 35.4891928,
+        "distance_m": 24
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Intérieur de l'arène romaine de Lambaesis 1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_de_l%27ar%C3%A8ne_romaine_de_Lambaesis_1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Int%C3%A9rieur_de_l%27ar%C3%A8ne_romaine_de_Lambaesis_1.jpg/960px-Int%C3%A9rieur_de_l%27ar%C3%A8ne_romaine_de_Lambaesis_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Credits to Reda Kerbush / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Int%C3%A9rieur_de_l%27ar%C3%A8ne_romaine_de_Lambaesis_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "a54278c0caba71b2301b13c84f13206b6516a9d856f0ac472637f535640bf314",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q28969516.jpg"
+    },
+    "image_path": "images/Q28969516.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Int%C3%A9rieur_de_l%27ar%C3%A8ne_romaine_de_Lambaesis_1.jpg/960px-Int%C3%A9rieur_de_l%27ar%C3%A8ne_romaine_de_Lambaesis_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q108449034",
+    "name": "Capitole",
+    "names": {
+      "ar": "كابيتول تيمقاد",
+      "fr": "Capitole",
+      "en": "Capitol of Timgad"
+    },
+    "aliases": [
+      "Capitol",
+      "Capitolium"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.4835697,
+    "longitude": 6.4664772,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q108449034",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "place of worship in Timgad, Algeria",
+      "fr": "lieu de culte à Timgad en Algérie",
+      "ar": "مكان عبادة في تيمقاد بالجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q108449034",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Capitole_de_Timgad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q108449034"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q108449034",
+        "url": "https://www.wikidata.org/wiki/Q108449034",
+        "name": "Capitole",
+        "lon": 6.4664772,
+        "lat": 35.4835697,
+        "types": [
+          "Q2434238",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n5434295573",
+        "url": "https://www.openstreetmap.org/node/5434295573",
+        "name": "Capitolium",
+        "lon": 6.4666444,
+        "lat": 35.4834949,
+        "distance_m": 17
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-cd36adcc0274fa42",
+        "url": "https://en.wikivoyage.org/wiki/Timgad",
+        "name": "Capitol",
+        "lon": 6.46636,
+        "lat": 35.48348,
+        "distance_m": 15
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Timgad تيمقاد (39625194342).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_(39625194342).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_%2839625194342%29.jpg/960px-Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_%2839625194342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "habib kaki 2 from Zeralda",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_%2839625194342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "4f884148b45cff531102e222480f874da0f4540d81f70fba59f5302e6d66747a",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q108449034.jpg"
+    },
+    "image_path": "images/Q108449034.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_%2839625194342%29.jpg/960px-Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_%2839625194342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q1573776",
+    "name": "Diana Veteranorum",
+    "names": {
+      "ar": "زانة أولاد سبع",
+      "fr": "Diana Veteranorum",
+      "en": "Diana Veteranorum"
+    },
+    "aliases": [
+      "Ruines romaines de Diana Veteranorum"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Zana El Beida",
+    "commune_ar": "زانة البيضاء",
+    "latitude": 35.779444,
+    "longitude": 6.075278,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1573776",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5226646,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient Roman-Amazigh city in Algeria",
+      "fr": "site archéologique en Algérie",
+      "ar": "مستوطنة بشرية"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1573776",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%A7%D9%86%D8%A7_%D9%81%D9%8A%D8%AA%D9%8A%D8%B1%D8%A7%D9%86%D9%88%D8%B1%D9%88%D9%85",
+      "en": "https://en.wikipedia.org/wiki/Diana_Veteranorum",
+      "fr": "https://fr.wikipedia.org/wiki/Zana"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site",
+      "wikidata": "Q1573776",
+      "wikipedia": "en:Diana Veteranorum"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1573776",
+        "url": "https://www.wikidata.org/wiki/Q1573776",
+        "name": "Diana Veteranorum",
+        "lon": 6.075278,
+        "lat": 35.779444,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w188544755",
+        "url": "https://www.openstreetmap.org/way/188544755",
+        "name": "Ruines romaines de Diana Veteranorum",
+        "lon": 6.0745385,
+        "lat": 35.7800321,
+        "distance_m": 93
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Diana Veteranorum Zana 29.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Diana_Veteranorum_Zana_29.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Diana_Veteranorum_Zana_29.JPG/960px-Diana_Veteranorum_Zana_29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zinou2go",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Diana_Veteranorum_Zana_29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "5a227d64b80ae14ff96c450565a608e967bab31bd37119d2c07ec2a9e1d58f84",
+      "width": 960,
+      "height": 540,
+      "path": "images/Q1573776.jpg"
+    },
+    "image_path": "images/Q1573776.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Diana_Veteranorum_Zana_29.JPG/960px-Diana_Veteranorum_Zana_29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q87745203",
+    "name": "Fort byzantin de Timgad",
+    "names": {
+      "ar": "القلعة البيزنطية في تيمقاد",
+      "fr": "Fort byzantin de Timgad",
+      "en": "Byzantine Fort in Timgad"
+    },
+    "aliases": [
+      "Byzantine Fort"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.479736,
+    "longitude": 6.46852,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q87745203",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Byzantine Fort in the city of Timgad in Algeria",
+      "fr": "Fort byzantin dans la ville de Timgad en Algérie",
+      "ar": "القلعة البيزنطية في مدينة تيمقاد بالجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q87745203",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Forteresse_byzantine_de_Timgad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q87745203",
+        "url": "https://www.wikidata.org/wiki/Q87745203",
+        "name": "Fort byzantin de Timgad",
+        "lon": 6.46852,
+        "lat": 35.479736,
+        "types": [
+          "Q2434238",
+          "Q57831",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-86ac1dfaddba39de",
+        "url": "https://en.wikivoyage.org/wiki/Timgad",
+        "name": "Byzantine Fort",
+        "lon": 6.46798,
+        "lat": 35.47949,
+        "distance_m": 56
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Forteresse byzantine de Timgad.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Forteresse_byzantine_de_Timgad.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Forteresse_byzantine_de_Timgad.jpg/960px-Forteresse_byzantine_de_Timgad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Reda Kerbush",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Forteresse_byzantine_de_Timgad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "4d134374394194da983c314ea9e127c6f13b858ecd49fa6ada27d6fbbd9aa89c",
+      "width": 960,
+      "height": 639,
+      "path": "images/Q87745203.jpg"
+    },
+    "image_path": "images/Q87745203.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Forteresse_byzantine_de_Timgad.jpg/960px-Forteresse_byzantine_de_Timgad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q87745332",
+    "name": "Forum de Timgad",
+    "names": {
+      "ar": "فوروم تيمقاد",
+      "fr": "Forum de Timgad",
+      "en": "Forum of Timgad"
+    },
+    "aliases": [
+      "Forum"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.485052,
+    "longitude": 6.468737,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q87745332",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "forum of an ancient city in Algeria",
+      "fr": "forum d'une ville antique en Algérie",
+      "ar": "منتدى مدينة أثرية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q87745332",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Forum_de_Timgad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q87745332",
+        "url": "https://www.wikidata.org/wiki/Q87745332",
+        "name": "Forum de Timgad",
+        "lon": 6.468737,
+        "lat": 35.485052,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n7948650860",
+        "url": "https://www.openstreetmap.org/node/7948650860",
+        "name": "Forum",
+        "lon": 6.4688325,
+        "lat": 35.4848096,
+        "distance_m": 28
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-c48473970649f4e0",
+        "url": "https://en.wikivoyage.org/wiki/Timgad",
+        "name": "Forum",
+        "lon": 6.46879,
+        "lat": 35.48482,
+        "distance_m": 26
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Timgad, Algeria - panoramio (29).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Timgad,_Algeria_-_panoramio_(29).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Timgad%2C_Algeria_-_panoramio_%2829%29.jpg/960px-Timgad%2C_Algeria_-_panoramio_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Xiaotong Gao",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Timgad%2C_Algeria_-_panoramio_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "50b276040c3332b61e3b8fbf62e959c5813aeac94990b0c1aba559b8d32dc78a",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q87745332.jpg"
+    },
+    "image_path": "images/Q87745332.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Timgad%2C_Algeria_-_panoramio_%2829%29.jpg/960px-Timgad%2C_Algeria_-_panoramio_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q94995286",
+    "name": "Grands thermes du Nord de Timgad",
+    "names": {
+      "ar": null,
+      "fr": "Grands thermes du Nord de Timgad",
+      "en": "Grand north baths of Timgad"
+    },
+    "aliases": [
+      "Large Northern Baths"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.4874319,
+    "longitude": 6.4677435,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q94995286",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Ancient Roman baths at Timgad",
+      "fr": "thermes romains de Timgad en Algérie",
+      "ar": "موقع أثري في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q94995286",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Grands_thermes_du_Nord_de_Timgad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q94995286",
+        "url": "https://www.wikidata.org/wiki/Q94995286",
+        "name": "Grands thermes du Nord de Timgad",
+        "lon": 6.4677435,
+        "lat": 35.4874319,
+        "types": [
+          "Q14752696",
+          "Q2434238",
+          "Q6581615",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-6ee53c7ac740d99f",
+        "url": "https://en.wikivoyage.org/wiki/Timgad",
+        "name": "Large Northern Baths",
+        "lon": 6.46775,
+        "lat": 35.48735,
+        "distance_m": 9
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Timgad- A Roman Colonial City and UNESCO World Heritage Site in the Aurès Mountains 418.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_418.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_418.jpg/960px-Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Rachid Hamatou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "ad7563eb6ea81dfbfb233da040da4b763dc2a99802df060d10e69f059205e04e",
+      "width": 960,
+      "height": 721,
+      "path": "images/Q94995286.jpg"
+    },
+    "image_path": "images/Q94995286.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_418.jpg/960px-Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q1309744",
+    "name": "Lambèse",
+    "names": {
+      "ar": "لامبايزيس",
+      "fr": "Lambèse",
+      "en": "Castra Lambaesis"
+    },
+    "aliases": [
+      "Lambaesis لامبايزيس"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Tazoult",
+    "commune_ar": "تازولت",
+    "latitude": 35.4888889,
+    "longitude": 6.2558333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1309744",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4650420,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Roman fort",
+      "fr": "cité antique en Algérie",
+      "ar": "موقع أثري في ولاية باتنة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1309744",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D9%85%D8%A8%D8%A7%D9%8A%D8%B2%D9%8A%D8%B3",
+      "en": "https://en.wikipedia.org/wiki/Lambaesis",
+      "fr": "https://fr.wikipedia.org/wiki/Lamb%C3%A8se"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": "https://en.wikipedia.org/wiki/Castra",
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q1309744",
+      "wikipedia": "ar:لامبايزيس"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1309744",
+        "url": "https://www.wikidata.org/wiki/Q1309744",
+        "name": "Lambèse",
+        "lon": 6.2558333,
+        "lat": 35.4888889,
+        "types": [
+          "Q14752696",
+          "Q2202509",
+          "Q2989398",
+          "Q839954",
+          "Q88205"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w266446235",
+        "url": "https://www.openstreetmap.org/way/266446235",
+        "name": "Lambaesis لامبايزيس",
+        "lon": 6.2548699,
+        "lat": 35.4885773,
+        "distance_m": 94
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/batna-wilaya/",
+        "name": "Lambèse"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q140070128",
+    "name": "Marché de Sertius",
+    "names": {
+      "ar": "سوق سيرتيوس",
+      "fr": "Marché de Sertius",
+      "en": "Market of Sertius"
+    },
+    "aliases": [
+      "Market of Sertius",
+      "Sertius Market"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.4847222,
+    "longitude": 6.4666667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q140070128",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Commercial building in the ancient city of Timgad (Algeria).",
+      "fr": "lieu de commerce dans l'ancienne ville de Timgad (Algérie)",
+      "ar": "مرفق تجاري في مدينة تيمقاد الأثرية (الجزائر)."
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q140070128",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/March%C3%A9_de_Sertius"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q140070128",
+        "url": "https://www.wikidata.org/wiki/Q140070128",
+        "name": "Marché de Sertius",
+        "lon": 6.4666667,
+        "lat": 35.4847222,
+        "types": [
+          "Q2434238",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n5433752626",
+        "url": "https://www.openstreetmap.org/node/5433752626",
+        "name": "Market of Sertius",
+        "lon": 6.4667722,
+        "lat": 35.4846177,
+        "distance_m": 15
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-fc9aca74706b2cff",
+        "url": "https://en.wikivoyage.org/wiki/Timgad",
+        "name": "Sertius Market",
+        "lon": 6.46675,
+        "lat": 35.48466,
+        "distance_m": 10
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Vue Général du marche de Server.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Vue_G%C3%A9n%C3%A9ral_du_marche_de_Server.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Vue_G%C3%A9n%C3%A9ral_du_marche_de_Server.JPG/960px-Vue_G%C3%A9n%C3%A9ral_du_marche_de_Server.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zinou2go",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Vue_G%C3%A9n%C3%A9ral_du_marche_de_Server.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "f7e707b26009dbb5c6d4fbf669e53ca0d63a2e574dc89875fb19842da17e3958",
+      "width": 960,
+      "height": 541,
+      "path": "images/Q140070128.jpg"
+    },
+    "image_path": "images/Q140070128.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Vue_G%C3%A9n%C3%A9ral_du_marche_de_Server.JPG/960px-Vue_G%C3%A9n%C3%A9ral_du_marche_de_Server.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q1538575",
+    "name": "Medracen",
+    "names": {
+      "ar": "إيمدغاسن",
+      "fr": "Medracen",
+      "en": "Madghacen"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Boumia",
+    "commune_ar": "بوميــة",
+    "latitude": 35.707275,
+    "longitude": 6.434523,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1538575",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240975,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "archeological discovery in Algeria",
+      "fr": "Mausolée en Algérie",
+      "ar": "موقع أثري في بومية، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1538575",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D9%85%D8%AF%D8%BA%D8%A7%D8%B3%D9%86",
+      "en": "https://en.wikipedia.org/wiki/Medracen",
+      "fr": "https://fr.wikipedia.org/wiki/Medracen"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q1538575",
+      "wikipedia": "fr:Medracen"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1538575",
+        "url": "https://www.wikidata.org/wiki/Q1538575",
+        "name": "Medracen",
+        "lon": 6.434523,
+        "lat": 35.707275,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w266446803",
+        "url": "https://www.openstreetmap.org/way/266446803",
+        "name": "Medracen",
+        "lon": 6.4346432,
+        "lat": 35.7070899,
+        "distance_m": 23
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w266446815",
+        "url": "https://www.openstreetmap.org/way/266446815",
+        "name": "Medracen",
+        "lon": 6.434832,
+        "lat": 35.7073083,
+        "distance_m": 28
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Mausolée des Rois numides dit le Medracen -2.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-2.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-2.JPG/960px-Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Credits to Zakaria Mimouni / Wikimedia Commons Algerian Wikimedians User Group",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "8b33fd62a3cde87b910a2d1db7d2d15c49fe9e20a5cb57808d601a0ae3017ccb",
+      "width": 960,
+      "height": 540,
+      "path": "images/Q1538575.jpg"
+    },
+    "image_path": "images/Q1538575.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-2.JPG/960px-Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q19717113",
+    "name": "théâtre romain de Timgad",
+    "names": {
+      "ar": "مسرح تيمقاد الروماني",
+      "fr": "théâtre romain de Timgad",
+      "en": "Roman Theatre of Timgad"
+    },
+    "aliases": [
+      "Theatre"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.484148,
+    "longitude": 6.468805,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q19717113",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Roman theatre in Timgad, Algeria",
+      "fr": "théâtre romain de Timgad, Algérie",
+      "ar": "المسرح الروماني في تيمقاد، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q19717113",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_de_Timgad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q19717113"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q19717113",
+        "url": "https://www.wikidata.org/wiki/Q19717113",
+        "name": "théâtre romain de Timgad",
+        "lon": 6.468805,
+        "lat": 35.484148,
+        "types": [
+          "Q14752696",
+          "Q19757"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n7948637499",
+        "url": "https://www.openstreetmap.org/node/7948637499",
+        "name": "Theatre",
+        "lon": 6.4688551,
+        "lat": 35.4841709,
+        "distance_m": 5
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Amphitheater Timgad.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Amphitheater_Timgad.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Amphitheater_Timgad.jpg/960px-Amphitheater_Timgad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Fayeqalnatour",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Amphitheater_Timgad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "bbfd31df0ebdb57248dee9241bf17cdafd9326b61f21f7ebae258e775e5754b6",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q19717113.jpg"
+    },
+    "image_path": "images/Q19717113.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Amphitheater_Timgad.jpg/960px-Amphitheater_Timgad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q459629",
+    "name": "Timgad",
+    "names": {
+      "ar": "تيمقاد",
+      "fr": "Timgad",
+      "en": "Timgad"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.48483,
+    "longitude": 6.46872,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q459629",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Roman ruins in Algeria UNESCO World Heritage since 1982.",
+      "fr": "cité antique en Algérie Patrimoine mondial de l’UNESCO depuis 1982.",
+      "ar": "مدينة أثرية جزائرية مدرج في قائمة اليونسكو للتراث العالمي منذ 1982."
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q459629",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF",
+      "en": "https://en.wikipedia.org/wiki/Timgad",
+      "fr": "https://fr.wikipedia.org/wiki/Timgad"
+    },
+    "unesco_id": "194",
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q459629",
+        "url": "https://www.wikidata.org/wiki/Q459629",
+        "name": "Timgad",
+        "lon": 6.46872,
+        "lat": 35.48483,
+        "types": [
+          "Q2202509",
+          "Q2989398",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "unesco",
+        "id": "194",
+        "url": "https://whc.unesco.org/en/list/194",
+        "name": "Timgad",
+        "lon": 6.4688611,
+        "lat": 35.4841667,
+        "year": "1982",
+        "distance_m": 75
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/batna-wilaya/",
+        "name": "Ruines de Timgad"
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://www.top-rated.online/countries/Algeria/cities/Guigba/all/our-rank"
+      }
+    ],
+    "rating_10": 9.4,
+    "rating_5": 4.7,
+    "review_count": 923,
+    "review_count_display": "923",
+    "rating_provider": "Top-Rated.Online",
+    "rating_source": "https://www.top-rated.online/countries/Algeria/cities/Guigba/all/our-rank",
+    "rating_as_of": null,
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": null,
+    "visitor_rating_10": 9.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Timgad تيمقاد 10.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_10.jpg/960px-Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Habib kaki",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "3c3a5bd33bd5f95d26b479b83e56adcdbd9cb276cff870f31a6b71a81b251480",
+      "width": 960,
+      "height": 540,
+      "path": "images/Q459629.jpg"
+    },
+    "image_path": "images/Q459629.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_10.jpg/960px-Timgad_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "world_heritage",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q960102",
+    "name": "Canyon du Ghoufi",
+    "names": {
+      "ar": "غوفي",
+      "fr": "Canyon du Ghoufi",
+      "en": "Ghoufi"
+    },
+    "aliases": [
+      "Ghoufi"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Ghassira",
+    "commune_ar": "غسيرة",
+    "latitude": 35.049153,
+    "longitude": 6.16725,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q960102",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5202030,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "canyon in Algeria, and adjacent village",
+      "fr": "site touristique situé dans les Aurès en Algérie.",
+      "ar": "قرية صغيرة جزائرية في منطقة جبلية مخضرة بها جبال وغابات"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q960102",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D9%81%D9%8A",
+      "en": "https://en.wikipedia.org/wiki/Ghoufi",
+      "fr": "https://fr.wikipedia.org/wiki/Ghoufi"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q960102",
+      "wikipedia": "fr:Ghoufi"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q960102",
+        "url": "https://www.wikidata.org/wiki/Q960102",
+        "name": "Canyon du Ghoufi",
+        "lon": 6.16725,
+        "lat": 35.049153,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n443181335",
+        "url": "https://www.openstreetmap.org/node/443181335",
+        "name": "Ghoufi",
+        "lon": 6.1680871,
+        "lat": 35.0593586,
+        "distance_m": 1137
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/batna-wilaya/",
+        "name": "Gorges de Ghoufi"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Canyon de Ghoufi 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Canyon_de_Ghoufi_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Canyon_de_Ghoufi_01.jpg/960px-Canyon_de_Ghoufi_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Canyon_de_Ghoufi_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "3af5538b46710c990ce790400fcf26fa8c9a64025b5e2efcf514d715b96279a0",
+      "width": 960,
+      "height": 474,
+      "path": "images/Q960102.jpg"
+    },
+    "image_path": "images/Q960102.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Canyon_de_Ghoufi_01.jpg/960px-Canyon_de_Ghoufi_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q1393557",
+    "name": "arc de Trajan",
+    "names": {
+      "ar": "قوس طريانوس",
+      "fr": "arc de Trajan",
+      "en": "Arch of Trajan"
+    },
+    "aliases": [
+      "Arc de Trajan",
+      "Trajan's Arch"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.4851,
+    "longitude": 6.46694,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1393557",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "triumphal arch in Timgad",
+      "fr": "arc de triomphe antique de Timgad",
+      "ar": "قوس نصر روماني شُيِّد في مدينة تيمقاد"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1393557",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%82%D9%88%D8%B3_%D8%B7%D8%B1%D9%8A%D8%A7%D9%86%D9%88%D8%B3_(%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF)",
+      "en": "https://en.wikipedia.org/wiki/Arch_of_Trajan_(Timgad)",
+      "fr": "https://fr.wikipedia.org/wiki/Arc_de_Trajan_(Timgad)"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1393557",
+        "url": "https://www.wikidata.org/wiki/Q1393557",
+        "name": "arc de Trajan",
+        "lon": 6.46694,
+        "lat": 35.4851,
+        "types": [
+          "Q143912"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n5434161242",
+        "url": "https://www.openstreetmap.org/node/5434161242",
+        "name": "Arc de Trajan",
+        "lon": 6.4671671,
+        "lat": 35.4850379,
+        "distance_m": 22
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-b0370dd230ed31a2",
+        "url": "https://en.wikivoyage.org/wiki/Timgad",
+        "name": "Trajan's Arch",
+        "lon": 6.46714,
+        "lat": 35.485,
+        "distance_m": 21
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://www.top-rated.online/countries/Algeria/cities/Algeria/%40tourist_attraction/top-rated"
+      }
+    ],
+    "rating_10": 9.6,
+    "rating_5": 4.8,
+    "review_count": 101,
+    "review_count_display": "101",
+    "rating_provider": "Top-Rated.Online",
+    "rating_source": "https://www.top-rated.online/countries/Algeria/cities/Algeria/%40tourist_attraction/top-rated",
+    "rating_as_of": null,
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": null,
+    "visitor_rating_10": 9.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Arch of Trajan (Timgad).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Arch_of_Trajan_(Timgad).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Arch_of_Trajan_%28Timgad%29.jpg/960px-Arch_of_Trajan_%28Timgad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/24/Arch_of_Trajan_%28Timgad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "48ee3192078e3222e093e6853d1b14765864cd29ac693639206481a291f45204",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q1393557.jpg"
+    },
+    "image_path": "images/Q1393557.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Arch_of_Trajan_%28Timgad%29.jpg/960px-Arch_of_Trajan_%28Timgad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q62624",
+    "name": "Aurès",
+    "names": {
+      "ar": "جبال الأوراس",
+      "fr": "Aurès",
+      "en": "Aurès Mountains"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Chir",
+    "commune_ar": "شير",
+    "latitude": 35.2333333,
+    "longitude": 6.1666667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q62624",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5201376,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain range in Algeria",
+      "fr": "région du Nord-Est de l'Algérie",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q62624",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D8%B3",
+      "en": "https://en.wikipedia.org/wiki/Aur%C3%A8s_Mountains",
+      "fr": "https://fr.wikipedia.org/wiki/Aur%C3%A8s"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q62624",
+        "url": "https://www.wikidata.org/wiki/Q62624",
+        "name": "Aurès",
+        "lon": 6.1666667,
+        "lat": 35.2333333,
+        "types": [
+          "Q1620908",
+          "Q46831"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/batna-wilaya/",
+        "name": "Monts Aurès"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:The mountains of Aures.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_mountains_of_Aures.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_mountains_of_Aures.jpg/960px-The_mountains_of_Aures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Abdelhak Gadda",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/The_mountains_of_Aures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "2c014c68bd01b701b7b7c48ff65a2bc21de53dbba1d87944994c937081a18a3e",
+      "width": 960,
+      "height": 432,
+      "path": "images/Q62624.jpg"
+    },
+    "image_path": "images/Q62624.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_mountains_of_Aures.jpg/960px-The_mountains_of_Aures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q86724639",
+    "name": "musée de Timgad",
+    "names": {
+      "ar": "متحف تيمقاد",
+      "fr": "musée de Timgad",
+      "en": "Museum of Archaeological site of Timgad"
+    },
+    "aliases": [
+      "Timgad Museum",
+      "متحف تيمقاد"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.4882609,
+    "longitude": 6.4689848,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q86724639",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Museum of Archaeological site of Timgad — museum in Timgad, Batna, Algeria.",
+      "fr": "musée en Algérie",
+      "ar": "متحف في تيمقاد، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q86724639",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%AA%D9%8A%D9%85%D9%82%D8%A7%D8%AF",
+      "fr": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_Timgad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q86724639",
+        "url": "https://www.wikidata.org/wiki/Q86724639",
+        "name": "musée de Timgad",
+        "lon": 6.4689848,
+        "lat": 35.4882609,
+        "types": [
+          "Q33506"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w563928584",
+        "url": "https://www.openstreetmap.org/way/563928584",
+        "name": "متحف تيمقاد",
+        "lon": 6.469004,
+        "lat": 35.4882691,
+        "distance_m": 2
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-f84ccfd187b809a7",
+        "url": "https://en.wikivoyage.org/wiki/Timgad",
+        "name": "Timgad Museum",
+        "lon": 6.46893,
+        "lat": 35.48826,
+        "distance_m": 5
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Timgad Museum entrance.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Timgad_Museum_entrance.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Timgad_Museum_entrance.jpg/960px-Timgad_Museum_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Reda Kerbush",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Timgad_Museum_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "b3ccbf9b43721fbf8e405b59f3c61f74dc8de4928ea215f93394c9873aae77ab",
+      "width": 960,
+      "height": 1280,
+      "path": "images/Q86724639.jpg"
+    },
+    "image_path": "images/Q86724639.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Timgad_Museum_entrance.jpg/960px-Timgad_Museum_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3330448",
+    "name": "musée du moudjahid de Batna",
+    "names": {
+      "ar": "متحف المجاهد في باتنة",
+      "fr": "musée du moudjahid de Batna",
+      "en": null
+    },
+    "aliases": [
+      "Musée du Moudjahid"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Batna",
+    "commune_ar": "باتنة",
+    "latitude": 35.5254,
+    "longitude": 6.198,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3330448",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4224144,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "musée du moudjahid de Batna — museum in Batna, Algeria.",
+      "fr": "musée en Algérie",
+      "ar": "متحف في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q3330448",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%87%D8%AF_%D9%81%D9%8A_%D8%A8%D8%A7%D8%AA%D9%86%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_moudjahid_de_Batna"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum",
+      "wikidata": "Q3330448",
+      "wikipedia": "fr:Musée du martyre de la wilaya de Batna"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3330448",
+        "url": "https://www.wikidata.org/wiki/Q3330448",
+        "name": "musée du moudjahid de Batna",
+        "lon": 6.198,
+        "lat": 35.5254,
+        "types": [
+          "Q33506"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w193228570",
+        "url": "https://www.openstreetmap.org/way/193228570",
+        "name": "Musée du Moudjahid",
+        "lon": 6.1978629,
+        "lat": 35.525761,
+        "distance_m": 42
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Moudjahid museum Batna.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Moudjahid_museum_Batna.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Moudjahid_museum_Batna.jpg/330px-Moudjahid_museum_Batna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Batna Fi Hala باتنة في حالة",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Moudjahid_museum_Batna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "539ceea7366fb50897b1644c906826a56e3a5c54d4fd7d1de271e4ba4d4de91f",
+      "width": 330,
+      "height": 234,
+      "path": "images/Q3330448.jpg"
+    },
+    "image_path": "images/Q3330448.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Moudjahid_museum_Batna.jpg/330px-Moudjahid_museum_Batna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q2664184",
+    "name": "parc national de Belezma",
+    "names": {
+      "ar": "الحظيرة الوطنية بلزمة",
+      "fr": "parc national de Belezma",
+      "en": "Belezma National Park"
+    },
+    "aliases": [
+      "Belzma National Park",
+      "Parc National de Belezma"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Oued Chaaba",
+    "commune_ar": "وادي الشعبة",
+    "latitude": 35.5833333,
+    "longitude": 6.0333333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2664184",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4633383,
+    "category": "national_park",
+    "category_labels": {
+      "en": "National park",
+      "fr": "Parc national",
+      "ar": "حظيرة وطنية"
+    },
+    "description": {
+      "en": "national Park in Algeria",
+      "fr": "parc national d'Algérie",
+      "ar": "متنزه في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q2664184",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B8%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9_%D8%A8%D9%84%D8%B2%D9%85%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Belezma_National_Park",
+      "fr": "https://fr.wikipedia.org/wiki/Parc_national_de_Belezma"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "leisure": "nature_reserve",
+      "boundary": "national_park",
+      "wikidata": "Q2664184",
+      "wikipedia": "fr:Parc national de Belezma"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2664184",
+        "url": "https://www.wikidata.org/wiki/Q2664184",
+        "name": "parc national de Belezma",
+        "lon": 6.0333333,
+        "lat": 35.5833333,
+        "types": [
+          "Q46169"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w324041581",
+        "url": "https://www.openstreetmap.org/way/324041581",
+        "name": "Parc National de Belezma",
+        "lon": 6.0848983,
+        "lat": 35.604378,
+        "distance_m": 5216
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-6942152",
+        "url": "https://www.geonames.org/6942152",
+        "name": "Belzma National Park",
+        "lon": 6.03333,
+        "lat": 35.58333,
+        "code": "PRK",
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 3,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Pic des Cèdres – High Point of the Bélezma National Park 9.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pic_des_C%C3%A8dres_%E2%80%93_High_Point_of_the_B%C3%A9lezma_National_Park_9.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Pic_des_C%C3%A8dres_%E2%80%93_High_Point_of_the_B%C3%A9lezma_National_Park_9.jpg/960px-Pic_des_C%C3%A8dres_%E2%80%93_High_Point_of_the_B%C3%A9lezma_National_Park_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Rachid Hamatou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Pic_des_C%C3%A8dres_%E2%80%93_High_Point_of_the_B%C3%A9lezma_National_Park_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "3fc61de1affb480726db48612b2b3dfb9212641d182265fbd25da438c93a940e",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q2664184.jpg"
+    },
+    "image_path": "images/Q2664184.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Pic_des_C%C3%A8dres_%E2%80%93_High_Point_of_the_B%C3%A9lezma_National_Park_9.jpg/960px-Pic_des_C%C3%A8dres_%E2%80%93_High_Point_of_the_B%C3%A9lezma_National_Park_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_park",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3115090",
+    "name": "grande mosquée du 1er-Novembre-1954",
+    "names": {
+      "ar": "المسجد الكبير 1 نوفمبر 1954",
+      "fr": "grande mosquée du 1er-Novembre-1954",
+      "en": "1st November of 1954 Great Mosque"
+    },
+    "aliases": [
+      "Grande mosquée 1er-Novembre-1954"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Batna",
+    "commune_ar": "باتنة",
+    "latitude": 35.5459,
+    "longitude": 6.16687,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3115090",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4224144,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "building in Algeria",
+      "fr": "mosquée à Batna en Algérie",
+      "ar": "مسجد يقع في باتنة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3115090",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_1_%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1_1954",
+      "en": "https://en.wikipedia.org/wiki/1st_November_of_1954_Great_Mosque",
+      "fr": "https://fr.wikipedia.org/wiki/Grande_mosqu%C3%A9e_du_1er-Novembre-1954"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q3115090",
+      "wikipedia": "fr:Grande mosquée 1er-Novembre-1954"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3115090",
+        "url": "https://www.wikidata.org/wiki/Q3115090",
+        "name": "grande mosquée du 1er-Novembre-1954",
+        "lon": 6.16687,
+        "lat": 35.5459,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-r5833114",
+        "url": "https://www.openstreetmap.org/relation/5833114",
+        "name": "Grande mosquée 1er-Novembre-1954",
+        "lon": 6.1673848,
+        "lat": 35.5457162,
+        "distance_m": 51
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Mosquée 1er Novembre.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_1er_Novembre.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mosqu%C3%A9e_1er_Novembre.jpg/330px-Mosqu%C3%A9e_1er_Novembre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zedam Nabil",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mosqu%C3%A9e_1er_Novembre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "2669877bf5b9a607d15ea5fe55d0b2210bb783a5c57a8d74eecb30833fac410a",
+      "width": 330,
+      "height": 485,
+      "path": "images/Q3115090.jpg"
+    },
+    "image_path": "images/Q3115090.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mosqu%C3%A9e_1er_Novembre.jpg/330px-Mosqu%C3%A9e_1er_Novembre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q141168807",
+    "name": "Grands thermes de l'Est de Timgad",
+    "names": {
+      "ar": null,
+      "fr": "Grands thermes de l'Est de Timgad",
+      "en": "Large eastern thermae of Timgad"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.4855556,
+    "longitude": 6.4702778,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q141168807",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient Roman thermae in Timgad, Algeria",
+      "fr": "thermes romains de Timgad en Algérie",
+      "ar": "Grands thermes de l'Est de Timgad — موقع أثري في تيمقاد، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q141168807",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Grands_thermes_de_l%27Est_de_Timgad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q141168807",
+        "url": "https://www.wikidata.org/wiki/Q141168807",
+        "name": "Grands thermes de l'Est de Timgad",
+        "lon": 6.4702778,
+        "lat": 35.4855556,
+        "types": [
+          "Q2434238",
+          "Q6581615"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Grands Thermes de l'Est (Timgad).JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Grands_Thermes_de_l%27Est_(Timgad).JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Grands_Thermes_de_l%27Est_%28Timgad%29.JPG/960px-Grands_Thermes_de_l%27Est_%28Timgad%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Vikoula5",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/Grands_Thermes_de_l%27Est_%28Timgad%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "e670325c16333885b5e743b9f307e514030855efb6ddf8193c53c1c14c814249",
+      "width": 960,
+      "height": 453,
+      "path": "images/Q141168807.jpg"
+    },
+    "image_path": "images/Q141168807.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Grands_Thermes_de_l%27Est_%28Timgad%29.JPG/960px-Grands_Thermes_de_l%27Est_%28Timgad%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q140386184",
+    "name": "Grands thermes du Sud de Timgad",
+    "names": {
+      "ar": null,
+      "fr": "Grands thermes du Sud de Timgad",
+      "en": "Large southern thermae of Timgad"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.4830556,
+    "longitude": 6.4683333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q140386184",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient Roman thermae in Timgad, Algeria",
+      "fr": "thermes romains de Timgad en Algérie",
+      "ar": "موقع أثري في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q140386184",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Grands_thermes_du_Sud_de_Timgad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q140386184",
+        "url": "https://www.wikidata.org/wiki/Q140386184",
+        "name": "Grands thermes du Sud de Timgad",
+        "lon": 6.4683333,
+        "lat": 35.4830556,
+        "types": [
+          "Q2434238",
+          "Q6581615"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Timgad- A Roman Colonial City and UNESCO World Heritage Site in the Aurès Mountains 544.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_544.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_544.jpg/960px-Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_544.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Rachid Hamatou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_544.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "ce829eb3e39ca0c2fa2fc83f2e686716626f4123d8f0adcf03687a03e540064e",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q140386184.jpg"
+    },
+    "image_path": "images/Q140386184.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_544.jpg/960px-Timgad-_A_Roman_Colonial_City_and_UNESCO_World_Heritage_Site_in_the_Aur%C3%A8s_Mountains_544.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q130244464",
+    "name": "mithraeum de Lambaesis",
+    "names": {
+      "ar": null,
+      "fr": "mithraeum de Lambaesis",
+      "en": "Mithraeum of Lambaesis"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Tazoult",
+    "commune_ar": "تازولت",
+    "latitude": 35.4911111,
+    "longitude": 6.255,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q130244464",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4650420,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Mithraeum of Lambaesis — archaeological site in Tazoult, Batna, Algeria.",
+      "fr": "mithraeum en Algérie",
+      "ar": "mithraeum de Lambaesis — موقع أثري في تازولت، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q130244464",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Mithraeum_de_Lambaesis"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q130244464",
+        "url": "https://www.wikidata.org/wiki/Q130244464",
+        "name": "mithraeum de Lambaesis",
+        "lon": 6.255,
+        "lat": 35.4911111,
+        "types": [
+          "Q1151014"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q141223786",
+    "name": "Petits thermes de l'Est de Timgad",
+    "names": {
+      "ar": null,
+      "fr": "Petits thermes de l'Est de Timgad",
+      "en": "Small eastern thermae of Timgad"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.4848236,
+    "longitude": 6.4698892,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q141223786",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient Roman thermae in Timgad, Algeria",
+      "fr": "thermes romains de Timgad en Algérie",
+      "ar": "Petits thermes de l'Est de Timgad — موقع أثري في تيمقاد، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q141223786",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Petits_thermes_de_l%27Est_de_Timgad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q141223786",
+        "url": "https://www.wikidata.org/wiki/Q141223786",
+        "name": "Petits thermes de l'Est de Timgad",
+        "lon": 6.4698892,
+        "lat": 35.4848236,
+        "types": [
+          "Q2434238",
+          "Q6581615"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q141202129",
+    "name": "Petits thermes du Centre de Timgad",
+    "names": {
+      "ar": null,
+      "fr": "Petits thermes du Centre de Timgad",
+      "en": "Small central thermae of Timgad"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.4842075,
+    "longitude": 6.4681287,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q141202129",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient Roman thermae in Timgad, Algeria",
+      "fr": "thermes romains de Timgad en Algérie",
+      "ar": "Petits thermes du Centre de Timgad — موقع أثري في تيمقاد، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q141202129",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Petits_thermes_du_Centre_de_Timgad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q141202129",
+        "url": "https://www.wikidata.org/wiki/Q141202129",
+        "name": "Petits thermes du Centre de Timgad",
+        "lon": 6.4681287,
+        "lat": 35.4842075,
+        "types": [
+          "Q2434238",
+          "Q6581615"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Pl. XVI. — PETITS THERMES DU CENTRE. — PREMIER CALDARIUM ET LACONICUM.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pl._XVI._%E2%80%94_PETITS_THERMES_DU_CENTRE._%E2%80%94_PREMIER_CALDARIUM_ET_LACONICUM.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Pl._XVI._%E2%80%94_PETITS_THERMES_DU_CENTRE._%E2%80%94_PREMIER_CALDARIUM_ET_LACONICUM.jpg/960px-Pl._XVI._%E2%80%94_PETITS_THERMES_DU_CENTRE._%E2%80%94_PREMIER_CALDARIUM_ET_LACONICUM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": null,
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Pl._XVI._%E2%80%94_PETITS_THERMES_DU_CENTRE._%E2%80%94_PREMIER_CALDARIUM_ET_LACONICUM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "c580b5250045e3249ff8c880e4556a0993f11909757cf235934ff91c0bf932c1",
+      "width": 960,
+      "height": 548,
+      "path": "images/Q141202129.jpg"
+    },
+    "image_path": "images/Q141202129.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Pl._XVI._%E2%80%94_PETITS_THERMES_DU_CENTRE._%E2%80%94_PREMIER_CALDARIUM_ET_LACONICUM.jpg/960px-Pl._XVI._%E2%80%94_PETITS_THERMES_DU_CENTRE._%E2%80%94_PREMIER_CALDARIUM_ET_LACONICUM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q141175970",
+    "name": "Petits thermes du Sud de Timgad",
+    "names": {
+      "ar": null,
+      "fr": "Petits thermes du Sud de Timgad",
+      "en": "Small southern thermae of Timgad"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.4825,
+    "longitude": 6.4688889,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q141175970",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient Roman thermae in Timgad, Algeria",
+      "fr": "thermes romains de Timgad en Algérie",
+      "ar": "Petits thermes du Sud de Timgad — موقع أثري في تيمقاد، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q141175970",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Petits_thermes_du_Sud_de_Timgad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q141175970",
+        "url": "https://www.wikidata.org/wiki/Q141175970",
+        "name": "Petits thermes du Sud de Timgad",
+        "lon": 6.4688889,
+        "lat": 35.4825,
+        "types": [
+          "Q2434238",
+          "Q6581615"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-ca0a1d07dfde7f67",
+    "name": "Public Library",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Public Library"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.4856,
+    "longitude": 6.46893,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Timgad",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Public Library — archaeological site in Timgad, Batna, Algeria.",
+      "fr": "Public Library — site archéologique à Timgad, Batna, Algérie.",
+      "ar": "Public Library — موقع أثري في تيمقاد، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-ca0a1d07dfde7f67",
+        "url": "https://en.wikivoyage.org/wiki/Timgad",
+        "name": "Public Library",
+        "lon": 6.46893,
+        "lat": 35.4856,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-3f9db21138f13af8",
+    "name": "Theatre",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Theatre"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Timgad",
+    "commune_ar": "تيمقاد",
+    "latitude": 35.48418,
+    "longitude": 6.46898,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Timgad",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5240919,
+    "category": "culture",
+    "category_labels": {
+      "en": "Cultural venue",
+      "fr": "Lieu culturel",
+      "ar": "فضاء ثقافي"
+    },
+    "description": {
+      "en": "Theatre — cultural venue in Timgad, Batna, Algeria.",
+      "fr": "Theatre — lieu culturel à Timgad, Batna, Algérie.",
+      "ar": "Theatre — فضاء ثقافي في تيمقاد، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-3f9db21138f13af8",
+        "url": "https://en.wikivoyage.org/wiki/Timgad",
+        "name": "Theatre",
+        "lon": 6.46898,
+        "lat": 35.48418,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 4,
+      "other_family_count": 17,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w552216174",
+    "name": "Citadelle Balloul",
+    "names": {
+      "ar": "قلعة بالول",
+      "fr": "Citadelle Balloul",
+      "en": null
+    },
+    "aliases": [
+      "قلعة بالول"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Menaa",
+    "commune_ar": "منعة",
+    "latitude": 35.092314,
+    "longitude": 6.0651392,
+    "coordinate_source": "https://www.openstreetmap.org/way/552216174",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5200833,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Citadelle Balloul — fortification in Menaa, Batna, Algeria.",
+      "fr": "Citadelle Balloul — fortification à Menaa, Batna, Algérie.",
+      "ar": "قلعة بالول — حصن في منعة، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w552216174",
+        "url": "https://www.openstreetmap.org/way/552216174",
+        "name": "قلعة بالول",
+        "lon": 6.0651392,
+        "lat": 35.092314,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w552216176",
+    "name": "Citadelle d'Iqelfen",
+    "names": {
+      "ar": "قلعة ايقلفن",
+      "fr": "Citadelle d'Iqelfen",
+      "en": null
+    },
+    "aliases": [
+      "قلعة ايقلفن"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Tigherghar",
+    "commune_ar": "تيغرغار",
+    "latitude": 35.0791166,
+    "longitude": 6.0173586,
+    "coordinate_source": "https://www.openstreetmap.org/way/552216176",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5200635,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Citadelle d'Iqelfen — fortification in Tigherghar, Batna, Algeria.",
+      "fr": "Citadelle d'Iqelfen — fortification à Tigherghar, Batna, Algérie.",
+      "ar": "قلعة ايقلفن — حصن في تيغرغار، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w552216176",
+        "url": "https://www.openstreetmap.org/way/552216176",
+        "name": "قلعة ايقلفن",
+        "lon": 6.0173586,
+        "lat": 35.0791166,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n12471532370",
+    "name": "Fort de Bel Cadi",
+    "names": {
+      "ar": null,
+      "fr": "Fort de Bel Cadi",
+      "en": "Bel Cadi Fort"
+    },
+    "aliases": [
+      "Borj Bel Cadi"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Batna",
+    "commune_ar": "باتنة",
+    "latitude": 35.5454222,
+    "longitude": 6.178024,
+    "coordinate_source": "https://www.openstreetmap.org/node/12471532370",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4224144,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Bel Cadi Fort — fortification in Batna, Algeria.",
+      "fr": "Fort de Bel Cadi — fortification à Batna, Algérie.",
+      "ar": "Borj Bel Cadi — حصن في باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "fort"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n12471532370",
+        "url": "https://www.openstreetmap.org/node/12471532370",
+        "name": "Borj Bel Cadi",
+        "lon": 6.178024,
+        "lat": 35.5454222,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3162503",
+    "name": "jardin de la Verdure",
+    "names": {
+      "ar": null,
+      "fr": "jardin de la Verdure",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Batna",
+    "commune_ar": "باتنة",
+    "latitude": 35.5528,
+    "longitude": 6.17075,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3162503",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4224144,
+    "category": "garden",
+    "category_labels": {
+      "en": "Garden",
+      "fr": "Jardin",
+      "ar": "حديقة"
+    },
+    "description": {
+      "en": "garden in Algeria",
+      "fr": "Espace vert de Batna, Algérie",
+      "ar": "jardin de la Verdure — حديقة في باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q3162503",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Jardin_de_la_Verdure"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3162503",
+        "url": "https://www.wikidata.org/wiki/Q3162503",
+        "name": "jardin de la Verdure",
+        "lon": 6.17075,
+        "lat": 35.5528,
+        "types": [
+          "Q1107656"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 6,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1186845100",
+    "name": "Praetorium",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Tazoult",
+    "commune_ar": "تازولت",
+    "latitude": 35.4902354,
+    "longitude": 6.2547816,
+    "coordinate_source": "https://www.openstreetmap.org/way/1186845100",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4650420,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Praetorium — historic landmark in Tazoult, Batna, Algeria.",
+      "fr": "Praetorium — monument historique à Tazoult, Batna, Algérie.",
+      "ar": "Praetorium — معلم تاريخي في تازولت، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "building",
+      "wikidata": "Q1309666",
+      "wikipedia": "en:Praetorium"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1186845100",
+        "url": "https://www.openstreetmap.org/way/1186845100",
+        "name": "Praetorium",
+        "lon": 6.2547816,
+        "lat": 35.4902354,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 18,
+      "other_family_count": 39,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w474802378",
+    "name": "Stèles du 1er Novembre",
+    "names": {
+      "ar": "نصب تذكاري لإندلاع ثورة أول نوفمبر",
+      "fr": "Stèles du 1er Novembre",
+      "en": null
+    },
+    "aliases": [
+      "نصب تذكاري لإندلاع ثورة أول نوفمبر"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "T'Kout",
+    "commune_ar": "تكوت",
+    "latitude": 35.1545873,
+    "longitude": 6.245031,
+    "coordinate_source": "https://www.openstreetmap.org/way/474802378",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5204381,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Stèles du 1er Novembre — historic landmark in T'Kout, Batna, Algeria.",
+      "fr": "Stèles du 1er Novembre — monument historique à T'Kout, Batna, Algérie.",
+      "ar": "نصب تذكاري لإندلاع ثورة أول نوفمبر — معلم تاريخي في تكوت، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "battlefield",
+      "wikipedia": "fr:Guerre d'Algérie"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w474802378",
+        "url": "https://www.openstreetmap.org/way/474802378",
+        "name": "نصب تذكاري لإندلاع ثورة أول نوفمبر",
+        "lon": 6.245031,
+        "lat": 35.1545873,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 18,
+      "other_family_count": 39,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q2894310",
+    "name": "Belezma",
+    "names": {
+      "ar": "بلزمة",
+      "fr": "Belezma",
+      "en": "Belezma Range"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Ksar Belezma",
+    "commune_ar": "قصر بلزمة",
+    "latitude": 35.676402,
+    "longitude": 5.902405,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2894310",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5207822,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "Belezma — paysage de montagne à Ksar Belezma, Batna, Algérie.",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q2894310",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%B2%D9%85%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Belezma_Range",
+      "fr": "https://fr.wikipedia.org/wiki/Belezma"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2894310",
+        "url": "https://www.wikidata.org/wiki/Q2894310",
+        "name": "Belezma",
+        "lon": 5.902405,
+        "lat": 35.676402,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Belezma 3.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Belezma_3.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Belezma_3.JPG/960px-Belezma_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "The original uploader was Nemencha at French Wikipedia .",
+      "license": "CC BY 1.0",
+      "license_url": "https://creativecommons.org/licenses/by/1.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Belezma_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "c21acd8986489be8a841fefc4ddbb71bf1e1fa178b32304b90e80264a75a458f",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q2894310.jpg"
+    },
+    "image_path": "images/Q2894310.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Belezma_3.JPG/960px-Belezma_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q12187813",
+    "name": "Djebel Refaa",
+    "names": {
+      "ar": "الرفاعة",
+      "fr": null,
+      "en": "Djebel Refaa"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Hidoussa",
+    "commune_ar": "حيدوسة",
+    "latitude": 35.5625,
+    "longitude": 5.8652778,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q12187813",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4864578,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "Djebel Refaa — paysage de montagne à Hidoussa, Batna, Algérie.",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar"
+    ],
+    "wikidata_id": "Q12187813",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D8%A9_(%D8%AC%D8%A8%D9%84)"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q12187813",
+        "url": "https://www.wikidata.org/wiki/Q12187813",
+        "name": "Djebel Refaa",
+        "lon": 5.8652778,
+        "lat": 35.5625,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q12204808",
+    "name": "Mont Bou Arîf",
+    "names": {
+      "ar": "جبل بوعريف",
+      "fr": "Mont Bou Arîf",
+      "en": "Bou Arîf mountain"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "El Madher",
+    "commune_ar": "المعذر",
+    "latitude": 35.6138889,
+    "longitude": 6.4394444,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q12204808",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5230088,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algérie",
+      "fr": "Mont Bou Arîf — paysage de montagne à El Madher, Batna, Algérie.",
+      "ar": "جبل"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar"
+    ],
+    "wikidata_id": "Q12204808",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A8%D9%88%D8%B9%D8%B1%D9%8A%D9%81"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q12204808",
+        "url": "https://www.wikidata.org/wiki/Q12204808",
+        "name": "Mont Bou Arîf",
+        "lon": 6.4394444,
+        "lat": 35.6138889,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3330018",
+    "name": "musée de la ferme Lucas",
+    "names": {
+      "ar": "متحف مزرعة ليكا",
+      "fr": "musée de la ferme Lucas",
+      "en": "Lucas Farm Museum"
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Djerma",
+    "commune_ar": "جرمة",
+    "latitude": 35.660308,
+    "longitude": 6.308862,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3330018",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5229598,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Lucas Farm Museum — museum in Djerma, Batna, Algeria.",
+      "fr": "musée en Algérie",
+      "ar": "متحف في جرمة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q3330018",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D9%85%D8%B2%D8%B1%D8%B9%D8%A9_%D9%84%D9%8A%D9%83%D8%A7",
+      "fr": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_ferme_Lucas"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3330018",
+        "url": "https://www.wikidata.org/wiki/Q3330018",
+        "name": "musée de la ferme Lucas",
+        "lon": 6.308862,
+        "lat": 35.660308,
+        "types": [
+          "Q33506"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n11341774269",
+    "name": "Musée de Lambèse",
+    "names": {
+      "ar": "متحف تازولت",
+      "fr": "Musée de Lambèse",
+      "en": "Museum of Lambaesis"
+    },
+    "aliases": [
+      "متحف تازولت ⴰⵙⴰⵍⴰⵢ ⵏ ⵓⵥⴰⵡⴰⵏ"
+    ],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Tazoult",
+    "commune_ar": "تازولت",
+    "latitude": 35.4814716,
+    "longitude": 6.2576267,
+    "coordinate_source": "https://www.openstreetmap.org/node/11341774269",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4650420,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Museum of Lambaesis — museum in Tazoult, Batna, Algeria.",
+      "fr": "Musée de Lambèse — musée à Tazoult, Batna, Algérie.",
+      "ar": "متحف تازولت — متحف في تازولت، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n11341774269",
+        "url": "https://www.openstreetmap.org/node/11341774269",
+        "name": "متحف تازولت ⴰⵙⴰⵍⴰⵢ ⵏ ⵓⵥⴰⵡⴰⵏ",
+        "lon": 6.2576267,
+        "lat": 35.4814716,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3363941",
+    "name": "parc animalier de Djerma",
+    "names": {
+      "ar": "حديقة جيرما للحيوانات",
+      "fr": "parc animalier de Djerma",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Fesdis",
+    "commune_ar": "فسديس",
+    "latitude": 35.65,
+    "longitude": 6.3,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3363941",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4633179,
+    "category": "park",
+    "category_labels": {
+      "en": "Park",
+      "fr": "Parc",
+      "ar": "منتزه"
+    },
+    "description": {
+      "en": "park in Algeria",
+      "fr": "parc animalier de Djerma — parc à Fesdis, Batna, Algérie.",
+      "ar": "حديقة حيوانات"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q3363941",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%AC%D9%8A%D8%B1%D9%85%D8%A7_%D9%84%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D8%A7%D8%AA",
+      "fr": "https://fr.wikipedia.org/wiki/Parc_animalier_de_Djerma"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3363941",
+        "url": "https://www.wikidata.org/wiki/Q3363941",
+        "name": "parc animalier de Djerma",
+        "lon": 6.3,
+        "lat": 35.65,
+        "types": [
+          "Q22698"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 6,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3258881",
+    "name": "Lompi Family Park",
+    "names": {
+      "ar": null,
+      "fr": "Lompi Family Park",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Batna",
+    "commune_ar": "باتنة",
+    "latitude": 35.55,
+    "longitude": 6.17,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3258881",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4224144,
+    "category": "theme_park",
+    "category_labels": {
+      "en": "Amusement park",
+      "fr": "Parc de loisirs",
+      "ar": "حديقة ترفيهية"
+    },
+    "description": {
+      "en": "water park in Algeria",
+      "fr": "parc d'attractions",
+      "ar": "Lompi Family Park — حديقة ترفيهية في باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q3258881",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Lompi_Family_Park"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "leisure",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 180,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3258881",
+        "url": "https://www.wikidata.org/wiki/Q3258881",
+        "name": "Lompi Family Park",
+        "lon": 6.17,
+        "lat": 35.55,
+        "types": [
+          "Q740326"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w256392098",
+    "name": "Parc d'attraction Kadri",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Fesdis",
+    "commune_ar": "فسديس",
+    "latitude": 35.6206382,
+    "longitude": 6.2558969,
+    "coordinate_source": "https://www.openstreetmap.org/way/256392098",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 4633179,
+    "category": "theme_park",
+    "category_labels": {
+      "en": "Amusement park",
+      "fr": "Parc de loisirs",
+      "ar": "حديقة ترفيهية"
+    },
+    "description": {
+      "en": "Parc d'attraction Kadri — amusement park in Fesdis, Batna, Algeria.",
+      "fr": "Parc d'attraction Kadri — parc de loisirs à Fesdis, Batna, Algérie.",
+      "ar": "Parc d'attraction Kadri — حديقة ترفيهية في فسديس، باتنة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "leisure",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 180,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "theme_park"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w256392098",
+        "url": "https://www.openstreetmap.org/way/256392098",
+        "name": "Parc d'attraction Kadri",
+        "lon": 6.2558969,
+        "lat": 35.6206382,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q2940872",
+    "name": "cascades de Berbaga",
+    "names": {
+      "ar": "شلالات برباقة",
+      "fr": "cascades de Berbaga",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "05",
+    "wilaya": "Batna",
+    "wilaya_ar": "باتنة",
+    "legacy_wilaya_code": "05",
+    "commune": "Bouzina",
+    "commune_ar": "بوزينة",
+    "latitude": 35.33,
+    "longitude": 6.23,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2940872",
+    "wilaya_osm_relation": 1278748,
+    "commune_osm_relation": 5196080,
+    "category": "waterfall",
+    "category_labels": {
+      "en": "Waterfall",
+      "fr": "Cascade",
+      "ar": "شلال"
+    },
+    "description": {
+      "en": "cascades de Berbaga — waterfall in Bouzina, Batna, Algeria.",
+      "fr": "cascades de Berbaga — cascade à Bouzina, Batna, Algérie.",
+      "ar": "شلال في وادي الطاقة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q2940872",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D8%A8%D8%B1%D8%A8%D8%A7%D9%82%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/Cascades_de_Berbaga"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2940872",
+        "url": "https://www.wikidata.org/wiki/Q2940872",
+        "name": "cascades de Berbaga",
+        "lon": 6.23,
+        "lat": 35.33,
+        "types": [
+          "Q34038"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 4,
+      "other_family_count": 2,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Berbaga bou-hmar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Berbaga_bou-hmar.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Berbaga_bou-hmar.jpg/960px-Berbaga_bou-hmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Reda Kerbouche",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/78/Berbaga_bou-hmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "f5951e75bc320d5e732a22dc566127d67f794417fcc01d00f1b1f759a8437855",
+      "width": 960,
+      "height": 1280,
+      "path": "images/Q2940872.jpg"
+    },
+    "image_path": "images/Q2940872.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Berbaga_bou-hmar.jpg/960px-Berbaga_bou-hmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

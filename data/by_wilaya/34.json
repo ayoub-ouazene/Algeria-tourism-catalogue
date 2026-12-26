@@ -1,0 +1,648 @@
+[
+  {
+    "id": "Q109017607",
+    "name": "Bordj El Mokrani",
+    "names": {
+      "ar": "برج المقراني",
+      "fr": "Bordj El Mokrani",
+      "en": "El Mokrani Fort"
+    },
+    "aliases": [],
+    "wilaya_code": "34",
+    "wilaya": "Bordj Bou Arreridj",
+    "wilaya_ar": "برج بوعريريج",
+    "legacy_wilaya_code": "34",
+    "commune": "Bordj Bou Arreridj",
+    "commune_ar": "برج بوعريريج",
+    "latitude": 36.06667,
+    "longitude": 4.76667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q109017607",
+    "wilaya_osm_relation": 1278766,
+    "commune_osm_relation": 4309047,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "fort in Algeria",
+      "fr": "Fort en Algérie",
+      "ar": "برج المقراني — حصن في برج بوعريريج، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q109017607",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A7%D9%86%D9%8A",
+      "fr": "https://fr.wikipedia.org/wiki/Bordj_El_Mokrani"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q109017607",
+        "url": "https://www.wikidata.org/wiki/Q109017607",
+        "name": "Bordj El Mokrani",
+        "lon": 4.76667,
+        "lat": 36.06667,
+        "types": [
+          "Q1785071"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Bordj El Mokrani برج المقراني - برج بوعريريج.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bordj_El_Mokrani_%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A7%D9%86%D9%8A_-_%D8%A8%D8%B1%D8%AC_%D8%A8%D9%88%D8%B9%D8%B1%D9%8A%D8%B1%D9%8A%D8%AC.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bordj_El_Mokrani_%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A7%D9%86%D9%8A_-_%D8%A8%D8%B1%D8%AC_%D8%A8%D9%88%D8%B9%D8%B1%D9%8A%D8%B1%D9%8A%D8%AC.jpg/960px-Bordj_El_Mokrani_%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A7%D9%86%D9%8A_-_%D8%A8%D8%B1%D8%AC_%D8%A8%D9%88%D8%B9%D8%B1%D9%8A%D8%B1%D9%8A%D8%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Habib kaki",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Bordj_El_Mokrani_%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A7%D9%86%D9%8A_-_%D8%A8%D8%B1%D8%AC_%D8%A8%D9%88%D8%B9%D8%B1%D9%8A%D8%B1%D9%8A%D8%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "d5d3e7db12fe9b2e6e054758e4ce7c141c575107bbfec762b05af77cb1e9206d",
+      "width": 960,
+      "height": 540,
+      "path": "images/Q109017607.jpg"
+    },
+    "image_path": "images/Q109017607.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bordj_El_Mokrani_%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A7%D9%86%D9%8A_-_%D8%A8%D8%B1%D8%AC_%D8%A8%D9%88%D8%B9%D8%B1%D9%8A%D8%B1%D9%8A%D8%AC.jpg/960px-Bordj_El_Mokrani_%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A7%D9%86%D9%8A_-_%D8%A8%D8%B1%D8%AC_%D8%A8%D9%88%D8%B9%D8%B1%D9%8A%D8%B1%D9%8A%D8%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5875416285",
+    "name": "Kalaâ Slimane Chaïdi",
+    "names": {
+      "ar": "قلعة سليمان شايدي",
+      "fr": "Kalaâ Slimane Chaïdi",
+      "en": "sliman castle"
+    },
+    "aliases": [
+      "قلعة سليمان شايدي"
+    ],
+    "wilaya_code": "34",
+    "wilaya": "Bordj Bou Arreridj",
+    "wilaya_ar": "برج بوعريريج",
+    "legacy_wilaya_code": "34",
+    "commune": "Ras El Oued",
+    "commune_ar": "رأس الوادي",
+    "latitude": 35.9433909,
+    "longitude": 5.0395927,
+    "coordinate_source": "https://www.openstreetmap.org/node/5875416285",
+    "wilaya_osm_relation": 1278766,
+    "commune_osm_relation": 4484758,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "sliman castle — fortification in Ras El Oued, Bordj Bou Arreridj, Algeria.",
+      "fr": "Kalaâ Slimane Chaïdi — fortification à Ras El Oued, Bordj Bou Arreridj, Algérie.",
+      "ar": "قلعة سليمان شايدي — حصن في رأس الوادي، برج بوعريريج، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5875416285",
+        "url": "https://www.openstreetmap.org/node/5875416285",
+        "name": "قلعة سليمان شايدي",
+        "lon": 5.0395927,
+        "lat": 35.9433909,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q2900927",
+    "name": "Bibans",
+    "names": {
+      "ar": "البيبان",
+      "fr": "Bibans",
+      "en": "Bibans"
+    },
+    "aliases": [],
+    "wilaya_code": "34",
+    "wilaya": "Bordj Bou Arreridj",
+    "wilaya_ar": "برج بوعريريج",
+    "legacy_wilaya_code": "34",
+    "commune": "Mansoura",
+    "commune_ar": "منصورة",
+    "latitude": 36.1833333,
+    "longitude": 4.4333333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2900927",
+    "wilaya_osm_relation": 1278766,
+    "commune_osm_relation": 4474340,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountains in Algeria",
+      "fr": "chaîne de montagnes en Algérie",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q2900927",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%8A%D8%A8%D8%A7%D9%86_(%D8%AC%D8%A8%D9%84)",
+      "en": "https://en.wikipedia.org/wiki/Bibans",
+      "fr": "https://fr.wikipedia.org/wiki/Bibans"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2900927",
+        "url": "https://www.wikidata.org/wiki/Q2900927",
+        "name": "Bibans",
+        "lon": 4.4333333,
+        "lat": 36.1833333,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w228998393",
+    "name": "Musée Al-Moujahid",
+    "names": {
+      "ar": "متحف المجاهد",
+      "fr": "Musée Al-Moujahid",
+      "en": "Al-Mujahid Museum"
+    },
+    "aliases": [
+      "Musée El Moujahid"
+    ],
+    "wilaya_code": "34",
+    "wilaya": "Bordj Bou Arreridj",
+    "wilaya_ar": "برج بوعريريج",
+    "legacy_wilaya_code": "34",
+    "commune": "Bordj Bou Arreridj",
+    "commune_ar": "برج بوعريريج",
+    "latitude": 36.0736437,
+    "longitude": 4.7629164,
+    "coordinate_source": "https://www.openstreetmap.org/way/228998393",
+    "wilaya_osm_relation": 1278766,
+    "commune_osm_relation": 4309047,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Al-Mujahid Museum — museum in Bordj Bou Arreridj, Algeria.",
+      "fr": "Musée Al-Moujahid — musée à Bordj Bou Arreridj, Algérie.",
+      "ar": "متحف المجاهد — متحف في برج بوعريريج، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w228998393",
+        "url": "https://www.openstreetmap.org/way/228998393",
+        "name": "Musée El Moujahid",
+        "lon": 4.7629164,
+        "lat": 36.0736437,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4108237190",
+    "name": "Musée de Jaram",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "34",
+    "wilaya": "Bordj Bou Arreridj",
+    "wilaya_ar": "برج بوعريريج",
+    "legacy_wilaya_code": "34",
+    "commune": "El Achir",
+    "commune_ar": "اليشير",
+    "latitude": 36.0637125,
+    "longitude": 4.619873,
+    "coordinate_source": "https://www.openstreetmap.org/node/4108237190",
+    "wilaya_osm_relation": 1278766,
+    "commune_osm_relation": 4474509,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée de Jaram — museum in El Achir, Bordj Bou Arreridj, Algeria.",
+      "fr": "Musée de Jaram — musée à El Achir, Bordj Bou Arreridj, Algérie.",
+      "ar": "Musée de Jaram — متحف في اليشير، برج بوعريريج، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4108237190",
+        "url": "https://www.openstreetmap.org/node/4108237190",
+        "name": "Musée de Jaram",
+        "lon": 4.619873,
+        "lat": 36.0637125,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q123859732",
+    "name": "mosquée Khubayb ibn Adiy",
+    "names": {
+      "ar": "مسجد خبيب ابن عدي",
+      "fr": "mosquée Khubayb ibn Adiy",
+      "en": "Khubayb ibn Adiy Mosque"
+    },
+    "aliases": [],
+    "wilaya_code": "34",
+    "wilaya": "Bordj Bou Arreridj",
+    "wilaya_ar": "برج بوعريريج",
+    "legacy_wilaya_code": "34",
+    "commune": "Tassamert",
+    "commune_ar": "تاسمرت",
+    "latitude": 36.281762,
+    "longitude": 4.8209944,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q123859732",
+    "wilaya_osm_relation": 1278766,
+    "commune_osm_relation": 4424736,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Mosque in Algeria",
+      "fr": "mosquée en Algérie",
+      "ar": "مسجد في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q123859732",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_Khubayb_ibn_Adiy"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q123859732",
+        "url": "https://www.wikidata.org/wiki/Q123859732",
+        "name": "mosquée Khubayb ibn Adiy",
+        "lon": 4.8209944,
+        "lat": 36.281762,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Khubayb ibn Adiy Mosque, Bordj Bou Arréridj, Algeria.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Khubayb_ibn_Adiy_Mosque,_Bordj_Bou_Arr%C3%A9ridj,_Algeria.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Khubayb_ibn_Adiy_Mosque%2C_Bordj_Bou_Arr%C3%A9ridj%2C_Algeria.jpg/960px-Khubayb_ibn_Adiy_Mosque%2C_Bordj_Bou_Arr%C3%A9ridj%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Lamri LATRECHE",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Khubayb_ibn_Adiy_Mosque%2C_Bordj_Bou_Arr%C3%A9ridj%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "b44fd6701803b68e1c2b0794e2072fdbd31061028c3691e7ea94247162461d5a",
+      "width": 960,
+      "height": 724,
+      "path": "images/Q123859732.jpg"
+    },
+    "image_path": "images/Q123859732.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Khubayb_ibn_Adiy_Mosque%2C_Bordj_Bou_Arr%C3%A9ridj%2C_Algeria.jpg/960px-Khubayb_ibn_Adiy_Mosque%2C_Bordj_Bou_Arr%C3%A9ridj%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

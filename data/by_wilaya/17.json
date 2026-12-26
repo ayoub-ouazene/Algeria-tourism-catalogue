@@ -1,0 +1,784 @@
+[
+  {
+    "id": "Q3115819",
+    "name": "gravures rupestres de la région de Djelfa",
+    "names": {
+      "ar": "النقوش الصخرية بمنطقة الجلفة",
+      "fr": "gravures rupestres de la région de Djelfa",
+      "en": "Rock art of the Djelfa region"
+    },
+    "aliases": [
+      "Rock art"
+    ],
+    "wilaya_code": "17",
+    "wilaya": "Djelfa",
+    "wilaya_ar": "الجلفة",
+    "legacy_wilaya_code": "17",
+    "commune": "Aïn El Bel",
+    "commune_ar": "عين الابل",
+    "latitude": 34.3502778,
+    "longitude": 3.2616667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3115819",
+    "wilaya_osm_relation": 1280073,
+    "commune_osm_relation": 6533499,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Neolithic rock art in Algeria",
+      "fr": "gravures rupestres de la région de Djelfa — site archéologique à Aïn El Bel, Djelfa, Algérie.",
+      "ar": "فن صخري بمنطقة الجلفة"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3115819",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D9%82%D9%88%D8%B4_%D8%A7%D9%84%D8%B5%D8%AE%D8%B1%D9%8A%D8%A9_%D8%A8%D9%85%D9%86%D8%B7%D9%82%D8%A9_%D8%A7%D9%84%D8%AC%D9%84%D9%81%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Rock_art_of_the_Djelfa_region",
+      "fr": "https://fr.wikipedia.org/wiki/Gravures_rupestres_de_la_r%C3%A9gion_de_Djelfa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3115819",
+        "url": "https://www.wikidata.org/wiki/Q3115819",
+        "name": "gravures rupestres de la région de Djelfa",
+        "lon": 3.2616667,
+        "lat": 34.3502778,
+        "types": [
+          "Q11269813"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-43996555d9e7da2c",
+        "url": "https://en.wikivoyage.org/wiki/Djelfa",
+        "name": "Rock art",
+        "lon": 3.261667,
+        "lat": 34.350278,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23790303",
+    "name": "Rocher de Sel",
+    "names": {
+      "ar": "حجر الملح",
+      "fr": null,
+      "en": "Rocher de Sel"
+    },
+    "aliases": [],
+    "wilaya_code": "17",
+    "wilaya": "Djelfa",
+    "wilaya_ar": "الجلفة",
+    "legacy_wilaya_code": "17",
+    "commune": "Aïn Maabed",
+    "commune_ar": "عين معبد",
+    "latitude": 34.83333,
+    "longitude": 3.08333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23790303",
+    "wilaya_osm_relation": 1280073,
+    "commune_osm_relation": 6533501,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "large geological formation in the Ouled Naïl Range, near the town of Djelfa",
+      "fr": "Rocher de Sel — formation géologique à Aïn Maabed, Djelfa, Algérie.",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q23790303",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D8%AD",
+      "en": "https://en.wikipedia.org/wiki/Rocher_de_Sel"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23790303",
+        "url": "https://www.wikidata.org/wiki/Q23790303",
+        "name": "Rocher de Sel",
+        "lon": 3.08333,
+        "lat": 34.83333,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-805dda12b7bc3a72",
+        "url": "https://en.wikivoyage.org/wiki/Djelfa",
+        "name": "Rocher de Sel",
+        "lon": 3.08333,
+        "lat": 34.83333,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q17747302",
+    "name": "Monts des Ouled Naïl",
+    "names": {
+      "ar": "جبال أولاد نايل",
+      "fr": "Monts des Ouled Naïl",
+      "en": "Ouled Naïl Range"
+    },
+    "aliases": [],
+    "wilaya_code": "17",
+    "wilaya": "Djelfa",
+    "wilaya_ar": "الجلفة",
+    "legacy_wilaya_code": "17",
+    "commune": "Moudjebara",
+    "commune_ar": "مجبارة",
+    "latitude": 34.6667,
+    "longitude": 3.4,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q17747302",
+    "wilaya_osm_relation": 1280073,
+    "commune_osm_relation": 6533524,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountains in Algeria",
+      "fr": "Montagnes en Algérie",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q17747302",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A3%D9%88%D9%84%D8%A7%D8%AF_%D9%86%D8%A7%D9%8A%D9%84",
+      "en": "https://en.wikipedia.org/wiki/Ouled_Na%C3%AFl_Range",
+      "fr": "https://fr.wikipedia.org/wiki/Monts_des_Ouled_Na%C3%AFl"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q17747302",
+        "url": "https://www.wikidata.org/wiki/Q17747302",
+        "name": "Monts des Ouled Naïl",
+        "lon": 3.4,
+        "lat": 34.6667,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/djelfa-wilaya/",
+        "name": "Monts des Ouled Naïl"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Selat enneigé.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Selat_enneig%C3%A9.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Selat_enneig%C3%A9.JPG/960px-Selat_enneig%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Selat_enneig%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "e33a4fb25059c5191470083bc42eb7ef050c3e18a5cdf23ac8ba7f55ac46352d",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q17747302.jpg"
+    },
+    "image_path": "images/Q17747302.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Selat_enneig%C3%A9.JPG/960px-Selat_enneig%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w235656971",
+    "name": "Jardin Botanique",
+    "names": {
+      "ar": "الحديقة النباتية للتسلية",
+      "fr": "Jardin Botanique",
+      "en": null
+    },
+    "aliases": [
+      "الحديقة النباتية للتسلية"
+    ],
+    "wilaya_code": "17",
+    "wilaya": "Djelfa",
+    "wilaya_ar": "الجلفة",
+    "legacy_wilaya_code": "17",
+    "commune": "Djelfa",
+    "commune_ar": "الجلفة",
+    "latitude": 34.6577315,
+    "longitude": 3.267129,
+    "coordinate_source": "https://www.openstreetmap.org/way/235656971",
+    "wilaya_osm_relation": 1280073,
+    "commune_osm_relation": 6533510,
+    "category": "garden",
+    "category_labels": {
+      "en": "Garden",
+      "fr": "Jardin",
+      "ar": "حديقة"
+    },
+    "description": {
+      "en": "Jardin Botanique — garden in Djelfa, Algeria.",
+      "fr": "Jardin Botanique — jardin à Djelfa, Algérie.",
+      "ar": "الحديقة النباتية للتسلية — حديقة في الجلفة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "leisure": "garden"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w235656971",
+        "url": "https://www.openstreetmap.org/way/235656971",
+        "name": "الحديقة النباتية للتسلية",
+        "lon": 3.267129,
+        "lat": 34.6577315,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 6,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q113129451",
+    "name": "chott de Zehrez Gharbi",
+    "names": {
+      "ar": null,
+      "fr": "chott de Zehrez Gharbi",
+      "en": "Chott de Zehrez Chergui"
+    },
+    "aliases": [],
+    "wilaya_code": "17",
+    "wilaya": "Djelfa",
+    "wilaya_ar": "الجلفة",
+    "legacy_wilaya_code": "17",
+    "commune": "Zaafrane",
+    "commune_ar": "الزعفران",
+    "latitude": 34.9333333,
+    "longitude": 2.8,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q113129451",
+    "wilaya_osm_relation": 1280073,
+    "commune_osm_relation": 6533532,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "salt lake in Algeria",
+      "fr": "lac salé en Algérie",
+      "ar": "chott de Zehrez Gharbi — بحيرة في الزعفران، الجلفة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q113129451",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Chott_de_Zehrez_Gharbi"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q113129451",
+        "url": "https://www.wikidata.org/wiki/Q113129451",
+        "name": "chott de Zehrez Gharbi",
+        "lon": 2.8,
+        "lat": 34.9333333,
+        "types": [
+          "Q1335003",
+          "Q188025",
+          "Q9019918"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Chott Zahrez Gharbi Lake, Algeria - ISS - May 30 2026 (55313980961).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chott_Zahrez_Gharbi_Lake,_Algeria_-_ISS_-_May_30_2026_(55313980961).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chott_Zahrez_Gharbi_Lake%2C_Algeria_-_ISS_-_May_30_2026_%2855313980961%29.jpg/960px-Chott_Zahrez_Gharbi_Lake%2C_Algeria_-_ISS_-_May_30_2026_%2855313980961%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Kevin M. Gill",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/Chott_Zahrez_Gharbi_Lake%2C_Algeria_-_ISS_-_May_30_2026_%2855313980961%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "205b1edadd61b19cc8965be981b98c7e32bc1fbed23a65e3e748a8c3b36a517e",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q113129451.jpg"
+    },
+    "image_path": "images/Q113129451.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chott_Zahrez_Gharbi_Lake%2C_Algeria_-_ISS_-_May_30_2026_%2855313980961%29.jpg/960px-Chott_Zahrez_Gharbi_Lake%2C_Algeria_-_ISS_-_May_30_2026_%2855313980961%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w130707234",
+    "name": "Chott Zahrez Gharbi",
+    "names": {
+      "ar": "شط زحرز الغربي",
+      "fr": "Chott Zahrez Gharbi",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "17",
+    "wilaya": "Djelfa",
+    "wilaya_ar": "الجلفة",
+    "legacy_wilaya_code": "17",
+    "commune": "Zaafrane",
+    "commune_ar": "الزعفران",
+    "latitude": 34.9427321,
+    "longitude": 2.8245078,
+    "coordinate_source": "https://www.openstreetmap.org/way/130707234",
+    "wilaya_osm_relation": 1280073,
+    "commune_osm_relation": 6533532,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "Chott Zahrez Gharbi — lake in Zaafrane, Djelfa, Algeria.",
+      "fr": "Chott Zahrez Gharbi — lac à Zaafrane, Djelfa, Algérie.",
+      "ar": "شط زحرز الغربي — بحيرة في الزعفران، الجلفة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "827",
+    "osm_tags": {
+      "natural": "water",
+      "water": "lake",
+      "wikipedia": "fr:Chott de Zehrez Gharbi"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w130707234",
+        "url": "https://www.openstreetmap.org/way/130707234",
+        "name": "Chott Zahrez Gharbi",
+        "lon": 2.8245078,
+        "lat": 34.9427321,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w254896428",
+    "name": "Musée anthropologique et d'art traditionnel",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "17",
+    "wilaya": "Djelfa",
+    "wilaya_ar": "الجلفة",
+    "legacy_wilaya_code": "17",
+    "commune": "Djelfa",
+    "commune_ar": "الجلفة",
+    "latitude": 34.6752202,
+    "longitude": 3.2545703,
+    "coordinate_source": "https://www.openstreetmap.org/way/254896428",
+    "wilaya_osm_relation": 1280073,
+    "commune_osm_relation": 6533510,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée anthropologique et d'art traditionnel — museum in Djelfa, Algeria.",
+      "fr": "Musée anthropologique et d'art traditionnel — musée à Djelfa, Algérie.",
+      "ar": "Musée anthropologique et d'art traditionnel — متحف في الجلفة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w254896428",
+        "url": "https://www.openstreetmap.org/way/254896428",
+        "name": "Musée anthropologique et d'art traditionnel",
+        "lon": 3.2545703,
+        "lat": 34.6752202,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

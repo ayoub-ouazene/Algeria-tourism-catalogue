@@ -1,0 +1,207 @@
+[
+  {
+    "id": "osm-n1553382026",
+    "name": "Djebel Onk",
+    "names": {
+      "ar": "جبل العنق",
+      "fr": "Djebel Onk",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "62",
+    "wilaya": "Bir El Ater",
+    "wilaya_ar": "بئر العاتر",
+    "legacy_wilaya_code": "12",
+    "commune": "Bir El Ater",
+    "commune_ar": "بئر العاتر",
+    "latitude": 34.7139951,
+    "longitude": 7.9594181,
+    "coordinate_source": "https://www.openstreetmap.org/node/1553382026",
+    "wilaya_osm_relation": 20421910,
+    "commune_osm_relation": 6618831,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "Djebel Onk — mountain landscape in Bir El Ater, Algeria.",
+      "fr": "Djebel Onk — paysage de montagne à Bir El Ater, Algérie.",
+      "ar": "جبل العنق — منطقة جبلية في بئر العاتر، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "1358",
+    "osm_tags": {
+      "natural": "peak",
+      "wikidata": "Q23800193",
+      "wikipedia": "ar:جبل العنق"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1553382026",
+        "url": "https://www.openstreetmap.org/node/1553382026",
+        "name": "Djebel Onk",
+        "lon": 7.9594181,
+        "lat": 34.7139951,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23779889",
+    "name": "Djebel Zrega",
+    "names": {
+      "ar": "جبل زراقة",
+      "fr": null,
+      "en": "Djebel Zrega"
+    },
+    "aliases": [],
+    "wilaya_code": "62",
+    "wilaya": "Bir El Ater",
+    "wilaya_ar": "بئر العاتر",
+    "legacy_wilaya_code": "12",
+    "commune": "Bir El Ater",
+    "commune_ar": "بئر العاتر",
+    "latitude": 34.6746,
+    "longitude": 8.2372,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23779889",
+    "wilaya_osm_relation": 20421910,
+    "commune_osm_relation": 6618831,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "Djebel Zrega — paysage de montagne à Bir El Ater, Algérie.",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar"
+    ],
+    "wikidata_id": "Q23779889",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B2%D8%B1%D8%A7%D9%82%D8%A9"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23779889",
+        "url": "https://www.wikidata.org/wiki/Q23779889",
+        "name": "Djebel Zrega",
+        "lon": 8.2372,
+        "lat": 34.6746,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

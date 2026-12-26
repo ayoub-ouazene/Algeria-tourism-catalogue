@@ -1,0 +1,218 @@
+[
+  {
+    "id": "Q106098127",
+    "name": "Fort Laouni",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Fort Laouni"
+    },
+    "aliases": [],
+    "wilaya_code": "54",
+    "wilaya": "In Guezzam",
+    "wilaya_ar": "إن قزام",
+    "legacy_wilaya_code": "54",
+    "commune": "In Guezzam",
+    "commune_ar": "عين قزام",
+    "latitude": 20.3425833,
+    "longitude": 5.6736333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q106098127",
+    "wilaya_osm_relation": 6825881,
+    "commune_osm_relation": 4175372,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort Laouni — fortification in In Guezzam, Algeria.",
+      "fr": "Fort Laouni — fortification à In Guezzam, Algérie.",
+      "ar": "Fort Laouni — حصن في عين قزام، إن قزام، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q106098127",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle",
+      "wikidata": "Q106098127"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q106098127",
+        "url": "https://www.wikidata.org/wiki/Q106098127",
+        "name": "Fort Laouni",
+        "lon": 5.6736333,
+        "lat": 20.3425833,
+        "types": [
+          "Q57821"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w920536213",
+        "url": "https://www.openstreetmap.org/way/920536213",
+        "name": "Fort Laouni",
+        "lon": 5.6736439,
+        "lat": 20.3422491,
+        "distance_m": 37
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3077978",
+    "name": "fort Pierre Bordes",
+    "names": {
+      "ar": null,
+      "fr": "fort Pierre Bordes",
+      "en": "Fort Pierre Bordes"
+    },
+    "aliases": [],
+    "wilaya_code": "54",
+    "wilaya": "In Guezzam",
+    "wilaya_ar": "إن قزام",
+    "legacy_wilaya_code": "54",
+    "commune": "Tinzaouten",
+    "commune_ar": "تين ظواتين",
+    "latitude": 19.9537,
+    "longitude": 2.97006,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3077978",
+    "wilaya_osm_relation": 6825881,
+    "commune_osm_relation": 4175376,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "building in Algeria",
+      "fr": "bâtiment en Algérie",
+      "ar": "fort Pierre Bordes — حصن في تين ظواتين، إن قزام، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q3077978",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Fort_Pierre_Bordes"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3077978",
+        "url": "https://www.wikidata.org/wiki/Q3077978",
+        "name": "fort Pierre Bordes",
+        "lon": 2.97006,
+        "lat": 19.9537,
+        "types": [
+          "Q1785071"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

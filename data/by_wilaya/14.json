@@ -1,0 +1,592 @@
+[
+  {
+    "id": "Q3032861",
+    "name": "Djeddar",
+    "names": {
+      "ar": "لجدار",
+      "fr": "Djeddar",
+      "en": "Jedars"
+    },
+    "aliases": [
+      "Pyramide de Lejdar"
+    ],
+    "wilaya_code": "14",
+    "wilaya": "Tiaret",
+    "wilaya_ar": "تيارت",
+    "legacy_wilaya_code": "14",
+    "commune": "Medroussa",
+    "commune_ar": "مدروسة",
+    "latitude": 35.113081,
+    "longitude": 1.212401,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3032861",
+    "wilaya_osm_relation": 1281404,
+    "commune_osm_relation": 6545433,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Amazigh (Berber) mausoleums",
+      "fr": "Djeddar — site archéologique à Medroussa, Tiaret, Algérie.",
+      "ar": "موقع أثري لمجموعات من أهرامات. في ولاية تيارت، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3032861",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%84%D8%AC%D8%AF%D8%A7%D8%B1",
+      "en": "https://en.wikipedia.org/wiki/Jedars",
+      "fr": "https://fr.wikipedia.org/wiki/Djeddars"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q3032861",
+      "wikipedia": "fr:Djeddar"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3032861",
+        "url": "https://www.wikidata.org/wiki/Q3032861",
+        "name": "Djeddar",
+        "lon": 1.212401,
+        "lat": 35.113081,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n929762754",
+        "url": "https://www.openstreetmap.org/node/929762754",
+        "name": "Pyramide de Lejdar",
+        "lon": 1.2126857,
+        "lat": 35.1130363,
+        "distance_m": 26
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:DJEDDAR à Frenda wilaya de Tiaret.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DJEDDAR_%C3%A0_Frenda_wilaya_de_Tiaret.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/DJEDDAR_%C3%A0_Frenda_wilaya_de_Tiaret.jpg/960px-DJEDDAR_%C3%A0_Frenda_wilaya_de_Tiaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mus52",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f2/DJEDDAR_%C3%A0_Frenda_wilaya_de_Tiaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "92683dc90a304bf783517e6963ee89af551390b50cc67a410896c8daad603c9b",
+      "width": 960,
+      "height": 636,
+      "path": "images/Q3032861.jpg"
+    },
+    "image_path": "images/Q3032861.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/DJEDDAR_%C3%A0_Frenda_wilaya_de_Tiaret.jpg/960px-DJEDDAR_%C3%A0_Frenda_wilaya_de_Tiaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q95950658",
+    "name": "grottes d'Ibn Khaldoun",
+    "names": {
+      "ar": "مغارة ابن خلدون",
+      "fr": "grottes d'Ibn Khaldoun",
+      "en": "Ibn Khaldoun Cave"
+    },
+    "aliases": [
+      "مغارة ابن خلدون"
+    ],
+    "wilaya_code": "14",
+    "wilaya": "Tiaret",
+    "wilaya_ar": "تيارت",
+    "legacy_wilaya_code": "14",
+    "commune": "Frenda",
+    "commune_ar": "فرندة",
+    "latitude": 35.0188056,
+    "longitude": 1.06775,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q95950658",
+    "wilaya_osm_relation": 1281404,
+    "commune_osm_relation": 6545426,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "Ibn Khaldoun Cave — cave in Frenda, Tiaret, Algeria.",
+      "fr": "grottes d'Ibn Khaldoun — grotte à Frenda, Tiaret, Algérie.",
+      "ar": "كهف في فرندة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q95950658",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%BA%D8%A7%D8%B1%D8%A9_%D8%A7%D8%A8%D9%86_%D8%AE%D9%84%D8%AF%D9%88%D9%86",
+      "fr": "https://fr.wikipedia.org/wiki/Grottes_d%27Ibn_Khaldoun"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "natural": "cave_entrance"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q95950658",
+        "url": "https://www.wikidata.org/wiki/Q95950658",
+        "name": "grottes d'Ibn Khaldoun",
+        "lon": 1.06775,
+        "lat": 35.0188056,
+        "types": [
+          "Q35509"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n8120755940",
+        "url": "https://www.openstreetmap.org/node/8120755940",
+        "name": "مغارة ابن خلدون",
+        "lon": 1.0681548,
+        "lat": 35.0182891,
+        "distance_m": 68
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Grottes Ibn Khaldoun frenda wilaya de tiaret.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Grottes_Ibn_Khaldoun_frenda_wilaya_de_tiaret.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Grottes_Ibn_Khaldoun_frenda_wilaya_de_tiaret.JPG/960px-Grottes_Ibn_Khaldoun_frenda_wilaya_de_tiaret.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Musto65",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/Grottes_Ibn_Khaldoun_frenda_wilaya_de_tiaret.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "1fe49123681c4df9250c002a5b2faacbf79f9ad4ec6f3b44cbafb7b10a99b1bd",
+      "width": 960,
+      "height": 540,
+      "path": "images/Q95950658.jpg"
+    },
+    "image_path": "images/Q95950658.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Grottes_Ibn_Khaldoun_frenda_wilaya_de_tiaret.JPG/960px-Grottes_Ibn_Khaldoun_frenda_wilaya_de_tiaret.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3513903",
+    "name": "Tahert",
+    "names": {
+      "ar": "تاهرت",
+      "fr": "Tahert",
+      "en": "Tahert"
+    },
+    "aliases": [],
+    "wilaya_code": "14",
+    "wilaya": "Tiaret",
+    "wilaya_ar": "تيارت",
+    "legacy_wilaya_code": "14",
+    "commune": "Tiaret",
+    "commune_ar": "تيارت",
+    "latitude": 35.366667,
+    "longitude": 1.316667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3513903",
+    "wilaya_osm_relation": 1281404,
+    "commune_osm_relation": 6545450,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient city in modern Tiaret, Algeria, capital of Rustamid dynasty",
+      "fr": "ancienne ville d'Algérie, capitale de la dynastie rustamide",
+      "ar": "مدينة قديمة في الجزائر، عاصمة سلالة الرستميين"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q3513903",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Tahert"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3513903",
+        "url": "https://www.wikidata.org/wiki/Q3513903",
+        "name": "Tahert",
+        "lon": 1.316667,
+        "lat": 35.366667,
+        "types": [
+          "Q15661340"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Ruines-de-tahrt.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruines-de-tahrt.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ruines-de-tahrt.jpg/330px-Ruines-de-tahrt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Auteur inconnu.",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ruines-de-tahrt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "e04912d45254daf033d065d1b0b7c99660e7402f169249bf162fe4ce464b7a73",
+      "width": 330,
+      "height": 218,
+      "path": "images/Q3513903.jpg"
+    },
+    "image_path": "images/Q3513903.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ruines-de-tahrt.jpg/330px-Ruines-de-tahrt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w392328413",
+    "name": "Parc d'attraction de Tiaret",
+    "names": {
+      "ar": "حديقة رستم للألعاب الترفيهية",
+      "fr": "Parc d'attraction de Tiaret",
+      "en": null
+    },
+    "aliases": [
+      "Rostom Amusement Park"
+    ],
+    "wilaya_code": "14",
+    "wilaya": "Tiaret",
+    "wilaya_ar": "تيارت",
+    "legacy_wilaya_code": "14",
+    "commune": "Tiaret",
+    "commune_ar": "تيارت",
+    "latitude": 35.3863806,
+    "longitude": 1.306507,
+    "coordinate_source": "https://www.openstreetmap.org/way/392328413",
+    "wilaya_osm_relation": 1281404,
+    "commune_osm_relation": 6545450,
+    "category": "theme_park",
+    "category_labels": {
+      "en": "Amusement park",
+      "fr": "Parc de loisirs",
+      "ar": "حديقة ترفيهية"
+    },
+    "description": {
+      "en": "Parc d'attraction de Tiaret — amusement park in Tiaret, Algeria.",
+      "fr": "Parc d'attraction de Tiaret — parc de loisirs à Tiaret, Algérie.",
+      "ar": "حديقة رستم للألعاب الترفيهية — حديقة ترفيهية في تيارت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "leisure",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 180,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "theme_park"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w392328413",
+        "url": "https://www.openstreetmap.org/way/392328413",
+        "name": "Rostom Amusement Park",
+        "lon": 1.306507,
+        "lat": 35.3863806,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4518442801",
+    "name": "Cascade Sidi Wadeh",
+    "names": {
+      "ar": "شلال سيدي واضح",
+      "fr": "Cascade Sidi Wadeh",
+      "en": null
+    },
+    "aliases": [
+      "Sidi Wadeh Waterfall"
+    ],
+    "wilaya_code": "14",
+    "wilaya": "Tiaret",
+    "wilaya_ar": "تيارت",
+    "legacy_wilaya_code": "14",
+    "commune": "Tagdemt",
+    "commune_ar": "تاقدمت",
+    "latitude": 35.293099,
+    "longitude": 1.2652268,
+    "coordinate_source": "https://www.openstreetmap.org/node/4518442801",
+    "wilaya_osm_relation": 1281404,
+    "commune_osm_relation": 6545448,
+    "category": "waterfall",
+    "category_labels": {
+      "en": "Waterfall",
+      "fr": "Cascade",
+      "ar": "شلال"
+    },
+    "description": {
+      "en": "Cascade Sidi Wadeh — waterfall in Tagdemt, Tiaret, Algeria.",
+      "fr": "Cascade Sidi Wadeh — cascade à Tagdemt, Tiaret, Algérie.",
+      "ar": "شلال سيدي واضح — شلال في تاقدمت، تيارت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "waterway": "waterfall"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4518442801",
+        "url": "https://www.openstreetmap.org/node/4518442801",
+        "name": "Sidi Wadeh Waterfall",
+        "lon": 1.2652268,
+        "lat": 35.293099,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 4,
+      "other_family_count": 2,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

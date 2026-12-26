@@ -1,0 +1,1207 @@
+[
+  {
+    "id": "Q190048",
+    "name": "Tassili n'Ajjer",
+    "names": {
+      "ar": "طاسيلي ناجر",
+      "fr": "Tassili n'Ajjer",
+      "en": "Tassili n'Ajjer"
+    },
+    "aliases": [
+      "Tassili N'Ajjer National Park"
+    ],
+    "wilaya_code": "33",
+    "wilaya": "Illizi",
+    "wilaya_ar": "إيليزي",
+    "legacy_wilaya_code": "33",
+    "commune": "Illizi",
+    "commune_ar": "إليزي",
+    "latitude": 25.6666667,
+    "longitude": 9.0,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q190048",
+    "wilaya_osm_relation": 1279816,
+    "commune_osm_relation": 4174334,
+    "category": "desert",
+    "category_labels": {
+      "en": "Desert landscape",
+      "fr": "Paysage désertique",
+      "ar": "منظر صحراوي"
+    },
+    "description": {
+      "en": "Sandstone massif in Algeria’s central Sahara Desert UNESCO World Heritage since 1982.",
+      "fr": "Massif montagneux situé au sud-est de l'Algérie Patrimoine mondial de l’UNESCO depuis 1982.",
+      "ar": "سلسلة جبلية في الجزائر مدرج في قائمة اليونسكو للتراث العالمي منذ 1982."
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q190048",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%B3%D9%8A%D9%84%D9%8A_%D9%86%D8%A7%D8%AC%D8%B1",
+      "en": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer",
+      "fr": "https://fr.wikipedia.org/wiki/Tassili_n%27Ajjer"
+    },
+    "unesco_id": "179",
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q190048",
+      "wikipedia": "en:Tassili N'Ajjer"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q190048",
+        "url": "https://www.wikidata.org/wiki/Q190048",
+        "name": "Tassili n'Ajjer",
+        "lon": 9.0,
+        "lat": 25.6666667,
+        "types": [
+          "Q46831",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n8324981814",
+        "url": "https://www.openstreetmap.org/node/8324981814",
+        "name": "Tassili N'Ajjer National Park",
+        "lon": 8.9976,
+        "lat": 25.4448,
+        "distance_m": 24672
+      },
+      {
+        "provider": "unesco",
+        "id": "179",
+        "url": "https://whc.unesco.org/en/list/179",
+        "name": "Tassili n'Ajjer",
+        "lon": 9.0,
+        "lat": 25.5,
+        "year": "1982",
+        "distance_m": 18533
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/illizi-wilaya/",
+        "name": "Tassili n'Ajjer"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Tassili Desert Algeria.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tassili_Desert_Algeria.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Tassili_Desert_Algeria.jpg/960px-Tassili_Desert_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "magharebia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Tassili_Desert_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "94cc99656d333acfbfe7f2c17395ef6cdfa64e26fce194abb853ba1f1cfe96bd",
+      "width": 960,
+      "height": 656,
+      "path": "images/Q190048.jpg"
+    },
+    "image_path": "images/Q190048.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Tassili_Desert_Algeria.jpg/960px-Tassili_Desert_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "world_heritage",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q106097307",
+    "name": "Fort d'Issendjel",
+    "names": {
+      "ar": null,
+      "fr": "Fort d'Issendjel",
+      "en": "Fort d'Issendjel"
+    },
+    "aliases": [],
+    "wilaya_code": "33",
+    "wilaya": "Illizi",
+    "wilaya_ar": "إيليزي",
+    "legacy_wilaya_code": "33",
+    "commune": "Illizi",
+    "commune_ar": "إليزي",
+    "latitude": 26.8615222,
+    "longitude": 8.7244278,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q106097307",
+    "wilaya_osm_relation": 1279816,
+    "commune_osm_relation": 4174334,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort in Algeria",
+      "fr": "Fort d'Issendjel — fortification à Illizi, Algérie.",
+      "ar": "Fort d'Issendjel — حصن في إليزي، إيليزي، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q106097307",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle",
+      "wikidata": "Q106097307"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q106097307",
+        "url": "https://www.wikidata.org/wiki/Q106097307",
+        "name": "Fort d'Issendjel",
+        "lon": 8.7244278,
+        "lat": 26.8615222,
+        "types": [
+          "Q57821"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n4947235132",
+        "url": "https://www.openstreetmap.org/node/4947235132",
+        "name": "Fort d'Issendjel",
+        "lon": 8.7245902,
+        "lat": 26.8614645,
+        "distance_m": 17
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n2552961759",
+    "name": "Ikadnouchere rock paintings",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "33",
+    "wilaya": "Illizi",
+    "wilaya_ar": "إيليزي",
+    "legacy_wilaya_code": "33",
+    "commune": "Illizi",
+    "commune_ar": "إليزي",
+    "latitude": 25.3078556,
+    "longitude": 7.9622595,
+    "coordinate_source": "https://www.openstreetmap.org/node/2552961759",
+    "wilaya_osm_relation": 1279816,
+    "commune_osm_relation": 4174334,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Ikadnouchere rock paintings — archaeological site in Illizi, Algeria.",
+      "fr": "Ikadnouchere rock paintings — site archéologique à Illizi, Algérie.",
+      "ar": "Ikadnouchere rock paintings — موقع أثري في إليزي، إيليزي، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n2552961759",
+        "url": "https://www.openstreetmap.org/node/2552961759",
+        "name": "Ikadnouchere rock paintings",
+        "lon": 7.9622595,
+        "lat": 25.3078556,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n2552961765",
+    "name": "Tedar rock paintings",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "33",
+    "wilaya": "Illizi",
+    "wilaya_ar": "إيليزي",
+    "legacy_wilaya_code": "33",
+    "commune": "Illizi",
+    "commune_ar": "إليزي",
+    "latitude": 25.3649917,
+    "longitude": 7.9752925,
+    "coordinate_source": "https://www.openstreetmap.org/node/2552961765",
+    "wilaya_osm_relation": 1279816,
+    "commune_osm_relation": 4174334,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Tedar rock paintings — archaeological site in Illizi, Algeria.",
+      "fr": "Tedar rock paintings — site archéologique à Illizi, Algérie.",
+      "ar": "Tedar rock paintings — موقع أثري في إليزي، إيليزي، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "description": "rock paintings"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n2552961765",
+        "url": "https://www.openstreetmap.org/node/2552961765",
+        "name": "Tedar rock paintings",
+        "lon": 7.9752925,
+        "lat": 25.3649917,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q6088083",
+    "name": "Erg Issaouane",
+    "names": {
+      "ar": "عرق إيساوان",
+      "fr": "Erg Issaouane",
+      "en": "Issaouane Erg"
+    },
+    "aliases": [],
+    "wilaya_code": "33",
+    "wilaya": "Illizi",
+    "wilaya_ar": "إيليزي",
+    "legacy_wilaya_code": "33",
+    "commune": "Bordj Omar Driss",
+    "commune_ar": "برج عمر إدريس",
+    "latitude": 27.8333333,
+    "longitude": 7.25,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q6088083",
+    "wilaya_osm_relation": 1279816,
+    "commune_osm_relation": 4174331,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "erg in Algeria's portion of the Sahara desert",
+      "fr": "Erg Issaouane — dunes de sable à Bordj Omar Driss, Illizi, Algérie.",
+      "ar": "كثبان رملية في الجزائر وهي جزء من الصحراء الكبرى"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q6088083",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B1%D9%82_%D8%A5%D9%8A%D8%B3%D8%A7%D9%88%D8%A7%D9%86",
+      "en": "https://en.wikipedia.org/wiki/Issaouane_Erg",
+      "fr": "https://fr.wikipedia.org/wiki/Erg_Issaouane"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q6088083",
+        "url": "https://www.wikidata.org/wiki/Q6088083",
+        "name": "Erg Issaouane",
+        "lon": 7.25,
+        "lat": 27.8333333,
+        "types": [
+          "Q319120"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Dune in Erg Issaouane.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dune_in_Erg_Issaouane.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Dune_in_Erg_Issaouane.jpg/960px-Dune_in_Erg_Issaouane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Heribertus2",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dune_in_Erg_Issaouane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "fcab0c8554c082c518d22caf1a54a44b8dc3d2280078d8cc4c894a67b1390d7b",
+      "width": 960,
+      "height": 651,
+      "path": "images/Q6088083.jpg"
+    },
+    "image_path": "images/Q6088083.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Dune_in_Erg_Issaouane.jpg/960px-Dune_in_Erg_Issaouane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q80590725",
+    "name": "Erg Tiffernine",
+    "names": {
+      "ar": "عرق تيفرنين",
+      "fr": null,
+      "en": "Erg Tiffernine"
+    },
+    "aliases": [],
+    "wilaya_code": "33",
+    "wilaya": "Illizi",
+    "wilaya_ar": "إيليزي",
+    "legacy_wilaya_code": "33",
+    "commune": "Bordj Omar Driss",
+    "commune_ar": "برج عمر إدريس",
+    "latitude": 26.75,
+    "longitude": 6.6666667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q80590725",
+    "wilaya_osm_relation": 1279816,
+    "commune_osm_relation": 4174331,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "sand desert in southern Algeria",
+      "fr": "Erg Tiffernine — dunes de sable à Bordj Omar Driss, Illizi, Algérie.",
+      "ar": "عرق تيفرنين — كثبان رملية في برج عمر إدريس، إيليزي، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q80590725",
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Erg_Tiffernine",
+      "fr": "https://fr.wikipedia.org/wiki/Erg_Tiffernine"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q80590725",
+        "url": "https://www.wikidata.org/wiki/Q80590725",
+        "name": "Erg Tiffernine",
+        "lon": 6.6666667,
+        "lat": 26.75,
+        "types": [
+          "Q319120",
+          "Q8514"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-r18273000",
+    "name": "Fort Flatters",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "33",
+    "wilaya": "Illizi",
+    "wilaya_ar": "إيليزي",
+    "legacy_wilaya_code": "33",
+    "commune": "Bordj Omar Driss",
+    "commune_ar": "برج عمر إدريس",
+    "latitude": 28.1041756,
+    "longitude": 6.81197,
+    "coordinate_source": "https://www.openstreetmap.org/relation/18273000",
+    "wilaya_osm_relation": 1279816,
+    "commune_osm_relation": 4174331,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort Flatters — fortification in Bordj Omar Driss, Illizi, Algeria.",
+      "fr": "Fort Flatters — fortification à Bordj Omar Driss, Illizi, Algérie.",
+      "ar": "Fort Flatters — حصن في برج عمر إدريس، إيليزي، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-r18273000",
+        "url": "https://www.openstreetmap.org/relation/18273000",
+        "name": "Fort Flatters",
+        "lon": 6.81197,
+        "lat": 28.1041756,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1355021877",
+    "name": "Fort Tarat",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "33",
+    "wilaya": "Illizi",
+    "wilaya_ar": "إيليزي",
+    "legacy_wilaya_code": "33",
+    "commune": "Illizi",
+    "commune_ar": "إليزي",
+    "latitude": 26.135899,
+    "longitude": 9.3505502,
+    "coordinate_source": "https://www.openstreetmap.org/way/1355021877",
+    "wilaya_osm_relation": 1279816,
+    "commune_osm_relation": 4174334,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort Tarat — fortification in Illizi, Algeria.",
+      "fr": "Fort Tarat — fortification à Illizi, Algérie.",
+      "ar": "Fort Tarat — حصن في إليزي، إيليزي، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "citywalls"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1355021877",
+        "url": "https://www.openstreetmap.org/way/1355021877",
+        "name": "Fort Tarat",
+        "lon": 9.3505502,
+        "lat": 26.135899,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q55614372",
+    "name": "In Teria volcanic field",
+    "names": {
+      "ar": "حقل عين تريا البركاني",
+      "fr": null,
+      "en": "In Teria volcanic field"
+    },
+    "aliases": [],
+    "wilaya_code": "33",
+    "wilaya": "Illizi",
+    "wilaya_ar": "إيليزي",
+    "legacy_wilaya_code": "33",
+    "commune": "Illizi",
+    "commune_ar": "إليزي",
+    "latitude": 26.814,
+    "longitude": 9.638,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q55614372",
+    "wilaya_osm_relation": 1279816,
+    "commune_osm_relation": 4174334,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "volcanic field in Algeria",
+      "fr": "In Teria volcanic field — formation géologique à Illizi, Algérie.",
+      "ar": "حقل عين تريا البركاني — تكوين جيولوجي في إليزي، إيليزي، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q55614372",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D9%82%D9%84_%D8%B9%D9%8A%D9%86_%D8%AA%D8%B1%D9%8A%D8%A7_%D8%A7%D9%84%D8%A8%D8%B1%D9%83%D8%A7%D9%86%D9%8A",
+      "en": "https://en.wikipedia.org/wiki/In_Teria_volcanic_field"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q55614372",
+        "url": "https://www.wikidata.org/wiki/Q55614372",
+        "name": "In Teria volcanic field",
+        "lon": 9.638,
+        "lat": 26.814,
+        "types": [
+          "Q519105"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q48784059",
+    "name": "Lake Menghough",
+    "names": {
+      "ar": "بحيرة مينغو",
+      "fr": null,
+      "en": "Lake Menghough"
+    },
+    "aliases": [],
+    "wilaya_code": "33",
+    "wilaya": "Illizi",
+    "wilaya_ar": "إيليزي",
+    "legacy_wilaya_code": "33",
+    "commune": "Illizi",
+    "commune_ar": "إليزي",
+    "latitude": 26.382478,
+    "longitude": 8.817555,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q48784059",
+    "wilaya_osm_relation": 1279816,
+    "commune_osm_relation": 4174334,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "body of water",
+      "fr": "Lake Menghough — lac à Illizi, Algérie.",
+      "ar": "بحيرة مينغو — بحيرة في إليزي، إيليزي، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q48784059",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%85%D9%8A%D9%86%D8%BA%D9%88",
+      "en": "https://en.wikipedia.org/wiki/Lake_Menghough"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q48784059",
+        "url": "https://www.wikidata.org/wiki/Q48784059",
+        "name": "Lake Menghough",
+        "lon": 8.817555,
+        "lat": 26.382478,
+        "types": [
+          "Q23397"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q24027630",
+    "name": "Hassi Tabankort",
+    "names": {
+      "ar": null,
+      "fr": "Hassi Tabankort",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "33",
+    "wilaya": "Illizi",
+    "wilaya_ar": "إيليزي",
+    "legacy_wilaya_code": "33",
+    "commune": "Illizi",
+    "commune_ar": "إليزي",
+    "latitude": 25.7833333,
+    "longitude": 7.6666667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q24027630",
+    "wilaya_osm_relation": 1279816,
+    "commune_osm_relation": 4174334,
+    "category": "oasis",
+    "category_labels": {
+      "en": "Oasis or palm grove",
+      "fr": "Oasis ou palmeraie",
+      "ar": "واحة أو بستان نخيل"
+    },
+    "description": {
+      "en": "Hassi Tabankort — oasis or palm grove in Illizi, Algeria.",
+      "fr": "ancienne oasis d'Algérie",
+      "ar": "Hassi Tabankort — واحة أو بستان نخيل في إليزي، إيليزي، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q24027630",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Hassi_Tabankort"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q24027630",
+        "url": "https://www.wikidata.org/wiki/Q24027630",
+        "name": "Hassi Tabankort",
+        "lon": 7.6666667,
+        "lat": 25.7833333,
+        "types": [
+          "Q43742"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

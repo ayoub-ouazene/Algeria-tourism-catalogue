@@ -1,0 +1,876 @@
+[
+  {
+    "id": "Q7801608",
+    "name": "Tighennif",
+    "names": {
+      "ar": "تغنيف",
+      "fr": "Tighennif",
+      "en": "Tighennif"
+    },
+    "aliases": [],
+    "wilaya_code": "29",
+    "wilaya": "Mascara",
+    "wilaya_ar": "معسكر",
+    "legacy_wilaya_code": "29",
+    "commune": "Tighennif",
+    "commune_ar": "تغنيف",
+    "latitude": 35.4152778,
+    "longitude": 0.3213889,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q7801608",
+    "wilaya_osm_relation": 1259190,
+    "commune_osm_relation": 4596004,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "paleolithic site in Algeria",
+      "fr": "site paléolithique en Algérie",
+      "ar": "موقع ما قبل التاريخ بالقرب من معسكر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q7801608",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D8%BA%D9%86%D9%8A%D9%81_(%D9%85%D9%88%D9%82%D8%B9_%D8%A3%D8%B4%D9%88%D9%84%D9%8A)",
+      "fr": "https://fr.wikipedia.org/wiki/Tighennif_(site_acheul%C3%A9en)"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q7801608",
+        "url": "https://www.wikidata.org/wiki/Q7801608",
+        "name": "Tighennif",
+        "lon": 0.3213889,
+        "lat": 35.4152778,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/mascara-wilaya/",
+        "name": "Tighennif"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Fouille du site de Tighennif- coloré.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fouille_du_site_de_Tighennif-_color%C3%A9.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Fouille_du_site_de_Tighennif-_color%C3%A9.jpg/960px-Fouille_du_site_de_Tighennif-_color%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Société préhistorique de l'Ariège. Préhistoire, spéléologie ariégeoise",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Fouille_du_site_de_Tighennif-_color%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "4b99b72f8885b73f96aa4430a668ca0a603dc08bbdb9ad5e2a35232ddbe07339",
+      "width": 960,
+      "height": 735,
+      "path": "images/Q7801608.jpg"
+    },
+    "image_path": "images/Q7801608.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Fouille_du_site_de_Tighennif-_color%C3%A9.jpg/960px-Fouille_du_site_de_Tighennif-_color%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q62051275",
+    "name": "Théâtre municipal de Mascara",
+    "names": {
+      "ar": "مسرح معسكر",
+      "fr": null,
+      "en": "Théâtre municipal de Mascara"
+    },
+    "aliases": [
+      "Théâtre de Mascara"
+    ],
+    "wilaya_code": "29",
+    "wilaya": "Mascara",
+    "wilaya_ar": "معسكر",
+    "legacy_wilaya_code": "29",
+    "commune": "Mascara",
+    "commune_ar": "معسكر",
+    "latitude": 35.39571,
+    "longitude": 0.13997,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q62051275",
+    "wilaya_osm_relation": 1259190,
+    "commune_osm_relation": 4571792,
+    "category": "culture",
+    "category_labels": {
+      "en": "Cultural venue",
+      "fr": "Lieu culturel",
+      "ar": "فضاء ثقافي"
+    },
+    "description": {
+      "en": "former theatre (1923-) in Mascara, Algeria, now a ruin",
+      "fr": "bâtiment en Afrique",
+      "ar": "مسرح في معسكر، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q62051275",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q62051275"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q62051275",
+        "url": "https://www.wikidata.org/wiki/Q62051275",
+        "name": "Théâtre municipal de Mascara",
+        "lon": 0.13997,
+        "lat": 35.39571,
+        "types": [
+          "Q24354"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w375586547",
+        "url": "https://www.openstreetmap.org/way/375586547",
+        "name": "Théâtre de Mascara",
+        "lon": 0.1399721,
+        "lat": 35.3957356,
+        "distance_m": 3
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 4,
+      "other_family_count": 17,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q557016",
+    "name": "monts des Beni-Chougrane",
+    "names": {
+      "ar": "جبال بني شقران",
+      "fr": "monts des Beni-Chougrane",
+      "en": "Beni-Chougrane"
+    },
+    "aliases": [],
+    "wilaya_code": "29",
+    "wilaya": "Mascara",
+    "wilaya_ar": "معسكر",
+    "legacy_wilaya_code": "29",
+    "commune": "Aïn Fares",
+    "commune_ar": "عين فارس",
+    "latitude": 35.5,
+    "longitude": 0.2166667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q557016",
+    "wilaya_osm_relation": 1259190,
+    "commune_osm_relation": 4595944,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain",
+      "fr": "chaîne de montagnes en Algérie",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q557016",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A8%D9%86%D9%8A_%D8%B4%D9%82%D8%B1%D8%A7%D9%86",
+      "en": "https://en.wikipedia.org/wiki/Beni-Chougrane",
+      "fr": "https://fr.wikipedia.org/wiki/Monts_des_Beni-Chougrane"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q557016",
+        "url": "https://www.wikidata.org/wiki/Q557016",
+        "name": "monts des Beni-Chougrane",
+        "lon": 0.2166667,
+        "lat": 35.5,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/mascara-wilaya/",
+        "name": "Monts des Beni Chougrane"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Beni chougrane 1973.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Beni_chougrane_1973.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Beni_chougrane_1973.jpg/330px-Beni_chougrane_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Maxime Metzmacher",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Beni_chougrane_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "a398274c28c8e15a204808fd425256cf9cfd169220c6c7fd65f97f945156f747",
+      "width": 330,
+      "height": 187,
+      "path": "images/Q557016.jpg"
+    },
+    "image_path": "images/Q557016.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Beni_chougrane_1973.jpg/330px-Beni_chougrane_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n10604388527",
+    "name": "Grotte Sidi Mehieddine",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "29",
+    "wilaya": "Mascara",
+    "wilaya_ar": "معسكر",
+    "legacy_wilaya_code": "29",
+    "commune": "El Guettana",
+    "commune_ar": "القيطنة",
+    "latitude": 35.4099147,
+    "longitude": -0.0630072,
+    "coordinate_source": "https://www.openstreetmap.org/node/10604388527",
+    "wilaya_osm_relation": 1259190,
+    "commune_osm_relation": 5585377,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "Grotte Sidi Mehieddine — cave in El Guettana, Mascara, Algeria.",
+      "fr": "Grotte Sidi Mehieddine — grotte à El Guettana, Mascara, Algérie.",
+      "ar": "Grotte Sidi Mehieddine — كهف في القيطنة، معسكر، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "cave_entrance"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n10604388527",
+        "url": "https://www.openstreetmap.org/node/10604388527",
+        "name": "Grotte Sidi Mehieddine",
+        "lon": -0.0630072,
+        "lat": 35.4099147,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n10604388530",
+    "name": "Source chaude Zl Hamat",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "29",
+    "wilaya": "Mascara",
+    "wilaya_ar": "معسكر",
+    "legacy_wilaya_code": "29",
+    "commune": "Bouhanifia",
+    "commune_ar": "بوحنيفية",
+    "latitude": 35.3409527,
+    "longitude": -0.1053831,
+    "coordinate_source": "https://www.openstreetmap.org/node/10604388530",
+    "wilaya_osm_relation": 1259190,
+    "commune_osm_relation": 5585374,
+    "category": "hot_spring",
+    "category_labels": {
+      "en": "Hot spring",
+      "fr": "Source thermale",
+      "ar": "منبع حار"
+    },
+    "description": {
+      "en": "Source chaude Zl Hamat — hot spring in Bouhanifia, Mascara, Algeria.",
+      "fr": "Source chaude Zl Hamat — source thermale à Bouhanifia, Mascara, Algérie.",
+      "ar": "Source chaude Zl Hamat — منبع حار في بوحنيفية، معسكر، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "wellness"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "hot_spring"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n10604388530",
+        "url": "https://www.openstreetmap.org/node/10604388530",
+        "name": "Source chaude Zl Hamat",
+        "lon": -0.1053831,
+        "lat": 35.3409527,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23836514",
+    "name": "El Mazoudj",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "El Mazoudj"
+    },
+    "aliases": [],
+    "wilaya_code": "29",
+    "wilaya": "Mascara",
+    "wilaya_ar": "معسكر",
+    "legacy_wilaya_code": "29",
+    "commune": "El Keurt",
+    "commune_ar": "القرط",
+    "latitude": 35.4213889,
+    "longitude": 0.0622222,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23836514",
+    "wilaya_osm_relation": 1259190,
+    "commune_osm_relation": 4652378,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "monument in Mascara Province, Algeria",
+      "fr": "El Mazoudj — monument historique à El Keurt, Mascara, Algérie.",
+      "ar": "El Mazoudj — معلم تاريخي في القرط، معسكر، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23836514",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23836514",
+        "url": "https://www.wikidata.org/wiki/Q23836514",
+        "name": "El Mazoudj",
+        "lon": 0.0622222,
+        "lat": 35.4213889,
+        "types": [
+          "Q4989906"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-7392725",
+        "url": "https://www.geonames.org/7392725",
+        "name": "El Mazoudj",
+        "lon": 0.06212,
+        "lat": 35.4215,
+        "code": "MNMT",
+        "distance_m": 15
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 18,
+      "other_family_count": 39,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5604143521",
+    "name": "Musée Émir Abdelkader",
+    "names": {
+      "ar": "متحف الامير عبدالقادر",
+      "fr": "Musée Émir Abdelkader",
+      "en": "Emir AbdeLkader Museum"
+    },
+    "aliases": [
+      "متحف الامير عبدالقادر"
+    ],
+    "wilaya_code": "29",
+    "wilaya": "Mascara",
+    "wilaya_ar": "معسكر",
+    "legacy_wilaya_code": "29",
+    "commune": "El Keurt",
+    "commune_ar": "القرط",
+    "latitude": 35.4217912,
+    "longitude": 0.0625586,
+    "coordinate_source": "https://www.openstreetmap.org/node/5604143521",
+    "wilaya_osm_relation": 1259190,
+    "commune_osm_relation": 4652378,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Emir AbdeLkader Museum — museum in El Keurt, Mascara, Algeria.",
+      "fr": "Musée Émir Abdelkader — musée à El Keurt, Mascara, Algérie.",
+      "ar": "متحف الامير عبدالقادر — متحف في القرط، معسكر، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5604143521",
+        "url": "https://www.openstreetmap.org/node/5604143521",
+        "name": "متحف الامير عبدالقادر",
+        "lon": 0.0625586,
+        "lat": 35.4217912,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7461675785",
+    "name": "Mosquée Suhail Bin Bayda",
+    "names": {
+      "ar": "مسجد سهيل بن بيضاء",
+      "fr": "Mosquée Suhail Bin Bayda",
+      "en": null
+    },
+    "aliases": [
+      "مسجد سهيل بن بيضاء"
+    ],
+    "wilaya_code": "29",
+    "wilaya": "Mascara",
+    "wilaya_ar": "معسكر",
+    "legacy_wilaya_code": "29",
+    "commune": "Ghriss",
+    "commune_ar": "غريس",
+    "latitude": 35.2242357,
+    "longitude": 0.1269145,
+    "coordinate_source": "https://www.openstreetmap.org/node/7461675785",
+    "wilaya_osm_relation": 1259190,
+    "commune_osm_relation": 5488962,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Mosquée Suhail Bin Bayda — religious heritage in Ghriss, Mascara, Algeria.",
+      "fr": "Mosquée Suhail Bin Bayda — patrimoine religieux à Ghriss, Mascara, Algérie.",
+      "ar": "مسجد سهيل بن بيضاء — معلم ديني في غريس، معسكر، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7461675785",
+        "url": "https://www.openstreetmap.org/node/7461675785",
+        "name": "مسجد سهيل بن بيضاء",
+        "lon": 0.1269145,
+        "lat": 35.2242357,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

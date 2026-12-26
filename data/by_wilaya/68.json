@@ -1,0 +1,656 @@
+[
+  {
+    "id": "Q116984506",
+    "name": "Musée national Nasreddine Dinet",
+    "names": {
+      "ar": "متحف بوسعادة",
+      "fr": "Musée national Nasreddine Dinet",
+      "en": "Nasr Eddine Dinet National Public Museum of Bou-Saâda"
+    },
+    "aliases": [
+      "Nasr Eddine Dinet National Public Museum of Bou-Saâda",
+      "متحف ناصر الدين ديني"
+    ],
+    "wilaya_code": "68",
+    "wilaya": "Bou Saâda",
+    "wilaya_ar": "بوسعادة",
+    "legacy_wilaya_code": "28",
+    "commune": "Bou Saâda",
+    "commune_ar": "بوسعادة",
+    "latitude": 35.21654,
+    "longitude": 4.18121,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q116984506",
+    "wilaya_osm_relation": 20819318,
+    "commune_osm_relation": 6547235,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Nasr Eddine Dinet National Public Museum of Bou-Saâda — museum in Bou Saâda, Algeria.",
+      "fr": "musée à Bou-Saâda, en Algérie",
+      "ar": "متحف وطني جزائري يقع بمدينة بوسعادة"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q116984506",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D9%88%D8%B3%D8%B9%D8%A7%D8%AF%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_public_Nasr_Eddine_Dinet"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q116984506",
+        "url": "https://www.wikidata.org/wiki/Q116984506",
+        "name": "Musée national Nasreddine Dinet",
+        "lon": 4.18121,
+        "lat": 35.21654,
+        "types": [
+          "Q207694",
+          "Q33506"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikidata",
+        "id": "Q131916047",
+        "url": "https://www.wikidata.org/wiki/Q131916047",
+        "name": "Nasr Eddine Dinet National Public Museum of Bou-Saâda",
+        "lon": 4.1811111,
+        "lat": 35.2161111,
+        "types": [
+          "Q33506"
+        ],
+        "distance_m": 49
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n5899354185",
+        "url": "https://www.openstreetmap.org/node/5899354185",
+        "name": "متحف ناصر الدين ديني",
+        "lon": 4.1811803,
+        "lat": 35.2161803,
+        "distance_m": 40
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w378905958",
+    "name": "Fort Cavaignac",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "68",
+    "wilaya": "Bou Saâda",
+    "wilaya_ar": "بوسعادة",
+    "legacy_wilaya_code": "28",
+    "commune": "Bou Saâda",
+    "commune_ar": "بوسعادة",
+    "latitude": 35.2140617,
+    "longitude": 4.1789498,
+    "coordinate_source": "https://www.openstreetmap.org/way/378905958",
+    "wilaya_osm_relation": 20819318,
+    "commune_osm_relation": 6547235,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort Cavaignac — fortification in Bou Saâda, Algeria.",
+      "fr": "Fort Cavaignac — fortification à Bou Saâda, Algérie.",
+      "ar": "Fort Cavaignac — حصن في بوسعادة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w378905958",
+        "url": "https://www.openstreetmap.org/way/378905958",
+        "name": "Fort Cavaignac",
+        "lon": 4.1789498,
+        "lat": 35.2140617,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23802917",
+    "name": "Meketsi",
+    "names": {
+      "ar": "المكتسي",
+      "fr": null,
+      "en": "Meketsi"
+    },
+    "aliases": [],
+    "wilaya_code": "68",
+    "wilaya": "Bou Saâda",
+    "wilaya_ar": "بوسعادة",
+    "legacy_wilaya_code": "28",
+    "commune": "Sidi Ameur",
+    "commune_ar": "سيدي عامر",
+    "latitude": 35.3513889,
+    "longitude": 3.725,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23802917",
+    "wilaya_osm_relation": 20819318,
+    "commune_osm_relation": 6547259,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "Meketsi — paysage de montagne à Sidi Ameur, Bou Saâda, Algérie.",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar"
+    ],
+    "wikidata_id": "Q23802917",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%B3%D9%8A"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23802917",
+        "url": "https://www.wikidata.org/wiki/Q23802917",
+        "name": "Meketsi",
+        "lon": 3.725,
+        "lat": 35.3513889,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q21656877",
+    "name": "monts du Zab",
+    "names": {
+      "ar": "جبال الزاب",
+      "fr": "monts du Zab",
+      "en": "Monts du Zab"
+    },
+    "aliases": [],
+    "wilaya_code": "68",
+    "wilaya": "Bou Saâda",
+    "wilaya_ar": "بوسعادة",
+    "legacy_wilaya_code": "28",
+    "commune": "Ouled Slimane",
+    "commune_ar": "أولاد سليمان",
+    "latitude": 34.83605,
+    "longitude": 4.80219,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q21656877",
+    "wilaya_osm_relation": 20819318,
+    "commune_osm_relation": 5558595,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "chaîne montagneuse de l'Est de l’Algérie, constituant une partie de l'Atlas saharien.",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q21656877",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%B2%D8%A7%D8%A8",
+      "fr": "https://fr.wikipedia.org/wiki/Monts_du_Zab"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q21656877",
+        "url": "https://www.wikidata.org/wiki/Q21656877",
+        "name": "monts du Zab",
+        "lon": 4.80219,
+        "lat": 34.83605,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Zabar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Zabar.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Zabar.jpg/960px-Zabar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Zabar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "2ab50a0446a02e91b95a0f167c8fa9a77e1cdd09dbeb54d7cb5d0c28467ed284",
+      "width": 960,
+      "height": 643,
+      "path": "images/Q21656877.jpg"
+    },
+    "image_path": "images/Q21656877.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Zabar.jpg/960px-Zabar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w378653731",
+    "name": "Musée de Moudjahid",
+    "names": {
+      "ar": "متحف المجاهد",
+      "fr": "Musée de Moudjahid",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "68",
+    "wilaya": "Bou Saâda",
+    "wilaya_ar": "بوسعادة",
+    "legacy_wilaya_code": "28",
+    "commune": "Bou Saâda",
+    "commune_ar": "بوسعادة",
+    "latitude": 35.2182471,
+    "longitude": 4.1770247,
+    "coordinate_source": "https://www.openstreetmap.org/way/378653731",
+    "wilaya_osm_relation": 20819318,
+    "commune_osm_relation": 6547235,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée de Moudjahid — museum in Bou Saâda, Algeria.",
+      "fr": "Musée de Moudjahid — musée à Bou Saâda, Algérie.",
+      "ar": "متحف المجاهد — متحف في بوسعادة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w378653731",
+        "url": "https://www.openstreetmap.org/way/378653731",
+        "name": "Musée de Moudjahid",
+        "lon": 4.1770247,
+        "lat": 35.2182471,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n3926561761",
+    "name": "Cascade Ferrero",
+    "names": {
+      "ar": "شلالات فيريرو",
+      "fr": "Cascade Ferrero",
+      "en": "Ferrero falls"
+    },
+    "aliases": [],
+    "wilaya_code": "68",
+    "wilaya": "Bou Saâda",
+    "wilaya_ar": "بوسعادة",
+    "legacy_wilaya_code": "28",
+    "commune": "Bou Saâda",
+    "commune_ar": "بوسعادة",
+    "latitude": 35.1920102,
+    "longitude": 4.1656465,
+    "coordinate_source": "https://www.openstreetmap.org/node/3926561761",
+    "wilaya_osm_relation": 20819318,
+    "commune_osm_relation": 6547235,
+    "category": "waterfall",
+    "category_labels": {
+      "en": "Waterfall",
+      "fr": "Cascade",
+      "ar": "شلال"
+    },
+    "description": {
+      "en": "Ferrero falls — waterfall in Bou Saâda, Algeria.",
+      "fr": "Cascade Ferrero — cascade à Bou Saâda, Algérie.",
+      "ar": "شلالات فيريرو — شلال في بوسعادة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "waterway": "waterfall"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n3926561761",
+        "url": "https://www.openstreetmap.org/node/3926561761",
+        "name": "Cascade Ferrero",
+        "lon": 4.1656465,
+        "lat": 35.1920102,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 4,
+      "other_family_count": 2,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

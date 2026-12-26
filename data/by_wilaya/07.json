@@ -1,0 +1,655 @@
+[
+  {
+    "id": "Q3759336",
+    "name": "Gemellae",
+    "names": {
+      "ar": "جيميلاي",
+      "fr": "Gemellae",
+      "en": "Gemellae"
+    },
+    "aliases": [],
+    "wilaya_code": "07",
+    "wilaya": "Biskra",
+    "wilaya_ar": "بسكرة",
+    "legacy_wilaya_code": "07",
+    "commune": "Ourlal",
+    "commune_ar": "أورلال",
+    "latitude": 34.636598,
+    "longitude": 5.522904,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3759336",
+    "wilaya_osm_relation": 1280072,
+    "commune_osm_relation": 4120783,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "archaeological site in Algeria",
+      "fr": "Un site archéologique en Algérie",
+      "ar": "موقع أثري في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3759336",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D9%8A%D9%85%D9%8A%D9%84%D8%A7%D9%8A",
+      "en": "https://en.wikipedia.org/wiki/Gemellae",
+      "fr": "https://fr.wikipedia.org/wiki/Gemellae"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q3759336",
+      "wikipedia": "en:Gemellae"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3759336",
+        "url": "https://www.wikidata.org/wiki/Q3759336",
+        "name": "Gemellae",
+        "lon": 5.522904,
+        "lat": 34.636598,
+        "types": [
+          "Q14752696",
+          "Q839954",
+          "Q88205"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w265150071",
+        "url": "https://www.openstreetmap.org/way/265150071",
+        "name": "Gemellae",
+        "lon": 5.5228851,
+        "lat": 34.6366143,
+        "distance_m": 3
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1010056433",
+    "name": "Tahouda",
+    "names": {
+      "ar": "تهودة",
+      "fr": null,
+      "en": "Tahouda"
+    },
+    "aliases": [
+      "Ruins of Tahouda Village"
+    ],
+    "wilaya_code": "07",
+    "wilaya": "Biskra",
+    "wilaya_ar": "بسكرة",
+    "legacy_wilaya_code": "07",
+    "commune": "Sidi Okba",
+    "commune_ar": "سيدي عقبة",
+    "latitude": 34.8026349,
+    "longitude": 5.8953863,
+    "coordinate_source": "https://www.openstreetmap.org/way/1010056433",
+    "wilaya_osm_relation": 1280072,
+    "commune_osm_relation": 4120786,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Tahouda — archaeological site in Sidi Okba, Biskra, Algeria.",
+      "fr": "Tahouda — site archéologique à Sidi Okba, Biskra, Algérie.",
+      "ar": "تهودة — موقع أثري في سيدي عقبة، بسكرة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "ruins"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1010056433",
+        "url": "https://www.openstreetmap.org/way/1010056433",
+        "name": "Ruins of Tahouda Village",
+        "lon": 5.8953863,
+        "lat": 34.8026349,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4630225501",
+    "name": "Colonel Si Elhoues",
+    "names": {
+      "ar": "متحف العقيد سي الحواس",
+      "fr": "Colonel Si Elhoues",
+      "en": null
+    },
+    "aliases": [
+      "متحف العقيد سي الحواس"
+    ],
+    "wilaya_code": "07",
+    "wilaya": "Biskra",
+    "wilaya_ar": "بسكرة",
+    "legacy_wilaya_code": "07",
+    "commune": "M'Chouneche",
+    "commune_ar": "مشونش",
+    "latitude": 34.9489572,
+    "longitude": 6.0088992,
+    "coordinate_source": "https://www.openstreetmap.org/node/4630225501",
+    "wilaya_osm_relation": 1280072,
+    "commune_osm_relation": 4120777,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Colonel Si Elhoues — museum in M'Chouneche, Biskra, Algeria.",
+      "fr": "Colonel Si Elhoues — musée à M'Chouneche, Biskra, Algérie.",
+      "ar": "متحف العقيد سي الحواس — متحف في مشونش، بسكرة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4630225501",
+        "url": "https://www.openstreetmap.org/node/4630225501",
+        "name": "متحف العقيد سي الحواس",
+        "lon": 6.0088992,
+        "lat": 34.9489572,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-r4289693",
+    "name": "Musée Régional de La Sixième Wilaya Historique Colonel Mohamed Chaâbani",
+    "names": {
+      "ar": "المتحف الجهوي للولاية السادسة التاريخية العقيد محمد شعبانيّ",
+      "fr": "Musée Régional de La Sixième Wilaya Historique Colonel Mohamed Chaâbani",
+      "en": null
+    },
+    "aliases": [
+      "Musée régionale de la VI Wilaya historique"
+    ],
+    "wilaya_code": "07",
+    "wilaya": "Biskra",
+    "wilaya_ar": "بسكرة",
+    "legacy_wilaya_code": "07",
+    "commune": "Biskra",
+    "commune_ar": "بسكرة",
+    "latitude": 34.8475472,
+    "longitude": 5.7080397,
+    "coordinate_source": "https://www.openstreetmap.org/relation/4289693",
+    "wilaya_osm_relation": 1280072,
+    "commune_osm_relation": 4120759,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée Régional de La Sixième Wilaya Historique Colonel Mohamed Chaâbani — museum in Biskra, Algeria.",
+      "fr": "Musée Régional de La Sixième Wilaya Historique Colonel Mohamed Chaâbani — musée à Biskra, Algérie.",
+      "ar": "المتحف الجهوي للولاية السادسة التاريخية العقيد محمد شعبانيّ — متحف في بسكرة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-r4289693",
+        "url": "https://www.openstreetmap.org/relation/4289693",
+        "name": "Musée régionale de la VI Wilaya historique",
+        "lon": 5.7080397,
+        "lat": 34.8475472,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3574438",
+    "name": "Zaatcha",
+    "names": {
+      "ar": null,
+      "fr": "Zaatcha",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "07",
+    "wilaya": "Biskra",
+    "wilaya_ar": "بسكرة",
+    "legacy_wilaya_code": "07",
+    "commune": "Lichana",
+    "commune_ar": "ليشانة",
+    "latitude": 34.714037,
+    "longitude": 5.430521,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3574438",
+    "wilaya_osm_relation": 1280072,
+    "commune_osm_relation": 4120775,
+    "category": "oasis",
+    "category_labels": {
+      "en": "Oasis or palm grove",
+      "fr": "Oasis ou palmeraie",
+      "ar": "واحة أو بستان نخيل"
+    },
+    "description": {
+      "en": "Zaatcha — oasis or palm grove in Lichana, Biskra, Algeria.",
+      "fr": "Zaatcha — oasis ou palmeraie à Lichana, Biskra, Algérie.",
+      "ar": "Zaatcha — واحة أو بستان نخيل في ليشانة، بسكرة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q3574438",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Zaatcha"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3574438",
+        "url": "https://www.wikidata.org/wiki/Q3574438",
+        "name": "Zaatcha",
+        "lon": 5.430521,
+        "lat": 34.714037,
+        "types": [
+          "Q43742"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q48813977",
+    "name": "mosquée de Sidi Okba",
+    "names": {
+      "ar": "مسجد سيدي عقبة",
+      "fr": "mosquée de Sidi Okba",
+      "en": "Sidi Okba Mosque"
+    },
+    "aliases": [],
+    "wilaya_code": "07",
+    "wilaya": "Biskra",
+    "wilaya_ar": "بسكرة",
+    "legacy_wilaya_code": "07",
+    "commune": "Sidi Okba",
+    "commune_ar": "سيدي عقبة",
+    "latitude": 34.7490277,
+    "longitude": 5.8996375,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q48813977",
+    "wilaya_osm_relation": 1280072,
+    "commune_osm_relation": 4120786,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "building in Algeria",
+      "fr": "bâtiment en Algérie",
+      "ar": "مسجد سيدي عقبة — معلم ديني في سيدي عقبة، بسكرة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q48813977",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%B9%D9%82%D8%A8%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Sidi_Okba_Mosque",
+      "fr": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_de_Sidi_Okba"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q48813977",
+        "url": "https://www.wikidata.org/wiki/Q48813977",
+        "name": "mosquée de Sidi Okba",
+        "lon": 5.8996375,
+        "lat": 34.7490277,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Sidi Okba Mosque 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sidi_Okba_Mosque_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Sidi_Okba_Mosque_01.jpg/960px-Sidi_Okba_Mosque_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/df/Sidi_Okba_Mosque_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "bc10febf3262272b74f0a098ceb339c5ad678ded24fda05fbd55718ccd68c629",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q48813977.jpg"
+    },
+    "image_path": "images/Q48813977.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Sidi_Okba_Mosque_01.jpg/960px-Sidi_Okba_Mosque_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

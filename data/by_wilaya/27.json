@@ -1,0 +1,3498 @@
+[
+  {
+    "id": "Q103963818",
+    "name": "Mostaland Parc",
+    "names": {
+      "ar": "حديقة التسلية موستا لاند",
+      "fr": "Mostaland Parc",
+      "en": "Mostaland"
+    },
+    "aliases": [
+      "Mostaland"
+    ],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Mostaganem",
+    "commune_ar": "مستغانم",
+    "latitude": 35.9557931,
+    "longitude": 0.0991824,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q103963818",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 5752724,
+    "category": "theme_park",
+    "category_labels": {
+      "en": "Amusement park",
+      "fr": "Parc de loisirs",
+      "ar": "حديقة ترفيهية"
+    },
+    "description": {
+      "en": "amusement park in Mostaganem, Algeria",
+      "fr": "parc d'attractions situé à Mostaganem, en Algérie",
+      "ar": "حديقة التسلية موستا لاند — حديقة ترفيهية في مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q103963818",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Mostaland_Parc"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "leisure",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 180,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "theme_park"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q103963818",
+        "url": "https://www.wikidata.org/wiki/Q103963818",
+        "name": "Mostaland Parc",
+        "lon": 0.0991824,
+        "lat": 35.9557931,
+        "types": [
+          "Q194195"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w365149459",
+        "url": "https://www.openstreetmap.org/way/365149459",
+        "name": "Mostaland Parc",
+        "lon": 0.098354,
+        "lat": 35.9564296,
+        "distance_m": 103
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-12119020f0dd81cd",
+        "url": "https://en.wikivoyage.org/wiki/Mostaganem",
+        "name": "Mostaland",
+        "lon": 0.09909,
+        "lat": 35.95593,
+        "distance_m": 17
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Mostaland parc de loisir.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mostaland_parc_de_loisir.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mostaland_parc_de_loisir.jpg/960px-Mostaland_parc_de_loisir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yane Casouf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mostaland_parc_de_loisir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "e2bd7634d4f9e7e3e5f8fca99ac95673708a0a9c08ed723816ca72bb08d650f9",
+      "width": 960,
+      "height": 538,
+      "path": "images/Q103963818.jpg"
+    },
+    "image_path": "images/Q103963818.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mostaland_parc_de_loisir.jpg/960px-Mostaland_parc_de_loisir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q7272713",
+    "name": "Quiza Xenitana",
+    "names": {
+      "ar": "كويزا كسينيتانا",
+      "fr": "Quiza Xenitana",
+      "en": "Quiza Cenitana"
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Sidi Belattar",
+    "commune_ar": "سيدي بلعاتر",
+    "latitude": 36.0299,
+    "longitude": 0.2416,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q7272713",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660579,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "archaeological site",
+      "fr": "colonie berbèro-romaine, située dans l’ancienne province romaine de la Maurétanie Césarienne en Algérie",
+      "ar": "موقع أثري في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q7272713",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%8A%D8%B2%D8%A7_%D9%83%D8%B3%D9%8A%D9%86%D9%8A%D8%AA%D8%A7%D9%86%D8%A7",
+      "en": "https://en.wikipedia.org/wiki/Quiza_Xenitana",
+      "fr": "https://fr.wikipedia.org/wiki/Quiza_Xenitana"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q7272713",
+        "url": "https://www.wikidata.org/wiki/Q7272713",
+        "name": "Quiza Xenitana",
+        "lon": 0.2416,
+        "lat": 36.0299,
+        "types": [
+          "Q15661340",
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w433842553",
+    "name": "Bosquet plage Hadjadj",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Hadjadj",
+    "commune_ar": "حجاج",
+    "latitude": 36.1394026,
+    "longitude": 0.294423,
+    "coordinate_source": "https://www.openstreetmap.org/way/433842553",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660569,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Bosquet plage Hadjadj — beach in Hadjadj, Mostaganem, Algeria.",
+      "fr": "Bosquet plage Hadjadj — plage à Hadjadj, Mostaganem, Algérie.",
+      "ar": "Bosquet plage Hadjadj — شاطئ في حجاج، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w433842553",
+        "url": "https://www.openstreetmap.org/way/433842553",
+        "name": "Bosquet plage Hadjadj",
+        "lon": 0.294423,
+        "lat": 36.1394026,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n871087293",
+    "name": "Hadjadj Plage",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Hadjadj",
+    "commune_ar": "حجاج",
+    "latitude": 36.1444128,
+    "longitude": 0.3002734,
+    "coordinate_source": "https://www.openstreetmap.org/node/871087293",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660569,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Hadjadj Plage — beach in Hadjadj, Mostaganem, Algeria.",
+      "fr": "Hadjadj Plage — plage à Hadjadj, Mostaganem, Algérie.",
+      "ar": "Hadjadj Plage — شاطئ في حجاج، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n871087293",
+        "url": "https://www.openstreetmap.org/node/871087293",
+        "name": "Hadjadj Plage",
+        "lon": 0.3002734,
+        "lat": 36.1444128,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Hadjadj plage -mostaganem algeri.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hadjadj_plage_-mostaganem_algeri.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hadjadj_plage_-mostaganem_algeri.jpg/330px-Hadjadj_plage_-mostaganem_algeri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "BILAL9427",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Hadjadj_plage_-mostaganem_algeri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "b12fc05c297e05c4bc26b72ffea5b8d24f9f8db1a3b84d1859461f1a48d5ff6b",
+      "width": 330,
+      "height": 166,
+      "path": "images/osm-n871087293.jpg"
+    },
+    "image_path": "images/osm-n871087293.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hadjadj_plage_-mostaganem_algeri.jpg/330px-Hadjadj_plage_-mostaganem_algeri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n10904927008",
+    "name": "Lilou Plage",
+    "names": {
+      "ar": "شاطئ ليلو",
+      "fr": "Lilou Plage",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ ليلو"
+    ],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Stidia",
+    "commune_ar": "ستيدية",
+    "latitude": 35.805826,
+    "longitude": -0.0726932,
+    "coordinate_source": "https://www.openstreetmap.org/node/10904927008",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660577,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Lilou Plage — beach in Stidia, Mostaganem, Algeria.",
+      "fr": "Lilou Plage — plage à Stidia, Mostaganem, Algérie.",
+      "ar": "شاطئ ليلو — شاطئ في ستيدية، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n10904927008",
+        "url": "https://www.openstreetmap.org/node/10904927008",
+        "name": "شاطئ ليلو",
+        "lon": -0.0726932,
+        "lat": 35.805826,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5045046797",
+    "name": "Marsa El Cheikh",
+    "names": {
+      "ar": "شاطئ مرسى السيخ",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Ouled Boughalem",
+    "commune_ar": "أولاد بوغالم",
+    "latitude": 36.3297001,
+    "longitude": 0.6811491,
+    "coordinate_source": "https://www.openstreetmap.org/node/5045046797",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660574,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Marsa El Cheikh — beach in Ouled Boughalem, Mostaganem, Algeria.",
+      "fr": "Marsa El Cheikh — plage à Ouled Boughalem, Mostaganem, Algérie.",
+      "ar": "شاطئ مرسى السيخ — شاطئ في أولاد بوغالم، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5045046797",
+        "url": "https://www.openstreetmap.org/node/5045046797",
+        "name": "Marsa El Cheikh",
+        "lon": 0.6811491,
+        "lat": 36.3297001,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w506789024",
+    "name": "Nouvelle plage Petit port 2",
+    "names": {
+      "ar": "شاطئ الميناء الصغير 2",
+      "fr": "Nouvelle plage Petit port 2",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Sidi Lakhdar",
+    "commune_ar": "سيدي لخضر",
+    "latitude": 36.2095384,
+    "longitude": 0.4023186,
+    "coordinate_source": "https://www.openstreetmap.org/way/506789024",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660580,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Nouvelle plage Petit port 2 — beach in Sidi Lakhdar, Mostaganem, Algeria.",
+      "fr": "Nouvelle plage Petit port 2 — plage à Sidi Lakhdar, Mostaganem, Algérie.",
+      "ar": "شاطئ الميناء الصغير 2 — شاطئ في سيدي لخضر، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w506789024",
+        "url": "https://www.openstreetmap.org/way/506789024",
+        "name": "Nouvelle plage Petit port 2",
+        "lon": 0.4023186,
+        "lat": 36.2095384,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23833966",
+    "name": "Oureah Plage",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Oureah Plage"
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Mazagran",
+    "commune_ar": "مزغران",
+    "latitude": 35.8705556,
+    "longitude": 0.0347222,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23833966",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 5752723,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Oureah Plage — beach in Mazagran, Mostaganem, Algeria.",
+      "fr": "Oureah Plage — plage à Mazagran, Mostaganem, Algérie.",
+      "ar": "شاطئ في ولاية مستغانم، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23833966",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23833966",
+        "url": "https://www.wikidata.org/wiki/Q23833966",
+        "name": "Oureah Plage",
+        "lon": 0.0347222,
+        "lat": 35.8705556,
+        "types": [
+          "Q40080"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2581169",
+        "url": "https://www.geonames.org/2581169",
+        "name": "Oureah Plage",
+        "lon": 0.03469,
+        "lat": 35.87055,
+        "code": "BCH",
+        "distance_m": 3
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w564144093",
+    "name": "Plage Aïn Brahim",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Sidi Lakhdar",
+    "commune_ar": "سيدي لخضر",
+    "latitude": 36.2209032,
+    "longitude": 0.4511456,
+    "coordinate_source": "https://www.openstreetmap.org/way/564144093",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660580,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Aïn Brahim — beach in Sidi Lakhdar, Mostaganem, Algeria.",
+      "fr": "Plage Aïn Brahim — plage à Sidi Lakhdar, Mostaganem, Algérie.",
+      "ar": "Plage Aïn Brahim — شاطئ في سيدي لخضر، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w564144093",
+        "url": "https://www.openstreetmap.org/way/564144093",
+        "name": "Plage Aïn Brahim",
+        "lon": 0.4511456,
+        "lat": 36.2209032,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w492800907",
+    "name": "Plage Chaabia",
+    "names": {
+      "ar": "شاطئ شاعبية",
+      "fr": "Plage Chaabia",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Abdelmalek Ramdane",
+    "commune_ar": "عبد المالك رمضان",
+    "latitude": 36.0907057,
+    "longitude": 0.1940334,
+    "coordinate_source": "https://www.openstreetmap.org/way/492800907",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660562,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Chaabia — beach in Abdelmalek Ramdane, Mostaganem, Algeria.",
+      "fr": "Plage Chaabia — plage à Abdelmalek Ramdane, Mostaganem, Algérie.",
+      "ar": "شاطئ شاعبية — شاطئ في عبد المالك رمضان، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w492800907",
+        "url": "https://www.openstreetmap.org/way/492800907",
+        "name": "Plage Chaabia",
+        "lon": 0.1940334,
+        "lat": 36.0907057,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w756026244",
+    "name": "Plage Cheliff",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Abdelmalek Ramdane",
+    "commune_ar": "عبد المالك رمضان",
+    "latitude": 36.0402148,
+    "longitude": 0.1347311,
+    "coordinate_source": "https://www.openstreetmap.org/way/756026244",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660562,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Cheliff — beach in Abdelmalek Ramdane, Mostaganem, Algeria.",
+      "fr": "Plage Cheliff — plage à Abdelmalek Ramdane, Mostaganem, Algérie.",
+      "ar": "Plage Cheliff — شاطئ في عبد المالك رمضان، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w756026244",
+        "url": "https://www.openstreetmap.org/way/756026244",
+        "name": "Plage Cheliff",
+        "lon": 0.1347311,
+        "lat": 36.0402148,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w365883327",
+    "name": "Plage de Bahara",
+    "names": {
+      "ar": "شاطئ بحارة",
+      "fr": "Plage de Bahara",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ بحارة"
+    ],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Ouled Boughalem",
+    "commune_ar": "أولاد بوغالم",
+    "latitude": 36.331351,
+    "longitude": 0.7156126,
+    "coordinate_source": "https://www.openstreetmap.org/way/365883327",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660574,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage de Bahara — beach in Ouled Boughalem, Mostaganem, Algeria.",
+      "fr": "Plage de Bahara — plage à Ouled Boughalem, Mostaganem, Algérie.",
+      "ar": "شاطئ بحارة — شاطئ في أولاد بوغالم، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w365883327",
+        "url": "https://www.openstreetmap.org/way/365883327",
+        "name": "شاطئ بحارة",
+        "lon": 0.7156126,
+        "lat": 36.331351,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n6775593827",
+    "name": "Plage El Marsa",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Abdelmalek Ramdane",
+    "commune_ar": "عبد المالك رمضان",
+    "latitude": 36.1289643,
+    "longitude": 0.2668274,
+    "coordinate_source": "https://www.openstreetmap.org/node/6775593827",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660562,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage El Marsa — beach in Abdelmalek Ramdane, Mostaganem, Algeria.",
+      "fr": "Plage El Marsa — plage à Abdelmalek Ramdane, Mostaganem, Algérie.",
+      "ar": "Plage El Marsa — شاطئ في عبد المالك رمضان، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n6775593827",
+        "url": "https://www.openstreetmap.org/node/6775593827",
+        "name": "Plage El Marsa",
+        "lon": 0.2668274,
+        "lat": 36.1289643,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w722067577",
+    "name": "Plage Kef Lasfar",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Sidi Lakhdar",
+    "commune_ar": "سيدي لخضر",
+    "latitude": 36.1832472,
+    "longitude": 0.3395529,
+    "coordinate_source": "https://www.openstreetmap.org/way/722067577",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660580,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Kef Lasfar — beach in Sidi Lakhdar, Mostaganem, Algeria.",
+      "fr": "Plage Kef Lasfar — plage à Sidi Lakhdar, Mostaganem, Algérie.",
+      "ar": "Plage Kef Lasfar — شاطئ في سيدي لخضر، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w722067577",
+        "url": "https://www.openstreetmap.org/way/722067577",
+        "name": "Plage Kef Lasfar",
+        "lon": 0.3395529,
+        "lat": 36.1832472,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w394992642",
+    "name": "Plage Klovis",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Abdelmalek Ramdane",
+    "commune_ar": "عبد المالك رمضان",
+    "latitude": 36.1304813,
+    "longitude": 0.2762171,
+    "coordinate_source": "https://www.openstreetmap.org/way/394992642",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660562,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Klovis — beach in Abdelmalek Ramdane, Mostaganem, Algeria.",
+      "fr": "Plage Klovis — plage à Abdelmalek Ramdane, Mostaganem, Algérie.",
+      "ar": "Plage Klovis — شاطئ في عبد المالك رمضان، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w394992642",
+        "url": "https://www.openstreetmap.org/way/394992642",
+        "name": "Plage Klovis",
+        "lon": 0.2762171,
+        "lat": 36.1304813,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w365983326",
+    "name": "Plage Oureah",
+    "names": {
+      "ar": "شاطئ وريعة",
+      "fr": "Plage Oureah",
+      "en": "Plage Oureah"
+    },
+    "aliases": [
+      "شاطئ وريعة"
+    ],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Mazagran",
+    "commune_ar": "مزغران",
+    "latitude": 35.870205,
+    "longitude": 0.0333286,
+    "coordinate_source": "https://www.openstreetmap.org/way/365983326",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 5752723,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Oureah — beach in Mazagran, Mostaganem, Algeria.",
+      "fr": "Plage Oureah — plage à Mazagran, Mostaganem, Algérie.",
+      "ar": "شاطئ وريعة — شاطئ في مزغران، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w365983326",
+        "url": "https://www.openstreetmap.org/way/365983326",
+        "name": "شاطئ وريعة",
+        "lon": 0.0333286,
+        "lat": 35.870205,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w460963775",
+    "name": "Plage Petit port",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Sidi Lakhdar",
+    "commune_ar": "سيدي لخضر",
+    "latitude": 36.2104208,
+    "longitude": 0.3950694,
+    "coordinate_source": "https://www.openstreetmap.org/way/460963775",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660580,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Petit port — beach in Sidi Lakhdar, Mostaganem, Algeria.",
+      "fr": "Plage Petit port — plage à Sidi Lakhdar, Mostaganem, Algérie.",
+      "ar": "Plage Petit port — شاطئ في سيدي لخضر، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w460963775",
+        "url": "https://www.openstreetmap.org/way/460963775",
+        "name": "Plage Petit port",
+        "lon": 0.3950694,
+        "lat": 36.2104208,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w492796662",
+    "name": "Plage Sakhra",
+    "names": {
+      "ar": "شاطئ صخرا",
+      "fr": "Plage Sakhra",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Abdelmalek Ramdane",
+    "commune_ar": "عبد المالك رمضان",
+    "latitude": 36.0494149,
+    "longitude": 0.1466795,
+    "coordinate_source": "https://www.openstreetmap.org/way/492796662",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660562,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Sakhra — beach in Abdelmalek Ramdane, Mostaganem, Algeria.",
+      "fr": "Plage Sakhra — plage à Abdelmalek Ramdane, Mostaganem, Algérie.",
+      "ar": "شاطئ صخرا — شاطئ في عبد المالك رمضان، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w492796662",
+        "url": "https://www.openstreetmap.org/way/492796662",
+        "name": "Plage Sakhra",
+        "lon": 0.1466795,
+        "lat": 36.0494149,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w493328310",
+    "name": "Plage Sidi Abdelkader (Achaacha",
+    "names": {
+      "ar": ") شاطئ سيدي عبد القادر",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Ouled Boughalem",
+    "commune_ar": "أولاد بوغالم",
+    "latitude": 36.3159362,
+    "longitude": 0.6435233,
+    "coordinate_source": "https://www.openstreetmap.org/way/493328310",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660574,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Sidi Abdelkader (Achaacha — beach in Ouled Boughalem, Mostaganem, Algeria.",
+      "fr": "Plage Sidi Abdelkader (Achaacha — plage à Ouled Boughalem, Mostaganem, Algérie.",
+      "ar": ") شاطئ سيدي عبد القادر — شاطئ في أولاد بوغالم، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w493328310",
+        "url": "https://www.openstreetmap.org/way/493328310",
+        "name": "Plage Sidi Abdelkader (Achaacha",
+        "lon": 0.6435233,
+        "lat": 36.3159362,
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w760101848",
+        "url": "https://www.openstreetmap.org/way/760101848",
+        "name": "Plage Sidi Abdelkader (Achaacha",
+        "lon": 0.6385068,
+        "lat": 36.3118,
+        "distance_m": 643
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w349874638",
+    "name": "Plage Sidi mansour",
+    "names": {
+      "ar": "شاطيء سيدي منصور",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Fornaka",
+    "commune_ar": "فرناكة",
+    "latitude": 35.7906612,
+    "longitude": -0.0991978,
+    "coordinate_source": "https://www.openstreetmap.org/way/349874638",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660568,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Sidi mansour — beach in Fornaka, Mostaganem, Algeria.",
+      "fr": "Plage Sidi mansour — plage à Fornaka, Mostaganem, Algérie.",
+      "ar": "شاطيء سيدي منصور — شاطئ في فرناكة، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w349874638",
+        "url": "https://www.openstreetmap.org/way/349874638",
+        "name": "Plage Sidi mansour",
+        "lon": -0.0991978,
+        "lat": 35.7906612,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5598499521",
+    "name": "Plage sidi medjdoub",
+    "names": {
+      "ar": "شاطئ سيدي مجذوب",
+      "fr": "Plage sidi medjdoub",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ سيدي مجذوب"
+    ],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Mostaganem",
+    "commune_ar": "مستغانم",
+    "latitude": 35.9653318,
+    "longitude": 0.0929573,
+    "coordinate_source": "https://www.openstreetmap.org/node/5598499521",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 5752724,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage sidi medjdoub — beach in Mostaganem, Algeria.",
+      "fr": "Plage sidi medjdoub — plage à Mostaganem, Algérie.",
+      "ar": "شاطئ سيدي مجذوب — شاطئ في مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5598499521",
+        "url": "https://www.openstreetmap.org/node/5598499521",
+        "name": "شاطئ سيدي مجذوب",
+        "lon": 0.0929573,
+        "lat": 35.9653318,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w722329184",
+    "name": "Plage Sonagther",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Mostaganem",
+    "commune_ar": "مستغانم",
+    "latitude": 36.0066111,
+    "longitude": 0.1185973,
+    "coordinate_source": "https://www.openstreetmap.org/way/722329184",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 5752724,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Sonagther — beach in Mostaganem, Algeria.",
+      "fr": "Plage Sonagther — plage à Mostaganem, Algérie.",
+      "ar": "Plage Sonagther — شاطئ في مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w722329184",
+        "url": "https://www.openstreetmap.org/way/722329184",
+        "name": "Plage Sonagther",
+        "lon": 0.1185973,
+        "lat": 36.0066111,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n6602372686",
+    "name": "Plage Stidia",
+    "names": {
+      "ar": "شاطئ ستيديا",
+      "fr": "Plage Stidia",
+      "en": "Plage Stidia"
+    },
+    "aliases": [
+      "شاطئ ستيديا"
+    ],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Stidia",
+    "commune_ar": "ستيدية",
+    "latitude": 35.8297776,
+    "longitude": -0.0194805,
+    "coordinate_source": "https://www.openstreetmap.org/node/6602372686",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660577,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Stidia — beach in Stidia, Mostaganem, Algeria.",
+      "fr": "Plage Stidia — plage à Stidia, Mostaganem, Algérie.",
+      "ar": "شاطئ ستيديا — شاطئ في ستيدية، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n6602372686",
+        "url": "https://www.openstreetmap.org/node/6602372686",
+        "name": "شاطئ ستيديا",
+        "lon": -0.0194805,
+        "lat": 35.8297776,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n6775545658",
+    "name": "Plage Zina Beach",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Abdelmalek Ramdane",
+    "commune_ar": "عبد المالك رمضان",
+    "latitude": 36.1102099,
+    "longitude": 0.2110831,
+    "coordinate_source": "https://www.openstreetmap.org/node/6775545658",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660562,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Zina Beach — beach in Abdelmalek Ramdane, Mostaganem, Algeria.",
+      "fr": "Plage Zina Beach — plage à Abdelmalek Ramdane, Mostaganem, Algérie.",
+      "ar": "Plage Zina Beach — شاطئ في عبد المالك رمضان، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n6775545658",
+        "url": "https://www.openstreetmap.org/node/6775545658",
+        "name": "Plage Zina Beach",
+        "lon": 0.2110831,
+        "lat": 36.1102099,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n6775593828",
+    "name": "Tonton Beach",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Hadjadj",
+    "commune_ar": "حجاج",
+    "latitude": 36.135518,
+    "longitude": 0.2887769,
+    "coordinate_source": "https://www.openstreetmap.org/node/6775593828",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660569,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Tonton Beach — beach in Hadjadj, Mostaganem, Algeria.",
+      "fr": "Tonton Beach — plage à Hadjadj, Mostaganem, Algérie.",
+      "ar": "Tonton Beach — شاطئ في حجاج، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n6775593828",
+        "url": "https://www.openstreetmap.org/node/6775593828",
+        "name": "Tonton Beach",
+        "lon": 0.2887769,
+        "lat": 36.135518,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-33786d7071648c30",
+    "name": "Corniche",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Corniche"
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Mostaganem",
+    "commune_ar": "مستغانم",
+    "latitude": 35.91327,
+    "longitude": 0.05533,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Mostaganem",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 5752724,
+    "category": "coast",
+    "category_labels": {
+      "en": "Coastal landscape",
+      "fr": "Paysage côtier",
+      "ar": "منظر ساحلي"
+    },
+    "description": {
+      "en": "Corniche — coastal landscape in Mostaganem, Algeria.",
+      "fr": "Corniche — paysage côtier à Mostaganem, Algérie.",
+      "ar": "Corniche — منظر ساحلي في مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-33786d7071648c30",
+        "url": "https://en.wikivoyage.org/wiki/Mostaganem",
+        "name": "Corniche",
+        "lon": 0.05533,
+        "lat": 35.91327,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 3,
+      "other_family_count": 23,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w502644165",
+    "name": "Fort Turc",
+    "names": {
+      "ar": "برج الترك",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Mostaganem",
+    "commune_ar": "مستغانم",
+    "latitude": 35.9342913,
+    "longitude": 0.0964253,
+    "coordinate_source": "https://www.openstreetmap.org/way/502644165",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 5752724,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort Turc — fortification in Mostaganem, Algeria.",
+      "fr": "Fort Turc — fortification à Mostaganem, Algérie.",
+      "ar": "برج الترك — حصن في مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w502644165",
+        "url": "https://www.openstreetmap.org/way/502644165",
+        "name": "Fort Turc",
+        "lon": 0.0964253,
+        "lat": 35.9342913,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23013088",
+    "name": "phare du Cap Ivi",
+    "names": {
+      "ar": "منارة رأس إيفي",
+      "fr": "phare du Cap Ivi",
+      "en": "Cap Ivi Lighthouse"
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Abdelmalek Ramdane",
+    "commune_ar": "عبد المالك رمضان",
+    "latitude": 36.11278,
+    "longitude": 0.22694,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23013088",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660562,
+    "category": "lighthouse",
+    "category_labels": {
+      "en": "Lighthouse",
+      "fr": "Phare",
+      "ar": "منارة بحرية"
+    },
+    "description": {
+      "en": "lighthouse in Algeria",
+      "fr": "phare en Algérie",
+      "ar": "منارة في ولاية مستغانم، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q23013088",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%B1%D8%A3%D8%B3_%D8%A5%D9%8A%D9%81%D9%8A",
+      "fr": "https://fr.wikipedia.org/wiki/Phare_du_cap_Ivi"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23013088",
+        "url": "https://www.wikidata.org/wiki/Q23013088",
+        "name": "phare du Cap Ivi",
+        "lon": 0.22694,
+        "lat": 36.11278,
+        "types": [
+          "Q39715"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 2,
+      "other_family_count": 24,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:148 Phare de Cap Ivi.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:148_Phare_de_Cap_Ivi.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/148_Phare_de_Cap_Ivi.JPG/960px-148_Phare_de_Cap_Ivi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/148_Phare_de_Cap_Ivi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "54a762795c7d4879b878f56e4e2b940d1815491760d80a2b34376129e889cbaa",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q23013088.jpg"
+    },
+    "image_path": "images/Q23013088.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/148_Phare_de_Cap_Ivi.JPG/960px-148_Phare_de_Cap_Ivi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w367499544",
+    "name": "Sidi Lakhdar Ben Khlouf",
+    "names": {
+      "ar": "سيدي لخضر بن خلوف",
+      "fr": "Sidi Lakhdar Ben Khlouf",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Sidi Lakhdar",
+    "commune_ar": "سيدي لخضر",
+    "latitude": 36.1438304,
+    "longitude": 0.4604486,
+    "coordinate_source": "https://www.openstreetmap.org/way/367499544",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660580,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Sidi Lakhdar Ben Khlouf — historic landmark in Sidi Lakhdar, Mostaganem, Algeria.",
+      "fr": "Sidi Lakhdar Ben Khlouf — monument historique à Sidi Lakhdar, Mostaganem, Algérie.",
+      "ar": "سيدي لخضر بن خلوف — معلم تاريخي في سيدي لخضر، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "tomb",
+      "wikidata": "Q3483249",
+      "wikipedia": "fr:Sidi Lakhdar Ben Khlouf"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w367499544",
+        "url": "https://www.openstreetmap.org/way/367499544",
+        "name": "Sidi Lakhdar Ben Khlouf",
+        "lon": 0.4604486,
+        "lat": 36.1438304,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 18,
+      "other_family_count": 39,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-ec5933b909df5b87",
+    "name": "Mujahid Museum",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Mujahid Museum"
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Mostaganem",
+    "commune_ar": "مستغانم",
+    "latitude": 35.9308,
+    "longitude": 0.07805,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Mostaganem",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 5752724,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Mujahid Museum — museum in Mostaganem, Algeria.",
+      "fr": "Mujahid Museum — musée à Mostaganem, Algérie.",
+      "ar": "Mujahid Museum — متحف في مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-ec5933b909df5b87",
+        "url": "https://en.wikivoyage.org/wiki/Mostaganem",
+        "name": "Mujahid Museum",
+        "lon": 0.07805,
+        "lat": 35.9308,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n2187490311",
+    "name": "Musée Dar El Kaid",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Mostaganem",
+    "commune_ar": "مستغانم",
+    "latitude": 35.9363239,
+    "longitude": 0.0929376,
+    "coordinate_source": "https://www.openstreetmap.org/node/2187490311",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 5752724,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée Dar El Kaid — museum in Mostaganem, Algeria.",
+      "fr": "Musée Dar El Kaid — musée à Mostaganem, Algérie.",
+      "ar": "Musée Dar El Kaid — متحف في مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n2187490311",
+        "url": "https://www.openstreetmap.org/node/2187490311",
+        "name": "Musée Dar El Kaid",
+        "lon": 0.0929376,
+        "lat": 35.9363239,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n3692426851",
+    "name": "Musée historique de la ville de Sidi Ali",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Sidi Ali",
+    "commune_ar": "سيدي على",
+    "latitude": 36.0994305,
+    "longitude": 0.4212078,
+    "coordinate_source": "https://www.openstreetmap.org/node/3692426851",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 6660578,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée historique de la ville de Sidi Ali — museum in Sidi Ali, Mostaganem, Algeria.",
+      "fr": "Musée historique de la ville de Sidi Ali — musée à Sidi Ali, Mostaganem, Algérie.",
+      "ar": "Musée historique de la ville de Sidi Ali — متحف في سيدي على، مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "monument"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n3692426851",
+        "url": "https://www.openstreetmap.org/node/3692426851",
+        "name": "Musée historique de la ville de Sidi Ali",
+        "lon": 0.4212078,
+        "lat": 36.0994305,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q131462139",
+    "name": "The Moudjahid Museum of Mostaganem",
+    "names": {
+      "ar": "المتحف الولائي للمجاهد بمستغانم",
+      "fr": null,
+      "en": "The Moudjahid Museum of Mostaganem"
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Mostaganem",
+    "commune_ar": "مستغانم",
+    "latitude": 35.9309056,
+    "longitude": 0.0779056,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q131462139",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 5752724,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "The Mostaganem Museum of Algerian History",
+      "fr": "The Moudjahid Museum of Mostaganem — musée à Mostaganem, Algérie.",
+      "ar": "المتحف الولائي للمجاهد بمستغانم هو مؤسسة عمومية ذات طابع إداري تتمتع بالشخصية المعنوية والاستقلال المالي، توضع تحت وصاية وزارة المجاهدين و دوي الحقوق"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q131462139",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q131462139",
+        "url": "https://www.wikidata.org/wiki/Q131462139",
+        "name": "The Moudjahid Museum of Mostaganem",
+        "lon": 0.0779056,
+        "lat": 35.9309056,
+        "types": [
+          "Q33506"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:المتحف الولائي للمجاهد بمستغانم.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%A6%D9%8A_%D9%84%D9%84%D9%85%D8%AC%D8%A7%D9%87%D8%AF_%D8%A8%D9%85%D8%B3%D8%AA%D8%BA%D8%A7%D9%86%D9%85.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%A6%D9%8A_%D9%84%D9%84%D9%85%D8%AC%D8%A7%D9%87%D8%AF_%D8%A8%D9%85%D8%B3%D8%AA%D8%BA%D8%A7%D9%86%D9%85.jpg/960px-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%A6%D9%8A_%D9%84%D9%84%D9%85%D8%AC%D8%A7%D9%87%D8%AF_%D8%A8%D9%85%D8%B3%D8%AA%D8%BA%D8%A7%D9%86%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Muhammed amine benloulou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%A6%D9%8A_%D9%84%D9%84%D9%85%D8%AC%D8%A7%D9%87%D8%AF_%D8%A8%D9%85%D8%B3%D8%AA%D8%BA%D8%A7%D9%86%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "8f6c86b325a30f2f097931c803d708b7eb72eba059af5084566c17cfe1aa2bdb",
+      "width": 960,
+      "height": 960,
+      "path": "images/Q131462139.jpg"
+    },
+    "image_path": "images/Q131462139.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%A6%D9%8A_%D9%84%D9%84%D9%85%D8%AC%D8%A7%D9%87%D8%AF_%D8%A8%D9%85%D8%B3%D8%AA%D8%BA%D8%A7%D9%86%D9%85.jpg/960px-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%A6%D9%8A_%D9%84%D9%84%D9%85%D8%AC%D8%A7%D9%87%D8%AF_%D8%A8%D9%85%D8%B3%D8%AA%D8%BA%D8%A7%D9%86%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-2d8743ea363256c9",
+    "name": "Tabanh mosque",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Tabanh mosque"
+    },
+    "aliases": [],
+    "wilaya_code": "27",
+    "wilaya": "Mostaganem",
+    "wilaya_ar": "مستغانم",
+    "legacy_wilaya_code": "27",
+    "commune": "Mostaganem",
+    "commune_ar": "مستغانم",
+    "latitude": 35.93629,
+    "longitude": 0.09183,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Mostaganem",
+    "wilaya_osm_relation": 1259191,
+    "commune_osm_relation": 5752724,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Tabanh mosque — religious heritage in Mostaganem, Algeria.",
+      "fr": "Tabanh mosque — patrimoine religieux à Mostaganem, Algérie.",
+      "ar": "Tabanh mosque — معلم ديني في مستغانم، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-2d8743ea363256c9",
+        "url": "https://en.wikivoyage.org/wiki/Mostaganem",
+        "name": "Tabanh mosque",
+        "lon": 0.09183,
+        "lat": 35.93629,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

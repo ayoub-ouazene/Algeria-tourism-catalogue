@@ -1,0 +1,673 @@
+[
+  {
+    "id": "Q3025701",
+    "name": "djebel Aïssa",
+    "names": {
+      "ar": "جبل عيسى",
+      "fr": "djebel Aïssa",
+      "en": "Djebel Issa"
+    },
+    "aliases": [
+      "Djebel Aïssa"
+    ],
+    "wilaya_code": "45",
+    "wilaya": "Naâma",
+    "wilaya_ar": "النعامة",
+    "legacy_wilaya_code": "45",
+    "commune": "Aïn Séfra",
+    "commune_ar": "عين الصفراء",
+    "latitude": 32.9116667,
+    "longitude": -0.4676389,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3025701",
+    "wilaya_osm_relation": 1258648,
+    "commune_osm_relation": 6544117,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "montagne algérienne",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3025701",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B9%D9%8A%D8%B3%D9%89",
+      "en": "https://en.wikipedia.org/wiki/Mount_Issa",
+      "fr": "https://fr.wikipedia.org/wiki/Djebel_A%C3%AFssa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "2236",
+    "osm_tags": {
+      "natural": "peak",
+      "wikidata": "Q3025701",
+      "wikipedia": "ar:جبل عيسى"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3025701",
+        "url": "https://www.wikidata.org/wiki/Q3025701",
+        "name": "djebel Aïssa",
+        "lon": -0.4676389,
+        "lat": 32.9116667,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n8300388913",
+        "url": "https://www.openstreetmap.org/node/8300388913",
+        "name": "Djebel Aïssa",
+        "lon": -0.4675556,
+        "lat": 32.9118258,
+        "distance_m": 19
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q21484382",
+    "name": "parc national de Djebel Aissa",
+    "names": {
+      "ar": "الحظيرة الوطنية لجبل عيسى",
+      "fr": "parc national de Djebel Aissa",
+      "en": "Djebel Aissa National Park"
+    },
+    "aliases": [
+      "الحظيرة الوطنية لجبل عيسى ⵓⵔⵜⵉ ⴰⵖⴻⵍⵏⴰⵡ ⵏ ⵓⴷⵔⴰⵔ ⵏ ⵄⵉⵙⴰ"
+    ],
+    "wilaya_code": "45",
+    "wilaya": "Naâma",
+    "wilaya_ar": "النعامة",
+    "legacy_wilaya_code": "45",
+    "commune": "Aïn Séfra",
+    "commune_ar": "عين الصفراء",
+    "latitude": 32.873,
+    "longitude": -0.486,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q21484382",
+    "wilaya_osm_relation": 1258648,
+    "commune_osm_relation": 6544117,
+    "category": "national_park",
+    "category_labels": {
+      "en": "National park",
+      "fr": "Parc national",
+      "ar": "حظيرة وطنية"
+    },
+    "description": {
+      "en": "national park in western Algeria",
+      "fr": "parc national",
+      "ar": "الحظيرة الوطنية لجبل عيسى — حظيرة وطنية في عين الصفراء، النعامة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q21484382",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B8%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9_%D9%84%D8%AC%D8%A8%D9%84_%D8%B9%D9%8A%D8%B3%D9%89",
+      "en": "https://en.wikipedia.org/wiki/Djebel_Aissa_National_Park",
+      "fr": "https://fr.wikipedia.org/wiki/Parc_national_de_Djebel_Aissa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "leisure": "nature_reserve",
+      "boundary": "national_park",
+      "wikidata": "Q21484382",
+      "wikipedia": "ar:الحظيرة الوطنية لجبل عيسى"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q21484382",
+        "url": "https://www.wikidata.org/wiki/Q21484382",
+        "name": "parc national de Djebel Aissa",
+        "lon": -0.486,
+        "lat": 32.873,
+        "types": [
+          "Q46169"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w459659059",
+        "url": "https://www.openstreetmap.org/way/459659059",
+        "name": "الحظيرة الوطنية لجبل عيسى ⵓⵔⵜⵉ ⴰⵖⴻⵍⵏⴰⵡ ⵏ ⵓⴷⵔⴰⵔ ⵏ ⵄⵉⵙⴰ",
+        "lon": -0.4727356,
+        "lat": 32.8938496,
+        "distance_m": 2628
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 3,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Djebel Aissa National Park.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Djebel_Aissa_National_Park.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Djebel_Aissa_National_Park.jpg/960px-Djebel_Aissa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mohammed Benhamada",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/39/Djebel_Aissa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "65669e552e8ba707cf0268d5978d4a5bf6eecc6bc810ec7631bcb08019d4ee74",
+      "width": 960,
+      "height": 630,
+      "path": "images/Q21484382.jpg"
+    },
+    "image_path": "images/Q21484382.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Djebel_Aissa_National_Park.jpg/960px-Djebel_Aissa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_park",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w318770522",
+    "name": "Oglat Eddaira",
+    "names": {
+      "ar": "عقلة الدايرة",
+      "fr": "Oglat Eddaira",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "45",
+    "wilaya": "Naâma",
+    "wilaya_ar": "النعامة",
+    "legacy_wilaya_code": "45",
+    "commune": "Aïn Ben Khellil",
+    "commune_ar": "عين بن خليل",
+    "latitude": 33.3018573,
+    "longitude": -0.8045137,
+    "coordinate_source": "https://www.openstreetmap.org/way/318770522",
+    "wilaya_osm_relation": 1258648,
+    "commune_osm_relation": 6544116,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "Oglat Eddaira — lake in Aïn Ben Khellil, Naâma, Algeria.",
+      "fr": "Oglat Eddaira — lac à Aïn Ben Khellil, Naâma, Algérie.",
+      "ar": "عقلة الدايرة — بحيرة في عين بن خليل، النعامة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "water",
+      "water": "lake",
+      "wikipedia": "ar:عقلة الدايرة"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w318770522",
+        "url": "https://www.openstreetmap.org/way/318770522",
+        "name": "Oglat Eddaira",
+        "lon": -0.8045137,
+        "lat": 33.3018573,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23818079",
+    "name": "djebel Cheracher",
+    "names": {
+      "ar": "جبل شراشر",
+      "fr": "djebel Cheracher",
+      "en": "Djebel Cheracher"
+    },
+    "aliases": [],
+    "wilaya_code": "45",
+    "wilaya": "Naâma",
+    "wilaya_ar": "النعامة",
+    "legacy_wilaya_code": "45",
+    "commune": "Moghrar",
+    "commune_ar": "مغرار",
+    "latitude": 32.6402,
+    "longitude": -0.4494,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23818079",
+    "wilaya_osm_relation": 1258648,
+    "commune_osm_relation": 6544123,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain in Algeria",
+      "fr": "djebel Cheracher — paysage de montagne à Moghrar, Naâma, Algérie.",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q23818079",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B4%D8%B1%D8%A7%D8%B4%D8%B1",
+      "en": "https://en.wikipedia.org/wiki/Djebel_Cheracher",
+      "fr": "https://fr.wikipedia.org/wiki/Djebel_Cheracher"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23818079",
+        "url": "https://www.wikidata.org/wiki/Q23818079",
+        "name": "djebel Cheracher",
+        "lon": -0.4494,
+        "lat": 32.6402,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n11377920396",
+    "name": "Musée du Dinausaure d'Oulgag",
+    "names": {
+      "ar": null,
+      "fr": "Musée du Dinausaure d'Oulgag",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "45",
+    "wilaya": "Naâma",
+    "wilaya_ar": "النعامة",
+    "legacy_wilaya_code": "45",
+    "commune": "Sfissifa",
+    "commune_ar": "صفيصيفة",
+    "latitude": 32.7447217,
+    "longitude": -1.0428038,
+    "coordinate_source": "https://www.openstreetmap.org/node/11377920396",
+    "wilaya_osm_relation": 1258648,
+    "commune_osm_relation": 6544125,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée du Dinausaure d'Oulgag — museum in Sfissifa, Naâma, Algeria.",
+      "fr": "Musée du Dinausaure d'Oulgag — musée à Sfissifa, Naâma, Algérie.",
+      "ar": "Musée du Dinausaure d'Oulgag — متحف في صفيصيفة، النعامة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n11377920396",
+        "url": "https://www.openstreetmap.org/node/11377920396",
+        "name": "Musée du Dinausaure d'Oulgag",
+        "lon": -1.0428038,
+        "lat": 32.7447217,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w460552916",
+    "name": "Parc d'attractions Amouri",
+    "names": {
+      "ar": "حديقة التسلية والترفيه عموري",
+      "fr": "Parc d'attractions Amouri",
+      "en": null
+    },
+    "aliases": [
+      "حديقة التسلية والترفيه عموري"
+    ],
+    "wilaya_code": "45",
+    "wilaya": "Naâma",
+    "wilaya_ar": "النعامة",
+    "legacy_wilaya_code": "45",
+    "commune": "Naâma",
+    "commune_ar": "النــعـامـة",
+    "latitude": 33.2719447,
+    "longitude": -0.3068728,
+    "coordinate_source": "https://www.openstreetmap.org/way/460552916",
+    "wilaya_osm_relation": 1258648,
+    "commune_osm_relation": 6544124,
+    "category": "theme_park",
+    "category_labels": {
+      "en": "Amusement park",
+      "fr": "Parc de loisirs",
+      "ar": "حديقة ترفيهية"
+    },
+    "description": {
+      "en": "Parc d'attractions Amouri — amusement park in Naâma, Algeria.",
+      "fr": "Parc d'attractions Amouri — parc de loisirs à Naâma, Algérie.",
+      "ar": "حديقة التسلية والترفيه عموري — حديقة ترفيهية في النــعـامـة، النعامة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "leisure",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 180,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "theme_park"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w460552916",
+        "url": "https://www.openstreetmap.org/way/460552916",
+        "name": "حديقة التسلية والترفيه عموري",
+        "lon": -0.3068728,
+        "lat": 33.2719447,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

@@ -1,0 +1,5882 @@
+[
+  {
+    "id": "Q3541821",
+    "name": "Tiklat",
+    "names": {
+      "ar": "توبوسوكتو",
+      "fr": "Tiklat",
+      "en": "Tubusuctu"
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "El Kseur",
+    "commune_ar": "القصر",
+    "latitude": 36.667565,
+    "longitude": 4.8462225,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3541821",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4067937,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Tubusuctu — archaeological site in El Kseur, Béjaïa, Algeria.",
+      "fr": "Tiklat — site archéologique à El Kseur, Béjaïa, Algérie.",
+      "ar": "توبوسوكتو — موقع أثري في القصر، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3541821",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%A8%D9%88%D8%B3%D9%88%D9%83%D8%AA%D9%88",
+      "en": "https://en.wikipedia.org/wiki/Tubusuctu",
+      "fr": "https://fr.wikipedia.org/wiki/Tubusuptu"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q3541821",
+      "wikipedia": "fr:Tubusuptu"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3541821",
+        "url": "https://www.wikidata.org/wiki/Q3541821",
+        "name": "Tiklat",
+        "lon": 4.8462225,
+        "lat": 36.667565,
+        "types": [
+          "Q756780",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n4592906446",
+        "url": "https://www.openstreetmap.org/node/4592906446",
+        "name": "Tiklat",
+        "lon": 4.8384377,
+        "lat": 36.6557824,
+        "distance_m": 1483
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w464140824",
+        "url": "https://www.openstreetmap.org/way/464140824",
+        "name": "Tiklat",
+        "lon": 4.838628,
+        "lat": 36.6557944,
+        "distance_m": 1474
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Ruines romaine de Tubusuptu, Tiklat, El Kseur.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruines_romaine_de_Tubusuptu,_Tiklat,_El_Kseur.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ruines_romaine_de_Tubusuptu%2C_Tiklat%2C_El_Kseur.jpg/330px-Ruines_romaine_de_Tubusuptu%2C_Tiklat%2C_El_Kseur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Kavayel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ruines_romaine_de_Tubusuptu%2C_Tiklat%2C_El_Kseur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "9b95289082b3026f4c2b1070cc529f3bb3f282c409382ef53182bee118be4003",
+      "width": 330,
+      "height": 247,
+      "path": "images/Q3541821.jpg"
+    },
+    "image_path": "images/Q3541821.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ruines_romaine_de_Tubusuptu%2C_Tiklat%2C_El_Kseur.jpg/330px-Ruines_romaine_de_Tubusuptu%2C_Tiklat%2C_El_Kseur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w300226195",
+    "name": "Djoua Plage",
+    "names": {
+      "ar": null,
+      "fr": "Djoua Plage",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Boukhelifa",
+    "commune_ar": "بوخليفة",
+    "latitude": 36.696696,
+    "longitude": 5.0990245,
+    "coordinate_source": "https://www.openstreetmap.org/way/300226195",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4112950,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Djoua Plage — beach in Boukhelifa, Béjaïa, Algeria.",
+      "fr": "Djoua Plage — plage à Boukhelifa, Béjaïa, Algérie.",
+      "ar": "Djoua Plage — شاطئ في بوخليفة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w300226195",
+        "url": "https://www.openstreetmap.org/way/300226195",
+        "name": "Djoua Plage",
+        "lon": 5.0990245,
+        "lat": 36.696696,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/plage-djoua-boukhelifa-14rz"
+      }
+    ],
+    "rating_10": 7.4,
+    "rating_5": 3.7,
+    "review_count": 101,
+    "review_count_display": "101",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/plage-djoua-boukhelifa-14rz",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 263,
+    "visitor_rating_10": 7.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w340311762",
+    "name": "Plage Acherchour",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Boukhelifa",
+    "commune_ar": "بوخليفة",
+    "latitude": 36.6835821,
+    "longitude": 5.1268028,
+    "coordinate_source": "https://www.openstreetmap.org/way/340311762",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4112950,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Acherchour — beach in Boukhelifa, Béjaïa, Algeria.",
+      "fr": "Plage Acherchour — plage à Boukhelifa, Béjaïa, Algérie.",
+      "ar": "Plage Acherchour — شاطئ في بوخليفة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w340311762",
+        "url": "https://www.openstreetmap.org/way/340311762",
+        "name": "Plage Acherchour",
+        "lon": 5.1268028,
+        "lat": 36.6835821,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/plage-acherchour-yhql"
+      }
+    ],
+    "rating_10": 8.0,
+    "rating_5": 4.0,
+    "review_count": 45,
+    "review_count_display": "45",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/plage-acherchour-yhql",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 20,
+    "visitor_rating_10": 8.0,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w300221441",
+    "name": "Plage Capri tour, Tichy, Béjaia",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Boukhelifa",
+    "commune_ar": "بوخليفة",
+    "latitude": 36.6773199,
+    "longitude": 5.1400181,
+    "coordinate_source": "https://www.openstreetmap.org/way/300221441",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4112950,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Capri tour, Tichy, Béjaia — beach in Boukhelifa, Béjaïa, Algeria.",
+      "fr": "Plage Capri tour, Tichy, Béjaia — plage à Boukhelifa, Béjaïa, Algérie.",
+      "ar": "Plage Capri tour, Tichy, Béjaia — شاطئ في بوخليفة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w300221441",
+        "url": "https://www.openstreetmap.org/way/300221441",
+        "name": "Plage Capri tour, Tichy, Béjaia",
+        "lon": 5.1400181,
+        "lat": 36.6773199,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/plage-capritour-ddo7"
+      }
+    ],
+    "rating_10": 8.0,
+    "rating_5": 4.0,
+    "review_count": 198,
+    "review_count_display": "198",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/plage-capritour-ddo7",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 101,
+    "visitor_rating_10": 8.0,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w320023306",
+    "name": "Plage de Boulimat",
+    "names": {
+      "ar": "شاطئ بوليماط",
+      "fr": "Plage de Boulimat",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.8137147,
+    "longitude": 4.9782876,
+    "coordinate_source": "https://www.openstreetmap.org/way/320023306",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage de Boulimat — beach in Béjaïa, Algeria.",
+      "fr": "Plage de Boulimat — plage à Béjaïa, Algérie.",
+      "ar": "شاطئ بوليماط — شاطئ في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w320023306",
+        "url": "https://www.openstreetmap.org/way/320023306",
+        "name": "Plage de Boulimat",
+        "lon": 4.9782876,
+        "lat": 36.8137147,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/boulimat-plage-1q2l"
+      }
+    ],
+    "rating_10": 8.4,
+    "rating_5": 4.2,
+    "review_count": 389,
+    "review_count_display": "389",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/boulimat-plage-1q2l",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 301,
+    "visitor_rating_10": 8.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n3010071431",
+    "name": "Plage Saket",
+    "names": {
+      "ar": "شاطئ ساكت",
+      "fr": "Plage Saket",
+      "en": null
+    },
+    "aliases": [
+      "Plage de Saket"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.8287488,
+    "longitude": 4.9434521,
+    "coordinate_source": "https://www.openstreetmap.org/node/3010071431",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Saket — beach in Béjaïa, Algeria.",
+      "fr": "Plage Saket — plage à Béjaïa, Algérie.",
+      "ar": "شاطئ ساكت — شاطئ في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n3010071431",
+        "url": "https://www.openstreetmap.org/node/3010071431",
+        "name": "Plage de Saket",
+        "lon": 4.9434521,
+        "lat": 36.8287488,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/saket-erlb"
+      }
+    ],
+    "rating_10": 8.4,
+    "rating_5": 4.2,
+    "review_count": 125,
+    "review_count_display": "125",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/saket-erlb",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 41,
+    "visitor_rating_10": 8.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Plage Saket 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Plage_Saket_2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Plage_Saket_2.jpg/960px-Plage_Saket_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Corazon.de.pirata",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/78/Plage_Saket_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "8df05802e31c9a7955917fdf24f26417f4cdbd7f20109f4754826af7b574761a",
+      "width": 960,
+      "height": 1429,
+      "path": "images/osm-n3010071431.jpg"
+    },
+    "image_path": "images/osm-n3010071431.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Plage_Saket_2.jpg/960px-Plage_Saket_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7566897776",
+    "name": "Cap Bouak",
+    "names": {
+      "ar": null,
+      "fr": "Cap Bouak",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7601449,
+    "longitude": 5.1061589,
+    "coordinate_source": "https://www.openstreetmap.org/node/7566897776",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "coast",
+    "category_labels": {
+      "en": "Coastal landscape",
+      "fr": "Paysage côtier",
+      "ar": "منظر ساحلي"
+    },
+    "description": {
+      "en": "Cap Bouak — coastal landscape in Béjaïa, Algeria.",
+      "fr": "Cap Bouak — paysage côtier à Béjaïa, Algérie.",
+      "ar": "Cap Bouak — منظر ساحلي في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "natural": "cape",
+      "wikidata": "Q15166115",
+      "wikipedia": "ar:رأس بواك"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7566897776",
+        "url": "https://www.openstreetmap.org/node/7566897776",
+        "name": "Cap Bouak",
+        "lon": 5.1061589,
+        "lat": 36.7601449,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/cap-bouak-qhne"
+      }
+    ],
+    "rating_10": 9.6,
+    "rating_5": 4.8,
+    "review_count": 49,
+    "review_count_display": "49",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/cap-bouak-qhne",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 81,
+    "visitor_rating_10": 9.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Bouak Cape (Gouraya National Park - Bejaia).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bouak_Cape_(Gouraya_National_Park_-_Bejaia).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bouak_Cape_%28Gouraya_National_Park_-_Bejaia%29.jpg/960px-Bouak_Cape_%28Gouraya_National_Park_-_Bejaia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Dahmaneraf",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Bouak_Cape_%28Gouraya_National_Park_-_Bejaia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "eac902653ba27b5a11fa8222817867bb7e7a30f9795c25fc6c10083d49e42c18",
+      "width": 960,
+      "height": 540,
+      "path": "images/osm-n7566897776.jpg"
+    },
+    "image_path": "images/osm-n7566897776.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bouak_Cape_%28Gouraya_National_Park_-_Bejaia%29.jpg/960px-Bouak_Cape_%28Gouraya_National_Park_-_Bejaia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4241765423",
+    "name": "Cap Carbon",
+    "names": {
+      "ar": "رأس كربون",
+      "fr": "Cap Carbon",
+      "en": "Cap Carbon"
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7761174,
+    "longitude": 5.1024599,
+    "coordinate_source": "https://www.openstreetmap.org/node/4241765423",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "coast",
+    "category_labels": {
+      "en": "Coastal landscape",
+      "fr": "Paysage côtier",
+      "ar": "منظر ساحلي"
+    },
+    "description": {
+      "en": "Cap Carbon — coastal landscape in Béjaïa, Algeria.",
+      "fr": "Cap Carbon — paysage côtier à Béjaïa, Algérie.",
+      "ar": "رأس كربون — منظر ساحلي في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "peak"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4241765423",
+        "url": "https://www.openstreetmap.org/node/4241765423",
+        "name": "Cap Carbon",
+        "lon": 5.1024599,
+        "lat": 36.7761174,
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-db8cd631fd22ff3b",
+        "url": "https://en.wikivoyage.org/wiki/Bejaia",
+        "name": "Cap Carbon",
+        "lon": 5.102315,
+        "lat": 36.775185,
+        "distance_m": 104
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w360692905",
+        "url": "https://www.openstreetmap.org/way/360692905",
+        "name": "Cap Carbon",
+        "lon": 5.104884,
+        "lat": 36.774918,
+        "distance_m": 254
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 3,
+      "other_family_count": 23,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Cap carbon bejaia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cap_carbon_bejaia.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Cap_carbon_bejaia.jpg/960px-Cap_carbon_bejaia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Alioueche Mokhtar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Cap_carbon_bejaia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "8b89c8e320d3c6ea1715fee07393ad68951a21bf62f3d0f2bd0fd70d5ed269c6",
+      "width": 960,
+      "height": 593,
+      "path": "images/osm-n4241765423.jpg"
+    },
+    "image_path": "images/osm-n4241765423.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Cap_carbon_bejaia.jpg/960px-Cap_carbon_bejaia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q19544808",
+    "name": "île des Pisans",
+    "names": {
+      "ar": "جزيرة البيزيين",
+      "fr": "île des Pisans",
+      "en": "Pisan Island"
+    },
+    "aliases": [
+      "Île des Pisans"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": null,
+    "commune_ar": null,
+    "latitude": 36.825343,
+    "longitude": 4.997284,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q19544808",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": null,
+    "category": "coast",
+    "category_labels": {
+      "en": "Coastal landscape",
+      "fr": "Paysage côtier",
+      "ar": "منظر ساحلي"
+    },
+    "description": {
+      "en": "island in Algeria",
+      "fr": "île d'Algérie",
+      "ar": "جزيرة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q19544808",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D9%8A%D8%B2%D9%8A%D9%8A%D9%86",
+      "fr": "https://fr.wikipedia.org/wiki/%C3%8Ele_des_Pisans"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "bare_rock",
+      "wikidata": "Q19544808",
+      "wikipedia": "ar:جزيرة البيزيين"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q19544808",
+        "url": "https://www.wikidata.org/wiki/Q19544808",
+        "name": "île des Pisans",
+        "lon": 4.997284,
+        "lat": 36.825343,
+        "types": [
+          "Q23442"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-r10092211",
+        "url": "https://www.openstreetmap.org/relation/10092211",
+        "name": "Île des Pisans",
+        "lon": 4.9983173,
+        "lat": 36.8255007,
+        "distance_m": 94
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 3,
+      "other_family_count": 23,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Île de boulimat bejaia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_de_boulimat_bejaia.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/%C3%8Ele_de_boulimat_bejaia.jpg/960px-%C3%8Ele_de_boulimat_bejaia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Sarra saoud",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d1/%C3%8Ele_de_boulimat_bejaia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "0105d09319b4c454d2d30bed724eb32ad37817b0907cb4e7c7e81f5728eb65df",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q19544808.jpg"
+    },
+    "image_path": "images/Q19544808.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/%C3%8Ele_de_boulimat_bejaia.jpg/960px-%C3%8Ele_de_boulimat_bejaia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q21511925",
+    "name": "casbah de Béjaïa",
+    "names": {
+      "ar": "قصبة بجاية",
+      "fr": "casbah de Béjaïa",
+      "en": "Casbah of Béjaïa"
+    },
+    "aliases": [
+      "Casbah de Béjaïa"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.751485,
+    "longitude": 5.083808,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q21511925",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Casbah",
+      "fr": "Casbah",
+      "ar": "قصبة جزائرية"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q21511925",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%A8%D8%A9_%D8%A8%D8%AC%D8%A7%D9%8A%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/Casbah_de_B%C3%A9ja%C3%AFa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": "yes",
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "fortress",
+      "heritage": "2",
+      "wikidata": "Q21511925",
+      "wikipedia": "fr:Casbah de Béjaïa",
+      "description": "Citadelle médiévale construite par les Almohades sur des bases hammadides, remaniée par les Espagnols et les Ottomans"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q21511925",
+        "url": "https://www.wikidata.org/wiki/Q21511925",
+        "name": "casbah de Béjaïa",
+        "lon": 5.083808,
+        "lat": 36.751485,
+        "types": [
+          "Q23413"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w327666118",
+        "url": "https://www.openstreetmap.org/way/327666118",
+        "name": "Casbah de Béjaïa",
+        "lon": 5.0837967,
+        "lat": 36.7513218,
+        "distance_m": 18
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/bejaia-wilaya/",
+        "name": "Casbah de Béjaïa et Bab El Bahr"
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/fort-de-la-casbah-uknv"
+      }
+    ],
+    "rating_10": 8.4,
+    "rating_5": 4.2,
+    "review_count": 593,
+    "review_count_display": "593",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/fort-de-la-casbah-uknv",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 19,
+    "visitor_rating_10": 8.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Fort au dessus du port à Béjaïa 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fort_au_dessus_du_port_%C3%A0_B%C3%A9ja%C3%AFa_2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Fort_au_dessus_du_port_%C3%A0_B%C3%A9ja%C3%AFa_2.jpg/960px-Fort_au_dessus_du_port_%C3%A0_B%C3%A9ja%C3%AFa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zil",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Fort_au_dessus_du_port_%C3%A0_B%C3%A9ja%C3%AFa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "346bbba13c526f0edc9f26024b979a81395723e2a20455251fb91cdf1564dc6a",
+      "width": 960,
+      "height": 329,
+      "path": "images/Q21511925.jpg"
+    },
+    "image_path": "images/Q21511925.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Fort_au_dessus_du_port_%C3%A0_B%C3%A9ja%C3%AFa_2.jpg/960px-Fort_au_dessus_du_port_%C3%A0_B%C3%A9ja%C3%AFa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q17354602",
+    "name": "fort Gouraya",
+    "names": {
+      "ar": "حصن يما قورايا",
+      "fr": "fort Gouraya",
+      "en": "Fort Gouraya"
+    },
+    "aliases": [
+      "Yemma Gouraya castle"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7667,
+    "longitude": 5.08333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q17354602",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "fort in Algeria",
+      "fr": "Fort à Béjaïa",
+      "ar": "حصن عسكري تاريخي"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q17354602",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D9%86_%D9%8A%D9%85%D8%A7_%D9%82%D9%88%D8%B1%D8%A7%D9%8A%D8%A7",
+      "fr": "https://fr.wikipedia.org/wiki/Fort_de_Gouraya"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q17354602",
+        "url": "https://www.wikidata.org/wiki/Q17354602",
+        "name": "fort Gouraya",
+        "lon": 5.08333,
+        "lat": 36.7667,
+        "types": [
+          "Q1785071"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-fd875c305d9f86f9",
+        "url": "https://en.wikivoyage.org/wiki/Bejaia",
+        "name": "Yemma Gouraya castle",
+        "lon": 5.0813,
+        "lat": 36.7708,
+        "distance_m": 490
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q28499165",
+    "name": "lac Noir",
+    "names": {
+      "ar": "بحيرة أكفادو",
+      "fr": "lac Noir",
+      "en": "Black Lake"
+    },
+    "aliases": [
+      "Agelmim Aberkan"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Adekar",
+    "commune_ar": "آدكار",
+    "latitude": 36.6963711,
+    "longitude": 4.6027409,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q28499165",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4067907,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "lakes in Algeria",
+      "fr": "lac en Algérie",
+      "ar": "بحيرة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q28499165",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A3%D9%83%D9%81%D8%A7%D8%AF%D9%88",
+      "en": "https://en.wikipedia.org/wiki/Lake_Akfadou",
+      "fr": "https://fr.wikipedia.org/wiki/Lac_Noir_(Akfadou)"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "mountain",
+      "natural": "water",
+      "water": "lake",
+      "wikidata": "Q28499165",
+      "wikipedia": "fr:Lac Noir (Akfadou)"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q28499165",
+        "url": "https://www.wikidata.org/wiki/Q28499165",
+        "name": "lac Noir",
+        "lon": 4.6027409,
+        "lat": 36.6963711,
+        "types": [
+          "Q23397"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w265773750",
+        "url": "https://www.openstreetmap.org/way/265773750",
+        "name": "Agelmim Aberkan",
+        "lon": 4.6026709,
+        "lat": 36.6964433,
+        "distance_m": 10
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Agwelmim Aberkan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Agwelmim_Aberkan.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Agwelmim_Aberkan.jpg/960px-Agwelmim_Aberkan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Amazith",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Agwelmim_Aberkan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "13518be90548f47a36803f995eeba88a569b0087fa0f295cd6c34600ef96f379",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q28499165.jpg"
+    },
+    "image_path": "images/Q28499165.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Agwelmim_Aberkan.jpg/960px-Agwelmim_Aberkan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q22683650",
+    "name": "phare du Cap Carbon",
+    "names": {
+      "ar": "منارة رأس كربون",
+      "fr": "phare du Cap Carbon",
+      "en": "Carbon Cape Lighthouse"
+    },
+    "aliases": [
+      "Cap Carbon"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7751389,
+    "longitude": 5.1030556,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q22683650",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "lighthouse",
+    "category_labels": {
+      "en": "Lighthouse",
+      "fr": "Phare",
+      "ar": "منارة بحرية"
+    },
+    "description": {
+      "en": "lighthouses in Algeria",
+      "fr": "phare d'atterrissage en Algérie",
+      "ar": "منارة في ولاية بجاية، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q22683650",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%83%D8%B1%D8%A8%D9%88%D9%86",
+      "fr": "https://fr.wikipedia.org/wiki/Phare_de_Cap_Carbon"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q22683650",
+      "wikipedia": "ar:منارة رأس كربون"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q22683650",
+        "url": "https://www.wikidata.org/wiki/Q22683650",
+        "name": "phare du Cap Carbon",
+        "lon": 5.1030556,
+        "lat": 36.7751389,
+        "types": [
+          "Q39715"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n5091411931",
+        "url": "https://www.openstreetmap.org/node/5091411931",
+        "name": "Cap Carbon",
+        "lon": 5.1031481,
+        "lat": 36.7760997,
+        "distance_m": 107
+      },
+      {
+        "provider": "osm",
+        "id": "osm-r7555226",
+        "url": "https://www.openstreetmap.org/relation/7555226",
+        "name": "Cap Carbon",
+        "lon": 5.1028586,
+        "lat": 36.7760739,
+        "distance_m": 105
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 2,
+      "other_family_count": 24,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Phare du Cap Carbon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Phare_du_Cap_Carbon.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Phare_du_Cap_Carbon.jpg/330px-Phare_du_Cap_Carbon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yves Jalabert",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Phare_du_Cap_Carbon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "cf140ad183fa1a6e7e2ab3781e47b3ab00140cac2c603079e706d0cae6b0d141",
+      "width": 330,
+      "height": 220,
+      "path": "images/Q22683650.jpg"
+    },
+    "image_path": "images/Q22683650.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Phare_du_Cap_Carbon.jpg/330px-Phare_du_Cap_Carbon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q124427580",
+    "name": "Bab el Fouka",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Bab el Fouka"
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.75496,
+    "longitude": 5.08126,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q124427580",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "city gate in Bejaia",
+      "fr": "Bab el Fouka — monument historique à Béjaïa, Algérie.",
+      "ar": "Bab el Fouka — معلم تاريخي في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q124427580",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q124427580",
+        "url": "https://www.wikidata.org/wiki/Q124427580",
+        "name": "Bab el Fouka",
+        "lon": 5.08126,
+        "lat": 36.75496,
+        "types": [
+          "Q82117"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/bab-el-fouka-ibds"
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": 4.3,
+    "review_count": 80,
+    "review_count_display": "80",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/bab-el-fouka-ibds",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 5,
+    "visitor_rating_10": 8.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Béjaïa - restes de l enceinte fortifiée de la Porte Fouka.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:B%C3%A9ja%C3%AFa_-_restes_de_l_enceinte_fortifi%C3%A9e_de_la_Porte_Fouka.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/B%C3%A9ja%C3%AFa_-_restes_de_l_enceinte_fortifi%C3%A9e_de_la_Porte_Fouka.jpg/960px-B%C3%A9ja%C3%AFa_-_restes_de_l_enceinte_fortifi%C3%A9e_de_la_Porte_Fouka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "wikinm",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ac/B%C3%A9ja%C3%AFa_-_restes_de_l_enceinte_fortifi%C3%A9e_de_la_Porte_Fouka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "e6f81d34f66656d14fa219494d40b64f385255219d3a76f932e9453a5e811797",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q124427580.jpg"
+    },
+    "image_path": "images/Q124427580.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/B%C3%A9ja%C3%AFa_-_restes_de_l_enceinte_fortifi%C3%A9e_de_la_Porte_Fouka.jpg/960px-B%C3%A9ja%C3%AFa_-_restes_de_l_enceinte_fortifi%C3%A9e_de_la_Porte_Fouka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q16670750",
+    "name": "Porte de la Mer",
+    "names": {
+      "ar": "باب البحر",
+      "fr": "Porte de la Mer",
+      "en": "Bab al-Bhar"
+    },
+    "aliases": [
+      "Porte dorée"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7533333,
+    "longitude": 5.0875,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q16670750",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "ancient city gate of Bejaia",
+      "fr": "ancienne porte de la ville de Béjaïa",
+      "ar": "باب البحر — معلم تاريخي في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q16670750",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_(%D8%A8%D8%AC%D8%A7%D9%8A%D8%A9)",
+      "fr": "https://fr.wikipedia.org/wiki/Porte_de_la_mer"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "city_gate",
+      "wikidata": "Q16670750",
+      "wikipedia": "fr:Porte dorée (Béjaïa)"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q16670750",
+        "url": "https://www.wikidata.org/wiki/Q16670750",
+        "name": "Porte de la Mer",
+        "lon": 5.0875,
+        "lat": 36.7533333,
+        "types": [
+          "Q82117"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w327665926",
+        "url": "https://www.openstreetmap.org/way/327665926",
+        "name": "Porte dorée",
+        "lon": 5.087448,
+        "lat": 36.7533417,
+        "distance_m": 5
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/porte-sarrasine-x10e"
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": 4.3,
+    "review_count": 46,
+    "review_count_display": "46",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/porte-sarrasine-x10e",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 7,
+    "visitor_rating_10": 8.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Porte sarazzine -bab el bahr iD06-011.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Porte_sarazzine_-bab_el_bahr_iD06-011.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Porte_sarazzine_-bab_el_bahr_iD06-011.jpg/960px-Porte_sarazzine_-bab_el_bahr_iD06-011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "R hakka",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Porte_sarazzine_-bab_el_bahr_iD06-011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "9c61aa2c943c8ddf9b6e06ea7c8e9d1ec501bf08bbec12d8d9389cac35b7014f",
+      "width": 960,
+      "height": 636,
+      "path": "images/Q16670750.jpg"
+    },
+    "image_path": "images/Q16670750.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Porte_sarazzine_-bab_el_bahr_iD06-011.jpg/960px-Porte_sarazzine_-bab_el_bahr_iD06-011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q7190473",
+    "name": "pic des Singes",
+    "names": {
+      "ar": "قمة القردة",
+      "fr": "pic des Singes",
+      "en": "Monkeys Peak"
+    },
+    "aliases": [
+      "Pic des singes"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7693833,
+    "longitude": 5.0956389,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q7190473",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "peaks in northern Algeria",
+      "fr": "pic à Béjaïa, en Algérie",
+      "ar": "هي قمة في شمال الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q7190473",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%A9_%D8%A7%D9%84%D9%82%D8%B1%D8%AF%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Pic_des_Singes",
+      "fr": "https://fr.wikipedia.org/wiki/Pic_des_Singes"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "peak"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q7190473",
+        "url": "https://www.wikidata.org/wiki/Q7190473",
+        "name": "pic des Singes",
+        "lon": 5.0956389,
+        "lat": 36.7693833,
+        "types": [
+          "Q207326"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n3145513907",
+        "url": "https://www.openstreetmap.org/node/3145513907",
+        "name": "Pic des singes",
+        "lon": 5.0962835,
+        "lat": 36.769559,
+        "distance_m": 61
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n4092196488",
+        "url": "https://www.openstreetmap.org/node/4092196488",
+        "name": "Pic des singes",
+        "lon": 5.0961633,
+        "lat": 36.7695421,
+        "distance_m": 50
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w309222599",
+        "url": "https://www.openstreetmap.org/way/309222599",
+        "name": "Pic des singes",
+        "lon": 5.0962657,
+        "lat": 36.7695405,
+        "distance_m": 59
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-d1208d1bc6830094",
+        "url": "https://en.wikivoyage.org/wiki/Bejaia",
+        "name": "Pic des singes",
+        "lon": 5.09616,
+        "lat": 36.76955,
+        "distance_m": 50
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/pic-des-singes-18w3"
+      }
+    ],
+    "rating_10": 9.4,
+    "rating_5": 4.7,
+    "review_count": 115,
+    "review_count_display": "115",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/pic-des-singes-18w3",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 22,
+    "visitor_rating_10": 9.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Pic Des Singes (Béjaia - Algérie) (2).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pic_Des_Singes_(B%C3%A9jaia_-_Alg%C3%A9rie)_(2).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Pic_Des_Singes_%28B%C3%A9jaia_-_Alg%C3%A9rie%29_%282%29.jpg/960px-Pic_Des_Singes_%28B%C3%A9jaia_-_Alg%C3%A9rie%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Djaeed",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/Pic_Des_Singes_%28B%C3%A9jaia_-_Alg%C3%A9rie%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "5641f259c0bfecbb038a63a5180c2ffe8d00782bf2352e943c3b88d653f1b66f",
+      "width": 960,
+      "height": 1280,
+      "path": "images/Q7190473.jpg"
+    },
+    "image_path": "images/Q7190473.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Pic_Des_Singes_%28B%C3%A9jaia_-_Alg%C3%A9rie%29_%282%29.jpg/960px-Pic_Des_Singes_%28B%C3%A9jaia_-_Alg%C3%A9rie%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3572154",
+    "name": "Yemma Gouraya",
+    "names": {
+      "ar": "يما قورايا",
+      "fr": "Yemma Gouraya",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.77083,
+    "longitude": 5.08111,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3572154",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain",
+      "fr": "montagne d'Algérie",
+      "ar": "جبل سلسلة الأطلس التلي"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q3572154",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%8A%D9%85%D8%A7_%D9%82%D9%88%D8%B1%D8%A7%D9%8A%D8%A7",
+      "fr": "https://fr.wikipedia.org/wiki/Yemma_Gouraya"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "castle",
+      "wikidata": "Q3572154",
+      "wikipedia": "fr:Yemma Gouraya"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3572154",
+        "url": "https://www.wikidata.org/wiki/Q3572154",
+        "name": "Yemma Gouraya",
+        "lon": 5.08111,
+        "lat": 36.77083,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w309222600",
+        "url": "https://www.openstreetmap.org/way/309222600",
+        "name": "Yemma Gouraya",
+        "lon": 5.0812613,
+        "lat": 36.7707832,
+        "distance_m": 14
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/bejaia-wilaya/",
+        "name": "Yemma Gouraya"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Yemma Gouraya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yemma_Gouraya.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Yemma_Gouraya.jpg/960px-Yemma_Gouraya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Vermondo",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Yemma_Gouraya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "1f9d9cdfe26d5c08004d341b804dfe00d0fbfcfd6f67d1d01e5b3b7918a7acc5",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q3572154.jpg"
+    },
+    "image_path": "images/Q3572154.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Yemma_Gouraya.jpg/960px-Yemma_Gouraya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q124425851",
+    "name": "Bordj Moussa",
+    "names": {
+      "ar": "برج موسى",
+      "fr": "Bordj Moussa",
+      "en": "Bordj Moussa Museum"
+    },
+    "aliases": [
+      "Bordj Moussa Museum"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7548181,
+    "longitude": 5.0834573,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q124425851",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Historical building in Béjaïa",
+      "fr": "Bordj Moussa — musée à Béjaïa, Algérie.",
+      "ar": "متحف في بجاية، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q124425851",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": "Su-Th 09:00-12:00, 13:00-17:00",
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum",
+      "historic": "castle",
+      "wikidata": "Q124425851",
+      "description": "Ancien fort espagnol (XVIe siècle), reconverti en musée"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q124425851",
+        "url": "https://www.wikidata.org/wiki/Q124425851",
+        "name": "Bordj Moussa Museum",
+        "lon": 5.0834573,
+        "lat": 36.7548181,
+        "types": [
+          "Q33506",
+          "Q35112127"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w338116028",
+        "url": "https://www.openstreetmap.org/way/338116028",
+        "name": "Bordj Moussa",
+        "lon": 5.0836684,
+        "lat": 36.7550276,
+        "distance_m": 30
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/bejaia-wilaya/",
+        "name": "Tour Moussa"
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/musee-du-bordj-moussa-yyem"
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": 4.3,
+    "review_count": 92,
+    "review_count_display": "92",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/musee-du-bordj-moussa-yyem",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 3,
+    "visitor_rating_10": 8.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Bordj Moussa.jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bordj_Moussa.jpeg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bordj_Moussa.jpeg/330px-Bordj_Moussa.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "ProudStreet",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Bordj_Moussa.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "e1ba1e9214cf3900f47906beeb5a50f6978df6f50e45437477b27c788ff19de1",
+      "width": 330,
+      "height": 248,
+      "path": "images/Q124425851.jpg"
+    },
+    "image_path": "images/Q124425851.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bordj_Moussa.jpeg/330px-Bordj_Moussa.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q2664193",
+    "name": "parc national de Gouraya",
+    "names": {
+      "ar": "الحديقة الوطنية قورايا",
+      "fr": "parc national de Gouraya",
+      "en": "Gouraya National Park"
+    },
+    "aliases": [
+      "Parc national de Gouraya"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7667,
+    "longitude": 5.1,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2664193",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "national_park",
+    "category_labels": {
+      "en": "National park",
+      "fr": "Parc national",
+      "ar": "حظيرة وطنية"
+    },
+    "description": {
+      "en": "National parks in Algeria",
+      "fr": "parc national en Algérie",
+      "ar": "الحديقة الوطنية قورايا — حظيرة وطنية في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q2664193",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9_%D9%82%D9%88%D8%B1%D8%A7%D9%8A%D8%A7",
+      "en": "https://en.wikipedia.org/wiki/Gouraya_National_Park",
+      "fr": "https://fr.wikipedia.org/wiki/Parc_national_de_Gouraya"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "leisure": "nature_reserve",
+      "boundary": "national_park",
+      "wikidata": "Q2664193",
+      "wikipedia": "fr:Parc national de Gouraya"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2664193",
+        "url": "https://www.wikidata.org/wiki/Q2664193",
+        "name": "parc national de Gouraya",
+        "lon": 5.1,
+        "lat": 36.7667,
+        "types": [
+          "Q46169"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-r4589441",
+        "url": "https://www.openstreetmap.org/relation/4589441",
+        "name": "Parc national de Gouraya",
+        "lon": 5.0162403,
+        "lat": 36.7839145,
+        "distance_m": 7701
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/bejaia/p/gouraya-national-park-l4bi"
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 1091,
+    "review_count_display": "1,091",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/gouraya-national-park-l4bi",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 1495,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:A view from the National Parc gouraya at the city.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:A_view_from_the_National_Parc_gouraya_at_the_city.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/A_view_from_the_National_Parc_gouraya_at_the_city.jpg/960px-A_view_from_the_National_Parc_gouraya_at_the_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "FRITAS Saîd",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c7/A_view_from_the_National_Parc_gouraya_at_the_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "87d42762f1a2e8d4bc39c25598105872ac3e43ef6f5f2736d5e8ced62670694f",
+      "width": 960,
+      "height": 565,
+      "path": "images/Q2664193.jpg"
+    },
+    "image_path": "images/Q2664193.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/A_view_from_the_National_Parc_gouraya_at_the_city.jpg/960px-A_view_from_the_National_Parc_gouraya_at_the_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_park",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5714129022",
+    "name": "Cascade Ait Felkai",
+    "names": {
+      "ar": "شلال أيت فلكاي",
+      "fr": "Cascade Ait Felkai",
+      "en": "Cascade Ait Felkai"
+    },
+    "aliases": [
+      "Cascade de ait felkai",
+      "شلالات أيت فلكاي"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Darguina",
+    "commune_ar": "درقينة",
+    "latitude": 36.5243327,
+    "longitude": 5.3868713,
+    "coordinate_source": "https://www.openstreetmap.org/node/5714129022",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4112864,
+    "category": "waterfall",
+    "category_labels": {
+      "en": "Waterfall",
+      "fr": "Cascade",
+      "ar": "شلال"
+    },
+    "description": {
+      "en": "Cascade Ait Felkai — waterfall in Darguina, Béjaïa, Algeria.",
+      "fr": "Cascade Ait Felkai — cascade à Darguina, Béjaïa, Algérie.",
+      "ar": "شلال أيت فلكاي — شلال في درقينة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "waterway": "waterfall"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5714129022",
+        "url": "https://www.openstreetmap.org/node/5714129022",
+        "name": "Cascade de ait felkai",
+        "lon": 5.3868713,
+        "lat": 36.5243327,
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w810627137",
+        "url": "https://www.openstreetmap.org/way/810627137",
+        "name": "شلالات أيت فلكاي",
+        "lon": 5.386099,
+        "lat": 36.5246543,
+        "distance_m": 78
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://www.top-rated.online/countries/Algeria/cities/Algeria/%40tourist_attraction/top-rated"
+      }
+    ],
+    "rating_10": 9.4,
+    "rating_5": 4.7,
+    "review_count": 99,
+    "review_count_display": "99",
+    "rating_provider": "Top-Rated.Online",
+    "rating_source": "https://www.top-rated.online/countries/Algeria/cities/Algeria/%40tourist_attraction/top-rated",
+    "rating_as_of": null,
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": null,
+    "visitor_rating_10": 9.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q2940882",
+    "name": "cascades de Kefrida",
+    "names": {
+      "ar": "شلال كفريدة",
+      "fr": "cascades de Kefrida",
+      "en": "Kefrida Waterfall"
+    },
+    "aliases": [
+      "Cascade de Kefrida"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Taskriout",
+    "commune_ar": "تاسقريوت",
+    "latitude": 36.570475,
+    "longitude": 5.289992,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2940882",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4112874,
+    "category": "waterfall",
+    "category_labels": {
+      "en": "Waterfall",
+      "fr": "Cascade",
+      "ar": "شلال"
+    },
+    "description": {
+      "en": "waterfall in Algeria",
+      "fr": "cascades en Algérie",
+      "ar": "شلال في تاسكريوت، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q2940882",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84_%D9%83%D9%81%D8%B1%D9%8A%D8%AF%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/Cascades_de_Kefrida"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "natural": "cliff",
+      "waterway": "waterfall"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2940882",
+        "url": "https://www.wikidata.org/wiki/Q2940882",
+        "name": "cascades de Kefrida",
+        "lon": 5.289992,
+        "lat": 36.570475,
+        "types": [
+          "Q34038"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n3265284801",
+        "url": "https://www.openstreetmap.org/node/3265284801",
+        "name": "Cascade de Kefrida",
+        "lon": 5.2899922,
+        "lat": 36.5706105,
+        "distance_m": 15
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n6592071155",
+        "url": "https://www.openstreetmap.org/node/6592071155",
+        "name": "Cascade de Kefrida",
+        "lon": 5.2903756,
+        "lat": 36.5698675,
+        "distance_m": 76
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/bejaia-wilaya/",
+        "name": "Cascades de Kefrida"
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 4,
+      "other_family_count": 2,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Cascades De Kefrida.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Cascades_De_Kefrida.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Cascades_De_Kefrida.JPG/960px-Cascades_De_Kefrida.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Reda Kerbouche",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Cascades_De_Kefrida.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "5a07557bbf3b2456a700540cf6c50b96cac1ad7e1f46fcff5a019dcb0705e76d",
+      "width": 960,
+      "height": 1280,
+      "path": "images/Q2940882.jpg"
+    },
+    "image_path": "images/Q2940882.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Cascades_De_Kefrida.JPG/960px-Cascades_De_Kefrida.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q1557873",
+    "name": "Saldae",
+    "names": {
+      "ar": "صالداي",
+      "fr": "Saldae",
+      "en": "Saldae"
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.75,
+    "longitude": 5.066667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1557873",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient city of Algeria",
+      "fr": "Saldae — site archéologique à Béjaïa, Algérie.",
+      "ar": "مدينة مينائية مهمة في الإمبراطورية الرومانية القديمة، تقع اليوم في بجاية (منطقة القبايل، شرق الجزائر)"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1557873",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B5%D8%A7%D9%84%D8%AF%D8%A7%D9%8A",
+      "en": "https://en.wikipedia.org/wiki/Saldae",
+      "fr": "https://fr.wikipedia.org/wiki/Saldae"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1557873",
+        "url": "https://www.wikidata.org/wiki/Q1557873",
+        "name": "Saldae",
+        "lon": 5.066667,
+        "lat": 36.75,
+        "types": [
+          "Q15661340",
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5060000922",
+    "name": "Plage Ait Mendil",
+    "names": {
+      "ar": "شاطئ آيت منديل",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Beni Ksila",
+    "commune_ar": "بني كسيلة",
+    "latitude": 36.8807649,
+    "longitude": 4.7098117,
+    "coordinate_source": "https://www.openstreetmap.org/node/5060000922",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4067904,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Ait Mendil — beach in Beni Ksila, Béjaïa, Algeria.",
+      "fr": "Plage Ait Mendil — plage à Beni Ksila, Béjaïa, Algérie.",
+      "ar": "شاطئ آيت منديل — شاطئ في بني كسيلة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5060000922",
+        "url": "https://www.openstreetmap.org/node/5060000922",
+        "name": "Plage Ait Mendil",
+        "lon": 4.7098117,
+        "lat": 36.8807649,
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w825947058",
+        "url": "https://www.openstreetmap.org/way/825947058",
+        "name": "Plage Ait Mendil",
+        "lon": 4.7061533,
+        "lat": 36.8808843,
+        "distance_m": 326
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w884087539",
+        "url": "https://www.openstreetmap.org/way/884087539",
+        "name": "Plage Ait Mendil",
+        "lon": 4.7147705,
+        "lat": 36.8816692,
+        "distance_m": 452
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w438394614",
+    "name": "Plage d'Aokas",
+    "names": {
+      "ar": null,
+      "fr": "Plage d'Aokas",
+      "en": null
+    },
+    "aliases": [
+      "Aokas beach شاطئ أوقاس"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Souk El Ténine",
+    "commune_ar": "سوق الاثنين",
+    "latitude": 36.6376906,
+    "longitude": 5.2864685,
+    "coordinate_source": "https://www.openstreetmap.org/way/438394614",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4112879,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage d'Aokas — beach in Souk El Ténine, Béjaïa, Algeria.",
+      "fr": "Plage d'Aokas — plage à Souk El Ténine, Béjaïa, Algérie.",
+      "ar": "Aokas beach شاطئ أوقاس — شاطئ في سوق الاثنين، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w438394614",
+        "url": "https://www.openstreetmap.org/way/438394614",
+        "name": "Aokas beach شاطئ أوقاس",
+        "lon": 5.2864685,
+        "lat": 36.6376906,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w268611586",
+    "name": "Plage de Melbou",
+    "names": {
+      "ar": "Plage Melbou",
+      "fr": null,
+      "en": "Plage de Melbou"
+    },
+    "aliases": [
+      "Melbou"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Melbou",
+    "commune_ar": "ملبو",
+    "latitude": 36.6425305,
+    "longitude": 5.3477571,
+    "coordinate_source": "https://www.openstreetmap.org/way/268611586",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4112877,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage de Melbou — beach in Melbou, Béjaïa, Algeria.",
+      "fr": "Plage de Melbou — plage à Melbou, Béjaïa, Algérie.",
+      "ar": "Plage Melbou — شاطئ في ملبو، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w268611586",
+        "url": "https://www.openstreetmap.org/way/268611586",
+        "name": "Melbou",
+        "lon": 5.3477571,
+        "lat": 36.6425305,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Plage à Melbou (Béjaïa).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Plage_%C3%A0_Melbou_(B%C3%A9ja%C3%AFa).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Plage_%C3%A0_Melbou_%28B%C3%A9ja%C3%AFa%29.jpg/960px-Plage_%C3%A0_Melbou_%28B%C3%A9ja%C3%AFa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "mycondor34",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/29/Plage_%C3%A0_Melbou_%28B%C3%A9ja%C3%AFa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "a3790f32967ccd26f27f06337fc3ccec4f713f84f222b47eb28d49d56a4f1403",
+      "width": 960,
+      "height": 480,
+      "path": "images/osm-w268611586.jpg"
+    },
+    "image_path": "images/osm-w268611586.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Plage_%C3%A0_Melbou_%28B%C3%A9ja%C3%AFa%29.jpg/960px-Plage_%C3%A0_Melbou_%28B%C3%A9ja%C3%AFa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-plage-el-maghra-1vf7",
+    "name": "Plage El Maghra",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Boukhelifa",
+    "commune_ar": "بوخليفة",
+    "latitude": 36.6888255,
+    "longitude": 5.1155224,
+    "coordinate_source": "https://dotryvisit.com/bejaia/p/plage-el-maghra-1vf7",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4112950,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage El Maghra — beach in Boukhelifa, Béjaïa, Algeria.",
+      "fr": "Plage El Maghra — plage à Boukhelifa, Béjaïa, Algérie.",
+      "ar": "Plage El Maghra — شاطئ في بوخليفة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-plage-el-maghra-1vf7",
+        "url": "https://dotryvisit.com/bejaia/p/plage-el-maghra-1vf7",
+        "name": "Plage El Maghra",
+        "lon": 5.1155224,
+        "lat": 36.6888255,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 7.6,
+    "rating_5": 3.8,
+    "review_count": 77,
+    "review_count_display": "77",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/plage-el-maghra-1vf7",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 7.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-plage-les-aiguades-10dt",
+    "name": "Plage Les Aiguades",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7649656,
+    "longitude": 5.1029462,
+    "coordinate_source": "https://dotryvisit.com/bejaia/p/plage-les-aiguades-10dt",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Les Aiguades — beach in Béjaïa, Algeria.",
+      "fr": "Plage Les Aiguades — plage à Béjaïa, Algérie.",
+      "ar": "Plage Les Aiguades — شاطئ في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-plage-les-aiguades-10dt",
+        "url": "https://dotryvisit.com/bejaia/p/plage-les-aiguades-10dt",
+        "name": "Plage Les Aiguades",
+        "lon": 5.1029462,
+        "lat": 36.7649656,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": 4.4,
+    "review_count": 483,
+    "review_count_display": "483",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/plage-les-aiguades-10dt",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 8.8,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Les Aiguades.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Les_Aiguades.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Les_Aiguades.jpg/960px-Les_Aiguades.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "MyName ( Vermondo )",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/Les_Aiguades.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "c156ffa78a8d45ba3741bec8099c5eb7e583cd83b75bfac5d5c3d0fbf5860ccf",
+      "width": 960,
+      "height": 720,
+      "path": "images/dtv-plage-les-aiguades-10dt.jpg"
+    },
+    "image_path": "images/dtv-plage-les-aiguades-10dt.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Les_Aiguades.jpg/960px-Les_Aiguades.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w320172979",
+    "name": "Sahel",
+    "names": {
+      "ar": null,
+      "fr": "Sahel",
+      "en": null
+    },
+    "aliases": [
+      "Nateur Plage"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7935045,
+    "longitude": 5.0169892,
+    "coordinate_source": "https://www.openstreetmap.org/way/320172979",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Sahel — beach in Béjaïa, Algeria.",
+      "fr": "Sahel — plage à Béjaïa, Algérie.",
+      "ar": "Nateur Plage — شاطئ في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w320172979",
+        "url": "https://www.openstreetmap.org/way/320172979",
+        "name": "Nateur Plage",
+        "lon": 5.0169892,
+        "lat": 36.7935045,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w463487170",
+    "name": "Thaïs Plage",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Toudja",
+    "commune_ar": "توجة",
+    "latitude": 36.8647443,
+    "longitude": 4.8577155,
+    "coordinate_source": "https://www.openstreetmap.org/way/463487170",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4067893,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Thaïs Plage — beach in Toudja, Béjaïa, Algeria.",
+      "fr": "Thaïs Plage — plage à Toudja, Béjaïa, Algérie.",
+      "ar": "Thaïs Plage — شاطئ في توجة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w463487170",
+        "url": "https://www.openstreetmap.org/way/463487170",
+        "name": "Thaïs Plage",
+        "lon": 4.8577155,
+        "lat": 36.8647443,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4141241034",
+    "name": "Grotte Féerique",
+    "names": {
+      "ar": "مغارة فيريك",
+      "fr": "Grotte Féerique",
+      "en": "Grotte Féerique"
+    },
+    "aliases": [
+      "Grotte Féerique مغارة فيريك"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Aokas",
+    "commune_ar": "أوقاس",
+    "latitude": 36.6440773,
+    "longitude": 5.2384492,
+    "coordinate_source": "https://www.openstreetmap.org/node/4141241034",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4112961,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "Grotte Féerique — cave in Aokas, Béjaïa, Algeria.",
+      "fr": "Grotte Féerique — grotte à Aokas, Béjaïa, Algérie.",
+      "ar": "مغارة فيريك — كهف في أوقاس، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "yes",
+      "natural": "cave_entrance"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4141241034",
+        "url": "https://www.openstreetmap.org/node/4141241034",
+        "name": "Grotte Féerique مغارة فيريك",
+        "lon": 5.2384492,
+        "lat": 36.6440773,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4844366440",
+    "name": "Grotte Gueldamane 2",
+    "names": {
+      "ar": null,
+      "fr": "Grotte Gueldamane 2",
+      "en": null
+    },
+    "aliases": [
+      "Ifri n Geldaman 2"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Bouhamza",
+    "commune_ar": "بوحمزة",
+    "latitude": 36.4454363,
+    "longitude": 4.5703098,
+    "coordinate_source": "https://www.openstreetmap.org/node/4844366440",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4069950,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "Grotte Gueldamane 2 — cave in Bouhamza, Béjaïa, Algeria.",
+      "fr": "Grotte Gueldamane 2 — grotte à Bouhamza, Béjaïa, Algérie.",
+      "ar": "Ifri n Geldaman 2 — كهف في بوحمزة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "cave_entrance"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4844366440",
+        "url": "https://www.openstreetmap.org/node/4844366440",
+        "name": "Ifri n Geldaman 2",
+        "lon": 4.5703098,
+        "lat": 36.4454363,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n12497973563",
+    "name": "Grotte Tizi Maghlaz",
+    "names": {
+      "ar": "مغارة تيزي مغلاز",
+      "fr": "Grotte Tizi Maghlaz",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Ouzellaguen",
+    "commune_ar": "أوزلاقن",
+    "latitude": 36.5479505,
+    "longitude": 4.5382419,
+    "coordinate_source": "https://www.openstreetmap.org/node/12497973563",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4069556,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "Grotte Tizi Maghlaz — cave in Ouzellaguen, Béjaïa, Algeria.",
+      "fr": "Grotte Tizi Maghlaz — grotte à Ouzellaguen, Béjaïa, Algérie.",
+      "ar": "مغارة تيزي مغلاز — كهف في أوزلاقن، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": "yes",
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "cave_entrance"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n12497973563",
+        "url": "https://www.openstreetmap.org/node/12497973563",
+        "name": "Grotte Tizi Maghlaz",
+        "lon": 4.5382419,
+        "lat": 36.5479505,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-brise-de-mer-134l",
+    "name": "Brise de mer",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7552778,
+    "longitude": 5.0925,
+    "coordinate_source": "https://dotryvisit.com/bejaia/p/brise-de-mer-134l",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "coast",
+    "category_labels": {
+      "en": "Coastal landscape",
+      "fr": "Paysage côtier",
+      "ar": "منظر ساحلي"
+    },
+    "description": {
+      "en": "Brise de mer — coastal landscape in Béjaïa, Algeria.",
+      "fr": "Brise de mer — paysage côtier à Béjaïa, Algérie.",
+      "ar": "Brise de mer — منظر ساحلي في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-brise-de-mer-134l",
+        "url": "https://dotryvisit.com/bejaia/p/brise-de-mer-134l",
+        "name": "Brise de mer",
+        "lon": 5.0925,
+        "lat": 36.7552778,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": 4.3,
+    "review_count": 1763,
+    "review_count_display": "1,763",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/brise-de-mer-134l",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 8.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5089539019",
+    "name": "Fort Lemercier",
+    "names": {
+      "ar": "حصن يما قورايا",
+      "fr": "Fort Lemercier",
+      "en": "Fort Lemercier"
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7663501,
+    "longitude": 5.0682968,
+    "coordinate_source": "https://www.openstreetmap.org/node/5089539019",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort Lemercier — fortification in Béjaïa, Algeria.",
+      "fr": "Fort Lemercier — fortification à Béjaïa, Algérie.",
+      "ar": "حصن يما قورايا — حصن في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle",
+      "wikidata": "Q17354602",
+      "wikipedia": "ar:حصن يما قورايا"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5089539019",
+        "url": "https://www.openstreetmap.org/node/5089539019",
+        "name": "Fort Lemercier",
+        "lon": 5.0682968,
+        "lat": 36.7663501,
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w410842605",
+        "url": "https://www.openstreetmap.org/way/410842605",
+        "name": "Fort Lemercier",
+        "lon": 5.0682881,
+        "lat": 36.7663743,
+        "distance_m": 3
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q109313042",
+    "name": "Temzezdekt",
+    "names": {
+      "ar": "حصن تمززدكت",
+      "fr": "Temzezdekt",
+      "en": "Temzezdekt"
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "El Kseur",
+    "commune_ar": "القصر",
+    "latitude": 36.6705191,
+    "longitude": 4.8691987,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q109313042",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4067937,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "fortress in Algeria",
+      "fr": "Temzezdekt — fortification à El Kseur, Béjaïa, Algérie.",
+      "ar": "حصن زياني في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q109313042",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%B2%D8%B2%D8%AF%D9%83%D8%AA_(%D8%A8%D8%AC%D8%A7%D9%8A%D8%A9)",
+      "fr": "https://fr.wikipedia.org/wiki/Temzezdekt_(B%C3%A9ja%C3%AFa)"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q109313042",
+        "url": "https://www.wikidata.org/wiki/Q109313042",
+        "name": "Temzezdekt",
+        "lon": 4.8691987,
+        "lat": 36.6705191,
+        "types": [
+          "Q57831"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Timzizdekt, citadelle zianide de 1326 vue globale.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Timzizdekt,_citadelle_zianide_de_1326_vue_globale.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Timzizdekt%2C_citadelle_zianide_de_1326_vue_globale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Kavayel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Timzizdekt%2C_citadelle_zianide_de_1326_vue_globale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "05e26be65db46d181b3e0e2e1048ab8f7ad09ac266d0bb65c83242fcdee051b7",
+      "width": 500,
+      "height": 375,
+      "path": "images/Q109313042.jpg"
+    },
+    "image_path": "images/Q109313042.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Timzizdekt%2C_citadelle_zianide_de_1326_vue_globale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4112068357",
+    "name": "Hammam Kirya",
+    "names": {
+      "ar": "حمام قيريا",
+      "fr": "Hammam Kirya",
+      "en": null
+    },
+    "aliases": [
+      "Hammam Kiria"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Adekar",
+    "commune_ar": "آدكار",
+    "latitude": 36.7213598,
+    "longitude": 4.5717531,
+    "coordinate_source": "https://www.openstreetmap.org/node/4112068357",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4067907,
+    "category": "hot_spring",
+    "category_labels": {
+      "en": "Hot spring",
+      "fr": "Source thermale",
+      "ar": "منبع حار"
+    },
+    "description": {
+      "en": "Hammam Kirya — hot spring in Adekar, Béjaïa, Algeria.",
+      "fr": "Hammam Kirya — source thermale à Adekar, Béjaïa, Algérie.",
+      "ar": "حمام قيريا — منبع حار في آدكار، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "wellness"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "hot_spring",
+      "description": "Exploitation traditionnelle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4112068357",
+        "url": "https://www.openstreetmap.org/node/4112068357",
+        "name": "Hammam Kiria",
+        "lon": 4.5717531,
+        "lat": 36.7213598,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4111652843",
+    "name": "Hammam Sidi Yahia El Aidli",
+    "names": {
+      "ar": "حمام سيذي يحيى العيذلي",
+      "fr": "Hammam Sidi Yahia El Aidli",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Bouhamza",
+    "commune_ar": "بوحمزة",
+    "latitude": 36.4111108,
+    "longitude": 4.5872155,
+    "coordinate_source": "https://www.openstreetmap.org/node/4111652843",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4069950,
+    "category": "hot_spring",
+    "category_labels": {
+      "en": "Hot spring",
+      "fr": "Source thermale",
+      "ar": "منبع حار"
+    },
+    "description": {
+      "en": "Hammam Sidi Yahia El Aidli — hot spring in Bouhamza, Béjaïa, Algeria.",
+      "fr": "Hammam Sidi Yahia El Aidli — source thermale à Bouhamza, Béjaïa, Algérie.",
+      "ar": "حمام سيذي يحيى العيذلي — منبع حار في بوحمزة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "wellness"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "hot_spring",
+      "description": "Exploitation traditionnelle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4111652843",
+        "url": "https://www.openstreetmap.org/node/4111652843",
+        "name": "Hammam Sidi Yahia El Aidli",
+        "lon": 4.5872155,
+        "lat": 36.4111108,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4110498289",
+    "name": "Hammam Silal",
+    "names": {
+      "ar": "حمام سيلال",
+      "fr": "Hammam Silal",
+      "en": "Hammam Silal"
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Tifra",
+    "commune_ar": "تيفرة",
+    "latitude": 36.6491692,
+    "longitude": 4.6725141,
+    "coordinate_source": "https://www.openstreetmap.org/node/4110498289",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4069500,
+    "category": "hot_spring",
+    "category_labels": {
+      "en": "Hot spring",
+      "fr": "Source thermale",
+      "ar": "منبع حار"
+    },
+    "description": {
+      "en": "Hammam Silal — hot spring in Tifra, Béjaïa, Algeria.",
+      "fr": "Hammam Silal — source thermale à Tifra, Béjaïa, Algérie.",
+      "ar": "حمام سيلال — منبع حار في تيفرة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "wellness"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "hot_spring",
+      "description": "Exploitation traditionnelle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4110498289",
+        "url": "https://www.openstreetmap.org/node/4110498289",
+        "name": "Hammam Silal",
+        "lon": 4.6725141,
+        "lat": 36.6491692,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23810145",
+    "name": "Agoulmim n'Iker",
+    "names": {
+      "ar": "بحيرة أغولميم",
+      "fr": "Agoulmim n'Iker",
+      "en": "Agoulmim Iker"
+    },
+    "aliases": [
+      "Agoulmim Iker"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": null,
+    "commune_ar": null,
+    "latitude": 36.61667,
+    "longitude": 4.63333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23810145",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": null,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "lagoon in Algeria",
+      "fr": "Agoulmim n'Iker — lac à Béjaïa, Algérie.",
+      "ar": "بحيرة شاطئة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q23810145",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A3%D8%BA%D9%88%D9%84%D9%85%D9%8A%D9%85",
+      "fr": "https://fr.wikipedia.org/wiki/Agoulmim_n%27Iker"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23810145",
+        "url": "https://www.wikidata.org/wiki/Q23810145",
+        "name": "Agoulmim n'Iker",
+        "lon": 4.63333,
+        "lat": 36.61667,
+        "types": [
+          "Q23397"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2493515",
+        "url": "https://www.geonames.org/2493515",
+        "name": "Agoulmim Iker",
+        "lon": 4.63333,
+        "lat": 36.61667,
+        "code": "LK",
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q24641241",
+    "name": "phare du Cap Sigli",
+    "names": {
+      "ar": "منارة رأس سيقلي",
+      "fr": "phare du Cap Sigli",
+      "en": "Cap Sigli Lighthouse"
+    },
+    "aliases": [
+      "Cap Sigli Lighthouse"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Beni Ksila",
+    "commune_ar": "بني كسيلة",
+    "latitude": 36.8944,
+    "longitude": 4.75889,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q24641241",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4067904,
+    "category": "lighthouse",
+    "category_labels": {
+      "en": "Lighthouse",
+      "fr": "Phare",
+      "ar": "منارة بحرية"
+    },
+    "description": {
+      "en": "lighthouses in Algeria",
+      "fr": "phare en Algérie",
+      "ar": "منارة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q24641241",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%B1%D8%A3%D8%B3_%D8%B3%D9%8A%D9%82%D9%84%D9%8A",
+      "fr": "https://fr.wikipedia.org/wiki/Phare_de_Cap_Sigli"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q24641241",
+        "url": "https://www.wikidata.org/wiki/Q24641241",
+        "name": "phare du Cap Sigli",
+        "lon": 4.75889,
+        "lat": 36.8944,
+        "types": [
+          "Q39715"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-9853804",
+        "url": "https://www.geonames.org/9853804",
+        "name": "Cap Sigli Lighthouse",
+        "lon": 4.75902,
+        "lat": 36.89452,
+        "code": "LTHSE",
+        "distance_m": 18
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 2,
+      "other_family_count": 24,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Le phare du Cap Sigli.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_phare_du_Cap_Sigli.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Le_phare_du_Cap_Sigli.jpg/960px-Le_phare_du_Cap_Sigli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Hakim1065",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Le_phare_du_Cap_Sigli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "61cc1a846e6f02477b178ccd866294cf4c9d341032e7f4cb7f63c511a1d5e0ff",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q24641241.jpg"
+    },
+    "image_path": "images/Q24641241.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Le_phare_du_Cap_Sigli.jpg/960px-Le_phare_du_Cap_Sigli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-place-gueydon-1ahj",
+    "name": "Place Gueydon",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7524258,
+    "longitude": 5.0854411,
+    "coordinate_source": "https://dotryvisit.com/bejaia/p/place-gueydon-1ahj",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Place Gueydon — historic landmark in Béjaïa, Algeria.",
+      "fr": "Place Gueydon — monument historique à Béjaïa, Algérie.",
+      "ar": "Place Gueydon — معلم تاريخي في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-place-gueydon-1ahj",
+        "url": "https://dotryvisit.com/bejaia/p/place-gueydon-1ahj",
+        "name": "Place Gueydon",
+        "lon": 5.0854411,
+        "lat": 36.7524258,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": 4.5,
+    "review_count": 654,
+    "review_count_display": "654",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/place-gueydon-1ahj",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 9.0,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4070352986",
+    "name": "Musée de l'Eau",
+    "names": {
+      "ar": "متحف الماء",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Toudja",
+    "commune_ar": "توجة",
+    "latitude": 36.7520302,
+    "longitude": 4.8961973,
+    "coordinate_source": "https://www.openstreetmap.org/node/4070352986",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4067893,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée de l'Eau — museum in Toudja, Béjaïa, Algeria.",
+      "fr": "Musée de l'Eau — musée à Toudja, Béjaïa, Algérie.",
+      "ar": "متحف الماء — متحف في توجة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": "https://toudja.org/",
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4070352986",
+        "url": "https://www.openstreetmap.org/node/4070352986",
+        "name": "Musée de l'Eau",
+        "lon": 4.8961973,
+        "lat": 36.7520302,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1172515313",
+    "name": "Musée du Parc national de Gouraya",
+    "names": {
+      "ar": null,
+      "fr": "Musée du Parc national de Gouraya",
+      "en": null
+    },
+    "aliases": [
+      "Musée du Parc National de Gouraya"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7491675,
+    "longitude": 5.0518115,
+    "coordinate_source": "https://www.openstreetmap.org/way/1172515313",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée du Parc national de Gouraya — museum in Béjaïa, Algeria.",
+      "fr": "Musée du Parc national de Gouraya — musée à Béjaïa, Algérie.",
+      "ar": "Musée du Parc National de Gouraya — متحف في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1172515313",
+        "url": "https://www.openstreetmap.org/way/1172515313",
+        "name": "Musée du Parc National de Gouraya",
+        "lon": 5.0518115,
+        "lat": 36.7491675,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n9674084759",
+    "name": "Musèe Kherrata",
+    "names": {
+      "ar": null,
+      "fr": "Musèe Kherrata",
+      "en": null
+    },
+    "aliases": [
+      "Musèe Kherrata متحف خراطة"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Kherrata",
+    "commune_ar": "خراطة",
+    "latitude": 36.4951853,
+    "longitude": 5.2734786,
+    "coordinate_source": "https://www.openstreetmap.org/node/9674084759",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4112854,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musèe Kherrata — museum in Kherrata, Béjaïa, Algeria.",
+      "fr": "Musèe Kherrata — musée à Kherrata, Béjaïa, Algérie.",
+      "ar": "Musèe Kherrata متحف خراطة — متحف في خراطة، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n9674084759",
+        "url": "https://www.openstreetmap.org/node/9674084759",
+        "name": "Musèe Kherrata متحف خراطة",
+        "lon": 5.2734786,
+        "lat": 36.4951853,
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w1052656597",
+        "url": "https://www.openstreetmap.org/way/1052656597",
+        "name": "Musèe Kherrata متحف خراطة",
+        "lon": 5.2734176,
+        "lat": 36.4952745,
+        "distance_m": 11
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q66019966",
+    "name": "Grande mosquée de Béjaïa",
+    "names": {
+      "ar": "الجامع الأعظم",
+      "fr": "Grande mosquée de Béjaïa",
+      "en": "Great Mosque of Béjaïa"
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7511111,
+    "longitude": 5.0641667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q66019966",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Mosque in Algeria",
+      "fr": "mosquée historique en Algérie",
+      "ar": "جامع قصبة بجاية"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q66019966",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A8%D8%AC%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D8%B9%D8%B8%D9%85",
+      "en": "https://en.wikipedia.org/wiki/Great_Mosque_of_B%C3%A9ja%C3%AFa",
+      "fr": "https://fr.wikipedia.org/wiki/Grande_mosqu%C3%A9e_de_B%C3%A9ja%C3%AFa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q66019966",
+        "url": "https://www.wikidata.org/wiki/Q66019966",
+        "name": "Grande mosquée de Béjaïa",
+        "lon": 5.0641667,
+        "lat": 36.7511111,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q65130675",
+    "name": "mausolée romain d'Akbou",
+    "names": {
+      "ar": null,
+      "fr": "mausolée romain d'Akbou",
+      "en": "Mausolée romain d'Ausium"
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Ighram",
+    "commune_ar": "إغرم",
+    "latitude": 36.4463,
+    "longitude": 4.4592,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q65130675",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4069668,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Mausolée romain en Algérie",
+      "fr": "mausolée en Algérie",
+      "ar": "mausolée romain d'Akbou — معلم ديني في إغرم، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q65130675",
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Roman_mausoleum_of_Akbou",
+      "fr": "https://fr.wikipedia.org/wiki/Mausol%C3%A9e_antique_d%27Akbou"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q65130675",
+        "url": "https://www.wikidata.org/wiki/Q65130675",
+        "name": "mausolée romain d'Akbou",
+        "lon": 4.4592,
+        "lat": 36.4463,
+        "types": [
+          "Q162875"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Mausolée d'Akbou.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Mausol%C3%A9e_d%27Akbou.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Mausol%C3%A9e_d%27Akbou.JPG/330px-Mausol%C3%A9e_d%27Akbou.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Stéphane Gsell (1864-1932)",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mausol%C3%A9e_d%27Akbou.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "08c71f9c8f7d4c8bc8888a97c60979a32d52252ce34d7024cdbb74cb59c83e61",
+      "width": 330,
+      "height": 239,
+      "path": "images/Q65130675.jpg"
+    },
+    "image_path": "images/Q65130675.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Mausol%C3%A9e_d%27Akbou.JPG/330px-Mausol%C3%A9e_d%27Akbou.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q64826792",
+    "name": "mosquée Aïn Berber",
+    "names": {
+      "ar": "مسجد عين البربر",
+      "fr": "mosquée Aïn Berber",
+      "en": "Aïn Berber Mosque"
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7550178,
+    "longitude": 5.0819256,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q64826792",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Mosque at Béjaïa",
+      "fr": "mosquée à Béjaïa",
+      "ar": "مسجد جامع في بجاية"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q64826792",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%A8%D8%B1%D8%A8%D8%B1",
+      "fr": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_Sidi_Soufi"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q64826792",
+        "url": "https://www.wikidata.org/wiki/Q64826792",
+        "name": "mosquée Aïn Berber",
+        "lon": 5.0819256,
+        "lat": 36.7550178,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w523266318",
+    "name": "Mosquée Ibn Khaldoun",
+    "names": {
+      "ar": null,
+      "fr": "Mosquée Ibn Khaldoun",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7514616,
+    "longitude": 5.0839355,
+    "coordinate_source": "https://www.openstreetmap.org/way/523266318",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Mosquée Ibn Khaldoun — religious heritage in Béjaïa, Algeria.",
+      "fr": "Mosquée Ibn Khaldoun — patrimoine religieux à Béjaïa, Algérie.",
+      "ar": "Mosquée Ibn Khaldoun — معلم ديني في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "mosque",
+      "heritage": "2",
+      "description": "Lieu où Ibn Khaldoun a enseigné au XIVe siècle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w523266318",
+        "url": "https://www.openstreetmap.org/way/523266318",
+        "name": "Mosquée Ibn Khaldoun",
+        "lon": 5.0839355,
+        "lat": 36.7514616,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q125127220",
+    "name": "mosquée Ibn Toumert",
+    "names": {
+      "ar": "مسجد ابن تومرت",
+      "fr": "mosquée Ibn Toumert",
+      "en": "Ibn Toumert Mosque"
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Oued Ghir",
+    "commune_ar": "وادي غير",
+    "latitude": 36.7140809,
+    "longitude": 5.0206084,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q125127220",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4067884,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Mosque in Algeria",
+      "fr": "mosquée en Algérie",
+      "ar": "مسجد في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q125127220",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D9%84%D8%A7%D9%84%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Mellala_Mosque"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q125127220",
+        "url": "https://www.wikidata.org/wiki/Q125127220",
+        "name": "mosquée Ibn Toumert",
+        "lon": 5.0206084,
+        "lat": 36.7140809,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Mosquée Ibn Toumert, Mellala, Oued Ghir.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_Ibn_Toumert,_Mellala,_Oued_Ghir.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mosqu%C3%A9e_Ibn_Toumert%2C_Mellala%2C_Oued_Ghir.jpg/960px-Mosqu%C3%A9e_Ibn_Toumert%2C_Mellala%2C_Oued_Ghir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Indif",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/83/Mosqu%C3%A9e_Ibn_Toumert%2C_Mellala%2C_Oued_Ghir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "471a5f86d88b1ced5d91c1efcda6b34ac33aafb9c3c9f61ff662882b0c5f0de3",
+      "width": 960,
+      "height": 723,
+      "path": "images/Q125127220.jpg"
+    },
+    "image_path": "images/Q125127220.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mosqu%C3%A9e_Ibn_Toumert%2C_Mellala%2C_Oued_Ghir.jpg/960px-Mosqu%C3%A9e_Ibn_Toumert%2C_Mellala%2C_Oued_Ghir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-cascade-de-msid-el-bab-wp9a",
+    "name": "Cascade de msid el bab",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Béjaïa",
+    "commune_ar": "بجاية",
+    "latitude": 36.7807916,
+    "longitude": 5.0477816,
+    "coordinate_source": "https://dotryvisit.com/bejaia/p/cascade-de-msid-el-bab-wp9a",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 2094122,
+    "category": "waterfall",
+    "category_labels": {
+      "en": "Waterfall",
+      "fr": "Cascade",
+      "ar": "شلال"
+    },
+    "description": {
+      "en": "Cascade de msid el bab — waterfall in Béjaïa, Algeria.",
+      "fr": "Cascade de msid el bab — cascade à Béjaïa, Algérie.",
+      "ar": "Cascade de msid el bab — شلال في بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-cascade-de-msid-el-bab-wp9a",
+        "url": "https://dotryvisit.com/bejaia/p/cascade-de-msid-el-bab-wp9a",
+        "name": "Cascade de msid el bab",
+        "lon": 5.0477816,
+        "lat": 36.7807916,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": 4.5,
+    "review_count": 24,
+    "review_count_display": "24",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/bejaia/p/cascade-de-msid-el-bab-wp9a",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 9.0,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:(Mcid Lbab) Park of Gouraya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:(Mcid_Lbab)_Park_of_Gouraya.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%28Mcid_Lbab%29_Park_of_Gouraya.jpg/960px-%28Mcid_Lbab%29_Park_of_Gouraya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yullaw",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%28Mcid_Lbab%29_Park_of_Gouraya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "f8f15f5e850848f7ae76f48ac6e24a8d7a690d839064d3d01d1ba10382034aa8",
+      "width": 960,
+      "height": 720,
+      "path": "images/dtv-cascade-de-msid-el-bab-wp9a.jpg"
+    },
+    "image_path": "images/dtv-cascade-de-msid-el-bab-wp9a.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%28Mcid_Lbab%29_Park_of_Gouraya.jpg/960px-%28Mcid_Lbab%29_Park_of_Gouraya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5035652722",
+    "name": "Cascade Zentout",
+    "names": {
+      "ar": "شلالات زينتوت",
+      "fr": "Cascade Zentout",
+      "en": "Zentout waterfall"
+    },
+    "aliases": [
+      "شلالات زينتوت"
+    ],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Tamridjet",
+    "commune_ar": "ثامريجث",
+    "latitude": 36.5724708,
+    "longitude": 5.408383,
+    "coordinate_source": "https://www.openstreetmap.org/node/5035652722",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 1283404,
+    "category": "waterfall",
+    "category_labels": {
+      "en": "Waterfall",
+      "fr": "Cascade",
+      "ar": "شلال"
+    },
+    "description": {
+      "en": "Zentout waterfall — waterfall in Tamridjet, Béjaïa, Algeria.",
+      "fr": "Cascade Zentout — cascade à Tamridjet, Béjaïa, Algérie.",
+      "ar": "شلالات زينتوت — شلال في ثامريجث، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "waterway": "waterfall"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5035652722",
+        "url": "https://www.openstreetmap.org/node/5035652722",
+        "name": "شلالات زينتوت",
+        "lon": 5.408383,
+        "lat": 36.5724708,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 4,
+      "other_family_count": 2,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w803599383",
+    "name": "Parc zoologique Keffous",
+    "names": {
+      "ar": "حديقة الحيوانات كفوس",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "06",
+    "wilaya": "Béjaïa",
+    "wilaya_ar": "بجاية",
+    "legacy_wilaya_code": "06",
+    "commune": "Akbou",
+    "commune_ar": "آقبو",
+    "latitude": 36.4725833,
+    "longitude": 4.5354643,
+    "coordinate_source": "https://www.openstreetmap.org/way/803599383",
+    "wilaya_osm_relation": 1278765,
+    "commune_osm_relation": 4069688,
+    "category": "zoo",
+    "category_labels": {
+      "en": "Wildlife park or aquarium",
+      "fr": "Parc animalier ou aquarium",
+      "ar": "حديقة حيوانات أو أكواريوم"
+    },
+    "description": {
+      "en": "Parc zoologique Keffous — wildlife park or aquarium in Akbou, Béjaïa, Algeria.",
+      "fr": "Parc zoologique Keffous — parc animalier ou aquarium à Akbou, Béjaïa, Algérie.",
+      "ar": "حديقة الحيوانات كفوس — حديقة حيوانات أو أكواريوم في آقبو، بجاية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "wildlife",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "zoo"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w803599383",
+        "url": "https://www.openstreetmap.org/way/803599383",
+        "name": "Parc zoologique Keffous",
+        "lon": 4.5354643,
+        "lat": 36.4725833,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

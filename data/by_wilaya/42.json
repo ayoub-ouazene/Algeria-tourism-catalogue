@@ -1,0 +1,5698 @@
+[
+  {
+    "id": "Q28969520",
+    "name": "amphithéâtre de Tipaza",
+    "names": {
+      "ar": null,
+      "fr": "amphithéâtre de Tipaza",
+      "en": "Tipaza amphitheatre"
+    },
+    "aliases": [
+      "Amphithéâtre Romain"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.593,
+    "longitude": 2.445,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q28969520",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Roman amphitheatre in Tipaza, Algeria",
+      "fr": "amphithéâtre romaine de Tipaza, Algérie",
+      "ar": "amphithéâtre de Tipaza — موقع أثري في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q28969520",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "ruins",
+      "wikidata": "Q28969520"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q28969520",
+        "url": "https://www.wikidata.org/wiki/Q28969520",
+        "name": "amphithéâtre de Tipaza",
+        "lon": 2.445,
+        "lat": 36.593,
+        "types": [
+          "Q7362268",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w266408729",
+        "url": "https://www.openstreetmap.org/way/266408729",
+        "name": "Amphithéâtre Romain",
+        "lon": 2.4455089,
+        "lat": 36.593147,
+        "distance_m": 48
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q1309531",
+    "name": "Césarée de Maurétanie",
+    "names": {
+      "ar": "قيصرية موريطنية",
+      "fr": "Césarée de Maurétanie",
+      "en": "Caesarea of Mauretania"
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.607284,
+    "longitude": 2.186828,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1309531",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient city of Algeria",
+      "fr": "ancienne ville d'Algérie",
+      "ar": "مدينة قديمة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1309531",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9_%D9%85%D9%88%D8%B1%D9%8A%D8%B7%D9%86%D9%8A%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Caesarea_in_Mauretania",
+      "fr": "https://fr.wikipedia.org/wiki/C%C3%A9sar%C3%A9e_de_Maur%C3%A9tanie"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "ruins",
+      "wikidata": "Q1309531",
+      "wikipedia": "fr:Césarée de Maurétanie"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1309531",
+        "url": "https://www.wikidata.org/wiki/Q1309531",
+        "name": "Césarée de Maurétanie",
+        "lon": 2.186828,
+        "lat": 36.607284,
+        "types": [
+          "Q15661340",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w172032689",
+        "url": "https://www.openstreetmap.org/way/172032689",
+        "name": "Césarée de Maurétanie",
+        "lon": 2.186843,
+        "lat": 36.6074461,
+        "distance_m": 18
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Forum cherchell.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Forum_cherchell.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Forum_cherchell.JPG/960px-Forum_cherchell.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Forum_cherchell.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "1e506a83f9bf67fb1a3bc3563fc99347fceb931676d8e74a3d3a288715d1ee71",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q1309531.jpg"
+    },
+    "image_path": "images/Q1309531.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Forum_cherchell.JPG/960px-Forum_cherchell.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3301866",
+    "name": "mausolée royal de Maurétanie",
+    "names": {
+      "ar": "الضريح الملكي الموريطني",
+      "fr": "mausolée royal de Maurétanie",
+      "en": "Royal Mausoleum of Mauretania"
+    },
+    "aliases": [
+      "Royal Mausoleum of Mauretania"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Sidi Rached",
+    "commune_ar": "سيدي راشد",
+    "latitude": 36.5747222,
+    "longitude": 2.5533333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3301866",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2305517,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "mausoleums in Algeria",
+      "fr": "monument en Algérie",
+      "ar": "موقع أثري في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3301866",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%AD_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A_%D8%A7%D9%84%D9%85%D9%88%D8%B1%D9%8A%D8%B7%D9%86%D9%8A",
+      "en": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania",
+      "fr": "https://fr.wikipedia.org/wiki/Mausol%C3%A9e_royal_de_Maur%C3%A9tanie"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3301866",
+        "url": "https://www.wikidata.org/wiki/Q3301866",
+        "name": "mausolée royal de Maurétanie",
+        "lon": 2.5533333,
+        "lat": 36.5747222,
+        "types": [
+          "Q162875",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-5dd1db0f93481795",
+        "url": "https://en.wikivoyage.org/wiki/Tipaza",
+        "name": "Royal Mausoleum of Mauretania",
+        "lon": 2.5528,
+        "lat": 36.57497,
+        "distance_m": 55
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/tipasa-wilaya/",
+        "name": "Mausolée royal maurétanien"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Royal Mausoleum of Mauretania 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Mausoleum_of_Mauretania_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Royal_Mausoleum_of_Mauretania_01.jpg/960px-Royal_Mausoleum_of_Mauretania_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Royal_Mausoleum_of_Mauretania_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "6bca05ad702467d34364fd6be2ed1c58e8e8b5c96d36730443314de5aba46a34",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q3301866.jpg"
+    },
+    "image_path": "images/Q3301866.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Royal_Mausoleum_of_Mauretania_01.jpg/960px-Royal_Mausoleum_of_Mauretania_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q129992260",
+    "name": "Théâtre romain de Tipasa",
+    "names": {
+      "ar": null,
+      "fr": "Théâtre romain de Tipasa",
+      "en": "Roman Theater of Tipasa"
+    },
+    "aliases": [
+      "Théâtre Romain"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.592655,
+    "longitude": 2.441703,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q129992260",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Roman Theater of Tipasa — archaeological site in Tipaza, Algeria.",
+      "fr": "théâtre romain de Tipasa, en Algérie",
+      "ar": "Théâtre romain de Tipasa — موقع أثري في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q129992260",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_romain_de_Tipasa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "ruins",
+      "wikidata": "Q129992260"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q129992260",
+        "url": "https://www.wikidata.org/wiki/Q129992260",
+        "name": "Théâtre romain de Tipasa",
+        "lon": 2.441703,
+        "lat": 36.592655,
+        "types": [
+          "Q19757"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w266408727",
+        "url": "https://www.openstreetmap.org/way/266408727",
+        "name": "Théâtre Romain",
+        "lon": 2.441665,
+        "lat": 36.5926845,
+        "distance_m": 5
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Restes du Théâtre Romain de Tipasa - بقايا المسرح الروماني في تيبازا.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Restes_du_Th%C3%A9%C3%A2tre_Romain_de_Tipasa_-_%D8%A8%D9%82%D8%A7%D9%8A%D8%A7_%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A_%D9%81%D9%8A_%D8%AA%D9%8A%D8%A8%D8%A7%D8%B2%D8%A7.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Restes_du_Th%C3%A9%C3%A2tre_Romain_de_Tipasa_-_%D8%A8%D9%82%D8%A7%D9%8A%D8%A7_%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A_%D9%81%D9%8A_%D8%AA%D9%8A%D8%A8%D8%A7%D8%B2%D8%A7.jpg/960px-Restes_du_Th%C3%A9%C3%A2tre_Romain_de_Tipasa_-_%D8%A8%D9%82%D8%A7%D9%8A%D8%A7_%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A_%D9%81%D9%8A_%D8%AA%D9%8A%D8%A8%D8%A7%D8%B2%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Lamine Bensaou",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Restes_du_Th%C3%A9%C3%A2tre_Romain_de_Tipasa_-_%D8%A8%D9%82%D8%A7%D9%8A%D8%A7_%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A_%D9%81%D9%8A_%D8%AA%D9%8A%D8%A8%D8%A7%D8%B2%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "5019cf589594da7b8a6a2c6b5e4abd4e62ce039aafc2fa21db18a60bc50d9033",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q129992260.jpg"
+    },
+    "image_path": "images/Q129992260.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Restes_du_Th%C3%A9%C3%A2tre_Romain_de_Tipasa_-_%D8%A8%D9%82%D8%A7%D9%8A%D8%A7_%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A_%D9%81%D9%8A_%D8%AA%D9%8A%D8%A8%D8%A7%D8%B2%D8%A7.jpg/960px-Restes_du_Th%C3%A9%C3%A2tre_Romain_de_Tipasa_-_%D8%A8%D9%82%D8%A7%D9%8A%D8%A7_%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A_%D9%81%D9%8A_%D8%AA%D9%8A%D8%A8%D8%A7%D8%B2%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3529269",
+    "name": "Tipasa de Maurétanie",
+    "names": {
+      "ar": "تيبازة الموريطنية",
+      "fr": "Tipasa de Maurétanie",
+      "en": "Tipasa"
+    },
+    "aliases": [
+      "Ruines Romaines de Tipaza",
+      "Tipasa"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.594243,
+    "longitude": 2.441918,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3529269",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "World Heritage Site UNESCO World Heritage since 1982.",
+      "fr": "ruines d'une ville romaine près de Tipaza en Algérie Patrimoine mondial de l’UNESCO depuis 1982.",
+      "ar": "تيبازة الموريطنية — موقع أثري في تيبازة، الجزائر. مدرج في قائمة اليونسكو للتراث العالمي منذ 1982."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3529269",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D8%A8%D8%A7%D8%B2%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%B1%D9%8A%D8%B7%D9%86%D9%8A%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Tipasa",
+      "fr": "https://fr.wikipedia.org/wiki/Tipasa_de_Maur%C3%A9tanie"
+    },
+    "unesco_id": "193",
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "heritage": "1",
+      "leisure": "park",
+      "wikidata": "Q3529269",
+      "wikipedia": "fr:Tipasa de Maurétanie"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3529269",
+        "url": "https://www.wikidata.org/wiki/Q3529269",
+        "name": "Tipasa de Maurétanie",
+        "lon": 2.441918,
+        "lat": 36.594243,
+        "types": [
+          "Q15661340",
+          "Q756780",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w171552738",
+        "url": "https://www.openstreetmap.org/way/171552738",
+        "name": "Ruines Romaines de Tipaza",
+        "lon": 2.4402027,
+        "lat": 36.5946286,
+        "distance_m": 159
+      },
+      {
+        "provider": "unesco",
+        "id": "193",
+        "url": "https://whc.unesco.org/en/list/193",
+        "name": "Tipasa",
+        "lon": 2.4433889,
+        "lat": 36.5939722,
+        "year": "1982",
+        "distance_m": 135
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/tipasa-wilaya/",
+        "name": "Ruines romaines de Tipaza"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:View of Tipasa 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Tipasa_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/View_of_Tipasa_01.jpg/960px-View_of_Tipasa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/View_of_Tipasa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "38091d8f97553d27a2b31664edd217cf9b2a4c2f9f3294795b366c526249a078",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q3529269.jpg"
+    },
+    "image_path": "images/Q3529269.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/View_of_Tipasa_01.jpg/960px-View_of_Tipasa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "world_heritage",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q142388257",
+    "name": "Villa of the frescoes",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Villa of the frescoes"
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.5947971,
+    "longitude": 2.4439004,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q142388257",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Villa of the frescoes — archaeological site in Tipaza, Algeria.",
+      "fr": "Villa of the frescoes — site archéologique à Tipaza, Algérie.",
+      "ar": "Villa of the frescoes — موقع أثري في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q142388257",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q142388257",
+        "url": "https://www.wikidata.org/wiki/Q142388257",
+        "name": "Villa of the frescoes",
+        "lon": 2.4439004,
+        "lat": 36.5947971,
+        "types": [
+          "Q918230"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://www.top-rated.online/countries/Algeria/cities/Algeria/%40tourist_attraction/top-rated"
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 135,
+    "review_count_display": "135",
+    "rating_provider": "Top-Rated.Online",
+    "rating_source": "https://www.top-rated.online/countries/Algeria/cities/Algeria/%40tourist_attraction/top-rated",
+    "rating_as_of": null,
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": null,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q2962667",
+    "name": "Chenoua",
+    "names": {
+      "ar": null,
+      "fr": "Chenoua",
+      "en": null
+    },
+    "aliases": [
+      "Chenoua Plage"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.6034,
+    "longitude": 2.4103,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2962667",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Chenoua — beach in Tipaza, Algeria.",
+      "fr": "plage en Algérie",
+      "ar": "شاطئ في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q2962667",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Chenoua_(plage)"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach",
+      "wikidata": "Q2962667",
+      "wikipedia": "fr:Chenoua (plage)"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2962667",
+        "url": "https://www.wikidata.org/wiki/Q2962667",
+        "name": "Chenoua",
+        "lon": 2.4103,
+        "lat": 36.6034,
+        "types": [
+          "Q40080"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w607489388",
+        "url": "https://www.openstreetmap.org/way/607489388",
+        "name": "Chenoua Plage",
+        "lon": 2.4112726,
+        "lat": 36.6029129,
+        "distance_m": 102
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Plage Chenoua.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Plage_Chenoua.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Plage_Chenoua.jpg/960px-Plage_Chenoua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/70/Plage_Chenoua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "2ce429d4401c8ef8b87eb5c8b2d164abef0a33a3d840d5d4905039a97998b254",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q2962667.jpg"
+    },
+    "image_path": "images/Q2962667.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Plage_Chenoua.jpg/960px-Plage_Chenoua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q22683738",
+    "name": "phare de Cherchell",
+    "names": {
+      "ar": "منارة شرشال",
+      "fr": "phare de Cherchell",
+      "en": "Fort Joinville Lighthouse"
+    },
+    "aliases": [
+      "Phare de Cherchell"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.61167,
+    "longitude": 2.18806,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q22683738",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "lighthouse",
+    "category_labels": {
+      "en": "Lighthouse",
+      "fr": "Phare",
+      "ar": "منارة بحرية"
+    },
+    "description": {
+      "en": "lighthouse in Cherchell, Algeria",
+      "fr": "bâtiment en Afrique",
+      "ar": "منارة في شرشال، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q22683738",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%B4%D8%B1%D8%B4%D8%A7%D9%84",
+      "fr": "https://fr.wikipedia.org/wiki/Phare_de_Cherchell"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q22683738",
+      "wikipedia": "ar:منارة شرشال"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q22683738",
+        "url": "https://www.wikidata.org/wiki/Q22683738",
+        "name": "phare de Cherchell",
+        "lon": 2.18806,
+        "lat": 36.61167,
+        "types": [
+          "Q39715"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n2991541172",
+        "url": "https://www.openstreetmap.org/node/2991541172",
+        "name": "Phare de Cherchell",
+        "lon": 2.1880247,
+        "lat": 36.6114961,
+        "distance_m": 20
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 2,
+      "other_family_count": 24,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Le phare - panoramio.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_phare_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Le_phare_-_panoramio.jpg/960px-Le_phare_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "habib kaki",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Le_phare_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "01891e67e20bc071e43ba88f064f69cfe6d04bdbd5cdd0f3210104be1b6754d2",
+      "width": 960,
+      "height": 699,
+      "path": "images/Q22683738.jpg"
+    },
+    "image_path": "images/Q22683738.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Le_phare_-_panoramio.jpg/960px-Le_phare_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23013096",
+    "name": "phare de Tipaza",
+    "names": {
+      "ar": "منارة تيبازة",
+      "fr": "phare de Tipaza",
+      "en": "Tipaza Lighthouse"
+    },
+    "aliases": [
+      "Phare de Tipaza"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.5972,
+    "longitude": 2.44778,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23013096",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "lighthouse",
+    "category_labels": {
+      "en": "Lighthouse",
+      "fr": "Phare",
+      "ar": "منارة بحرية"
+    },
+    "description": {
+      "en": "lighthouse in Algeria",
+      "fr": "bâtiment en Afrique",
+      "ar": "منارة في تيبازة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q23013096",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%AA%D9%8A%D8%A8%D8%A7%D8%B2%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/Phare_de_Tipaza"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q23013096",
+      "wikipedia": "ar:منارة تيبازة"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23013096",
+        "url": "https://www.wikidata.org/wiki/Q23013096",
+        "name": "phare de Tipaza",
+        "lon": 2.44778,
+        "lat": 36.5972,
+        "types": [
+          "Q39715"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n2720663157",
+        "url": "https://www.openstreetmap.org/node/2720663157",
+        "name": "Phare de Tipaza",
+        "lon": 2.4476043,
+        "lat": 36.5969955,
+        "distance_m": 28
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 2,
+      "other_family_count": 24,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Phare de Tipaza.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Phare_de_Tipaza.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Phare_de_Tipaza.JPG/960px-Phare_de_Tipaza.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Phare_de_Tipaza.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "b01cf3e7527eba9bce4d41b92ec698c5b07fc30f9dd3eeb08026be99fa7382e2",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q23013096.jpg"
+    },
+    "image_path": "images/Q23013096.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Phare_de_Tipaza.JPG/960px-Phare_de_Tipaza.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q12238638",
+    "name": "Musée de Tipasa",
+    "names": {
+      "ar": "متحف تيبازة",
+      "fr": "Musée de Tipasa",
+      "en": null
+    },
+    "aliases": [
+      "Musée archéologique de Tipaza"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.5930833,
+    "longitude": 2.4485222,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q12238638",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée de Tipasa — museum in Tipaza, Algeria.",
+      "fr": "musée en Algérie",
+      "ar": "متحف في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q12238638",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%AA%D9%8A%D8%A8%D8%A7%D8%B2%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_Tipasa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": "09:00-17:00",
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q12238638",
+        "url": "https://www.wikidata.org/wiki/Q12238638",
+        "name": "Musée de Tipasa",
+        "lon": 2.4485222,
+        "lat": 36.5930833,
+        "types": [
+          "Q3329412"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w295797151",
+        "url": "https://www.openstreetmap.org/way/295797151",
+        "name": "Musée archéologique de Tipaza",
+        "lon": 2.4486119,
+        "lat": 36.5930838,
+        "distance_m": 8
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Musée archéologique de Tipasa 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_arch%C3%A9ologique_de_Tipasa_2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mus%C3%A9e_arch%C3%A9ologique_de_Tipasa_2.jpg/960px-Mus%C3%A9e_arch%C3%A9ologique_de_Tipasa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Kingdz16",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Mus%C3%A9e_arch%C3%A9ologique_de_Tipasa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "828a74fbfda566b172f2b4ad1d4cd9baa93a023e9ef390acd6a902ed0f20bea9",
+      "width": 960,
+      "height": 1138,
+      "path": "images/Q12238638.jpg"
+    },
+    "image_path": "images/Q12238638.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mus%C3%A9e_arch%C3%A9ologique_de_Tipasa_2.jpg/960px-Mus%C3%A9e_arch%C3%A9ologique_de_Tipasa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q4785393",
+    "name": "musée public national de Cherchell",
+    "names": {
+      "ar": "المتحف العمومي الوطني بشرشال",
+      "fr": "musée public national de Cherchell",
+      "en": "Archaeological Museum of Cherchell"
+    },
+    "aliases": [
+      "Archaeological Museum of Cherchell",
+      "Musée Archéologique de Cherchell"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.6083333,
+    "longitude": 2.19125,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q4785393",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Archaeological museums in Algeria.",
+      "fr": "musée archéologique algérien",
+      "ar": "متحف أثري في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q4785393",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%B4%D8%B1%D8%B4%D8%A7%D9%84",
+      "en": "https://en.wikipedia.org/wiki/Archaeological_Museum_of_Cherchell",
+      "fr": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_public_national_de_Cherchell"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q4785393",
+      "wikipedia": "en:Archaeological Museum of Cherchell"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q4785393",
+        "url": "https://www.wikidata.org/wiki/Q4785393",
+        "name": "musée public national de Cherchell",
+        "lon": 2.19125,
+        "lat": 36.6083333,
+        "types": [
+          "Q3329412"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n4832565326",
+        "url": "https://www.openstreetmap.org/node/4832565326",
+        "name": "Archaeological Museum of Cherchell",
+        "lon": 2.2014234,
+        "lat": 36.5979931,
+        "distance_m": 1465
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w172032743",
+        "url": "https://www.openstreetmap.org/way/172032743",
+        "name": "Musée Archéologique de Cherchell",
+        "lon": 2.1913337,
+        "lat": 36.6083363,
+        "distance_m": 7
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Cherchell Musée.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cherchell_Mus%C3%A9e.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Cherchell_Mus%C3%A9e.jpg/960px-Cherchell_Mus%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Dalbera / J.P. Dalbéra from Nice, France",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/69/Cherchell_Mus%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "2efec6a843009541b61b52212908d432b9b639210a4ea60a3834590ab7da9e8c",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q4785393.jpg"
+    },
+    "image_path": "images/Q4785393.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Cherchell_Mus%C3%A9e.jpg/960px-Cherchell_Mus%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q21028732",
+    "name": "aqueduc de Cherchell",
+    "names": {
+      "ar": null,
+      "fr": "aqueduc de Cherchell",
+      "en": "aqueduct of Cherchell"
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.6069444,
+    "longitude": 2.1966667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q21028732",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Aqueduct in Algeria",
+      "fr": "aqueduc en Algérie",
+      "ar": "aqueduc de Cherchell — موقع أثري في شرشال، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q21028732",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Aqueduc_de_Cherchell"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q21028732",
+        "url": "https://www.wikidata.org/wiki/Q21028732",
+        "name": "aqueduc de Cherchell",
+        "lon": 2.1966667,
+        "lat": 36.6069444,
+        "types": [
+          "Q474",
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Algérie.Cherchell.Aqueduc Romain.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie.Cherchell.Aqueduc_Romain.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Alg%C3%A9rie.Cherchell.Aqueduc_Romain.jpg/960px-Alg%C3%A9rie.Cherchell.Aqueduc_Romain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Alg%C3%A9rie.Cherchell.Aqueduc_Romain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "2768b70dcfef539ea58e115878d771b3cca0bc369d579827d7cdb236e44d337f",
+      "width": 960,
+      "height": 608,
+      "path": "images/Q21028732.jpg"
+    },
+    "image_path": "images/Q21028732.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Alg%C3%A9rie.Cherchell.Aqueduc_Romain.jpg/960px-Alg%C3%A9rie.Cherchell.Aqueduc_Romain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q141308716",
+    "name": "Basilique Saints-Pierre-et-Paul de Tipasa",
+    "names": {
+      "ar": null,
+      "fr": "Basilique Saints-Pierre-et-Paul de Tipasa",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.5930556,
+    "longitude": 2.4430556,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q141308716",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Basilique Saints-Pierre-et-Paul de Tipasa — archaeological site in Tipaza, Algeria.",
+      "fr": "édifice chrétien antique situé à Tipasa de Maurétanie, dans l'actuelle wilaya de Tipaza, en Algérie",
+      "ar": "Basilique Saints-Pierre-et-Paul de Tipasa — موقع أثري في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q141308716",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Basilique_Saints-Pierre-et-Paul_de_Tipasa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q141308716",
+        "url": "https://www.wikidata.org/wiki/Q141308716",
+        "name": "Basilique Saints-Pierre-et-Paul de Tipasa",
+        "lon": 2.4430556,
+        "lat": 36.5930556,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q109017684",
+    "name": "Breshk",
+    "names": {
+      "ar": "برشك",
+      "fr": "Breshk",
+      "en": "Breshk"
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Gouraya",
+    "commune_ar": "قوراية",
+    "latitude": 36.567426,
+    "longitude": 1.904926,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q109017684",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2614802,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "archaeological site",
+      "fr": "ancienne ville portuaire médiévale, située sur l'emplacement de la cité antique Gunugu, dans la wilaya de Tipaza, en Algérie.",
+      "ar": "برشك — موقع أثري في قوراية، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q109017684",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%B4%D9%83",
+      "en": "https://en.wikipedia.org/wiki/Breshk",
+      "fr": "https://fr.wikipedia.org/wiki/Breshk"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q109017684",
+        "url": "https://www.wikidata.org/wiki/Q109017684",
+        "name": "Breshk",
+        "lon": 1.904926,
+        "lat": 36.567426,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Plage Sidi Brahem Gouraya, W. Tipaza.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Plage_Sidi_Brahem_Gouraya,_W._Tipaza.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Plage_Sidi_Brahem_Gouraya%2C_W._Tipaza.jpg/960px-Plage_Sidi_Brahem_Gouraya%2C_W._Tipaza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "MohamedMtec",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Plage_Sidi_Brahem_Gouraya%2C_W._Tipaza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "2ab8871438ca0e7fb7936c180f62d355ce88d25f9d98753bae6b7cf8d921ef6f",
+      "width": 960,
+      "height": 540,
+      "path": "images/Q109017684.jpg"
+    },
+    "image_path": "images/Q109017684.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Plage_Sidi_Brahem_Gouraya%2C_W._Tipaza.jpg/960px-Plage_Sidi_Brahem_Gouraya%2C_W._Tipaza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q28495167",
+    "name": "Cirque de Cherchell",
+    "names": {
+      "ar": null,
+      "fr": "Cirque de Cherchell",
+      "en": "Cherchell amphitheatre"
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.6069444,
+    "longitude": 2.1966667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q28495167",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Roman amphitheatre in Cherchell, Algeria",
+      "fr": "monument en Algérie",
+      "ar": "Cirque de Cherchell — موقع أثري في شرشال، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q28495167",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Cirque_de_Cherchell"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q28495167",
+        "url": "https://www.wikidata.org/wiki/Q28495167",
+        "name": "Cirque de Cherchell",
+        "lon": 2.1966667,
+        "lat": 36.6069444,
+        "types": [
+          "Q14752696",
+          "Q7362268"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Théâtre Cherchell.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_Cherchell.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Th%C3%A9%C3%A2tre_Cherchell.jpg/960px-Th%C3%A9%C3%A2tre_Cherchell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Th%C3%A9%C3%A2tre_Cherchell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "36e2afcd4a649bf5f33fa3e333fc41045945ca520ecdb15c4869421e0ebcbeb0",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q28495167.jpg"
+    },
+    "image_path": "images/Q28495167.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Th%C3%A9%C3%A2tre_Cherchell.jpg/960px-Th%C3%A9%C3%A2tre_Cherchell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1578367495",
+    "name": "Eastern Tipaza Roman Archaeological Site",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.5939295,
+    "longitude": 2.4586855,
+    "coordinate_source": "https://www.openstreetmap.org/way/1578367495",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Eastern Tipaza Roman Archaeological Site — archaeological site in Tipaza, Algeria.",
+      "fr": "Eastern Tipaza Roman Archaeological Site — site archéologique à Tipaza, Algérie.",
+      "ar": "Eastern Tipaza Roman Archaeological Site — موقع أثري في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "leisure": "park"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1578367495",
+        "url": "https://www.openstreetmap.org/way/1578367495",
+        "name": "Eastern Tipaza Roman Archaeological Site",
+        "lon": 2.4586855,
+        "lat": 36.5939295,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w266408728",
+    "name": "Nymphes Water Fountain Ruins",
+    "names": {
+      "ar": null,
+      "fr": "Nymphes Water Fountain Ruins",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.5926769,
+    "longitude": 2.4428374,
+    "coordinate_source": "https://www.openstreetmap.org/way/266408728",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Nymphes Water Fountain Ruins — archaeological site in Tipaza, Algeria.",
+      "fr": "Nymphes Water Fountain Ruins — site archéologique à Tipaza, Algérie.",
+      "ar": "Nymphes Water Fountain Ruins — موقع أثري في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "ruins"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w266408728",
+        "url": "https://www.openstreetmap.org/way/266408728",
+        "name": "Nymphes Water Fountain Ruins",
+        "lon": 2.4428374,
+        "lat": 36.5926769,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q56194629",
+    "name": "Théâtre romain de Cherchell",
+    "names": {
+      "ar": null,
+      "fr": "Théâtre romain de Cherchell",
+      "en": "Roman Theatre of Caesarea"
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.605,
+    "longitude": 2.1902778,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q56194629",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient Roman theatre in Cherchell, Algeria",
+      "fr": "Théâtre romain en Algérie",
+      "ar": "Théâtre romain de Cherchell — موقع أثري في شرشال، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q56194629",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Amphith%C3%A9%C3%A2tre_de_Cherchell"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q56194629",
+        "url": "https://www.wikidata.org/wiki/Q56194629",
+        "name": "Théâtre romain de Cherchell",
+        "lon": 2.1902778,
+        "lat": 36.605,
+        "types": [
+          "Q14752696",
+          "Q19757"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w267273688",
+    "name": "Ben ouda",
+    "names": {
+      "ar": "شاطىء بن عودة",
+      "fr": "Ben ouda",
+      "en": "Plage ben ouda"
+    },
+    "aliases": [
+      "شاطىء بن عودة"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.6401149,
+    "longitude": 2.3321911,
+    "coordinate_source": "https://www.openstreetmap.org/way/267273688",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage ben ouda — beach in Tipaza, Algeria.",
+      "fr": "Ben ouda — plage à Tipaza, Algérie.",
+      "ar": "شاطىء بن عودة — شاطئ في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w267273688",
+        "url": "https://www.openstreetmap.org/way/267273688",
+        "name": "شاطىء بن عودة",
+        "lon": 2.3321911,
+        "lat": 36.6401149,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5113229821",
+    "name": "Plage berar",
+    "names": {
+      "ar": "Plage berar",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Aïn Tagourait",
+    "commune_ar": "عين تقورايت",
+    "latitude": 36.5939699,
+    "longitude": 2.5646426,
+    "coordinate_source": "https://www.openstreetmap.org/node/5113229821",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2305516,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage berar — beach in Aïn Tagourait, Tipaza, Algeria.",
+      "fr": "Plage berar — plage à Aïn Tagourait, Tipaza, Algérie.",
+      "ar": "Plage berar — شاطئ في عين تقورايت، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5113229821",
+        "url": "https://www.openstreetmap.org/node/5113229821",
+        "name": "Plage berar",
+        "lon": 2.5646426,
+        "lat": 36.5939699,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w267273686",
+    "name": "Plage bleue",
+    "names": {
+      "ar": "الشاطئ الأزرق",
+      "fr": "Plage bleue",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.6414969,
+    "longitude": 2.3440406,
+    "coordinate_source": "https://www.openstreetmap.org/way/267273686",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage bleue — beach in Tipaza, Algeria.",
+      "fr": "Plage bleue — plage à Tipaza, Algérie.",
+      "ar": "الشاطئ الأزرق — شاطئ في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w267273686",
+        "url": "https://www.openstreetmap.org/way/267273686",
+        "name": "Plage bleue",
+        "lon": 2.3440406,
+        "lat": 36.6414969,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w173109939",
+    "name": "Plage CET",
+    "names": {
+      "ar": null,
+      "fr": "Plage CET",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.5924463,
+    "longitude": 2.4787409,
+    "coordinate_source": "https://www.openstreetmap.org/way/173109939",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage CET — beach in Tipaza, Algeria.",
+      "fr": "Plage CET — plage à Tipaza, Algérie.",
+      "ar": "Plage CET — شاطئ في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w173109939",
+        "url": "https://www.openstreetmap.org/way/173109939",
+        "name": "Plage CET",
+        "lon": 2.4787409,
+        "lat": 36.5924463,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w307600877",
+    "name": "Plage Chenoua",
+    "names": {
+      "ar": null,
+      "fr": "Plage Chenoua",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.5961472,
+    "longitude": 2.4252265,
+    "coordinate_source": "https://www.openstreetmap.org/way/307600877",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Chenoua — beach in Tipaza, Algeria.",
+      "fr": "Plage Chenoua — plage à Tipaza, Algérie.",
+      "ar": "Plage Chenoua — شاطئ في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w307600877",
+        "url": "https://www.openstreetmap.org/way/307600877",
+        "name": "Plage Chenoua",
+        "lon": 2.4252265,
+        "lat": 36.5961472,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Chenoua plage 1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chenoua_plage_1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Chenoua_plage_1.jpg/960px-Chenoua_plage_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Wladelkhadra",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Chenoua_plage_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "58e9f97670c65d0e545d55a5781348005083c6c98fe620d4e18e15cf3a2875bc",
+      "width": 960,
+      "height": 720,
+      "path": "images/osm-w307600877.jpg"
+    },
+    "image_path": "images/osm-w307600877.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Chenoua_plage_1.jpg/960px-Chenoua_plage_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23843915",
+    "name": "Plage Commandant Bounaâma",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Plage Commandant Bounaâma"
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Gouraya",
+    "commune_ar": "قوراية",
+    "latitude": 36.5694444,
+    "longitude": 1.9444444,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23843915",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2614802,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Commandant Bounaâma — beach in Gouraya, Tipaza, Algeria.",
+      "fr": "Plage Commandant Bounaâma — plage à Gouraya, Tipaza, Algérie.",
+      "ar": "شاطئ في ولاية تيبازة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23843915",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23843915",
+        "url": "https://www.wikidata.org/wiki/Q23843915",
+        "name": "Plage Commandant Bounaâma",
+        "lon": 1.9444444,
+        "lat": 36.5694444,
+        "types": [
+          "Q40080"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-7492072",
+        "url": "https://www.geonames.org/7492072",
+        "name": "Plage Commandant Bounaâma",
+        "lon": 1.94439,
+        "lat": 36.56954,
+        "code": "BCH",
+        "distance_m": 12
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1017154574",
+    "name": "Plage Damous trax",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Damous",
+    "commune_ar": "الداموس",
+    "latitude": 36.5554257,
+    "longitude": 1.7341044,
+    "coordinate_source": "https://www.openstreetmap.org/way/1017154574",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2609923,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Damous trax — beach in Damous, Tipaza, Algeria.",
+      "fr": "Plage Damous trax — plage à Damous, Tipaza, Algérie.",
+      "ar": "Plage Damous trax — شاطئ في الداموس، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1017154574",
+        "url": "https://www.openstreetmap.org/way/1017154574",
+        "name": "Plage Damous trax",
+        "lon": 1.7341044,
+        "lat": 36.5554257,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w171947829",
+    "name": "Plage de Oued El Bellaa",
+    "names": {
+      "ar": "شاطئ واد البلاع",
+      "fr": "Plage de Oued El Bellaa",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.6136795,
+    "longitude": 2.2305276,
+    "coordinate_source": "https://www.openstreetmap.org/way/171947829",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage de Oued El Bellaa — beach in Cherchell, Tipaza, Algeria.",
+      "fr": "Plage de Oued El Bellaa — plage à Cherchell, Tipaza, Algérie.",
+      "ar": "شاطئ واد البلاع — شاطئ في شرشال، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w171947829",
+        "url": "https://www.openstreetmap.org/way/171947829",
+        "name": "Plage de Oued El Bellaa",
+        "lon": 2.2305276,
+        "lat": 36.6136795,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n3006447026",
+    "name": "Plage El Hamdania 2",
+    "names": {
+      "ar": null,
+      "fr": "Plage El Hamdania 2",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.6289121,
+    "longitude": 2.2808398,
+    "coordinate_source": "https://www.openstreetmap.org/node/3006447026",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage El Hamdania 2 — beach in Cherchell, Tipaza, Algeria.",
+      "fr": "Plage El Hamdania 2 — plage à Cherchell, Tipaza, Algérie.",
+      "ar": "Plage El Hamdania 2 — شاطئ في شرشال، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n3006447026",
+        "url": "https://www.openstreetmap.org/node/3006447026",
+        "name": "Plage El Hamdania 2",
+        "lon": 2.2808398,
+        "lat": 36.6289121,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n11074571194",
+    "name": "Plage El Marsa",
+    "names": {
+      "ar": "شاطئ المرسى",
+      "fr": "Plage El Marsa",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ المرسى"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Larhat",
+    "commune_ar": "الأرهاط",
+    "latitude": 36.5600365,
+    "longitude": 1.8007117,
+    "coordinate_source": "https://www.openstreetmap.org/node/11074571194",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2612369,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage El Marsa — beach in Larhat, Tipaza, Algeria.",
+      "fr": "Plage El Marsa — plage à Larhat, Tipaza, Algérie.",
+      "ar": "شاطئ المرسى — شاطئ في الأرهاط، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n11074571194",
+        "url": "https://www.openstreetmap.org/node/11074571194",
+        "name": "شاطئ المرسى",
+        "lon": 1.8007117,
+        "lat": 36.5600365,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n11074557180",
+    "name": "Plage Fodil Chérif",
+    "names": {
+      "ar": "شاطيء فوضيل الشريف",
+      "fr": "Plage Fodil Chérif",
+      "en": null
+    },
+    "aliases": [
+      "شاطيء فوضيل الشريف"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Larhat",
+    "commune_ar": "الأرهاط",
+    "latitude": 36.5596916,
+    "longitude": 1.7972209,
+    "coordinate_source": "https://www.openstreetmap.org/node/11074557180",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2612369,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Fodil Chérif — beach in Larhat, Tipaza, Algeria.",
+      "fr": "Plage Fodil Chérif — plage à Larhat, Tipaza, Algérie.",
+      "ar": "شاطيء فوضيل الشريف — شاطئ في الأرهاط، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n11074557180",
+        "url": "https://www.openstreetmap.org/node/11074557180",
+        "name": "شاطيء فوضيل الشريف",
+        "lon": 1.7972209,
+        "lat": 36.5596916,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w377878809",
+    "name": "Plage Gounini",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Hadjret Ennous",
+    "commune_ar": "حجرة النص",
+    "latitude": 36.568319,
+    "longitude": 2.0241504,
+    "coordinate_source": "https://www.openstreetmap.org/way/377878809",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2318187,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Gounini — beach in Hadjret Ennous, Tipaza, Algeria.",
+      "fr": "Plage Gounini — plage à Hadjret Ennous, Tipaza, Algérie.",
+      "ar": "Plage Gounini — شاطئ في حجرة النص، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w377878809",
+        "url": "https://www.openstreetmap.org/way/377878809",
+        "name": "Plage Gounini",
+        "lon": 2.0241504,
+        "lat": 36.568319,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n10572299729",
+    "name": "PLAGE HAWERT LEBEHARE",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Gouraya",
+    "commune_ar": "قوراية",
+    "latitude": 36.5681448,
+    "longitude": 1.8733229,
+    "coordinate_source": "https://www.openstreetmap.org/node/10572299729",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2614802,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "PLAGE HAWERT LEBEHARE — beach in Gouraya, Tipaza, Algeria.",
+      "fr": "PLAGE HAWERT LEBEHARE — plage à Gouraya, Tipaza, Algérie.",
+      "ar": "PLAGE HAWERT LEBEHARE — شاطئ في قوراية، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n10572299729",
+        "url": "https://www.openstreetmap.org/node/10572299729",
+        "name": "PLAGE HAWERT LEBEHARE",
+        "lon": 1.8733229,
+        "lat": 36.5681448,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w366545336",
+    "name": "Plage la crique",
+    "names": {
+      "ar": "شاطئ الخليج",
+      "fr": "Plage la crique",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ الخليج"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Gouraya",
+    "commune_ar": "قوراية",
+    "latitude": 36.5684083,
+    "longitude": 1.8695355,
+    "coordinate_source": "https://www.openstreetmap.org/way/366545336",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2614802,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage la crique — beach in Gouraya, Tipaza, Algeria.",
+      "fr": "Plage la crique — plage à Gouraya, Tipaza, Algérie.",
+      "ar": "شاطئ الخليج — شاطئ في قوراية، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w366545336",
+        "url": "https://www.openstreetmap.org/way/366545336",
+        "name": "شاطئ الخليج",
+        "lon": 1.8695355,
+        "lat": 36.5684083,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1017154573",
+    "name": "Plage La Presqu'île",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Damous",
+    "commune_ar": "الداموس",
+    "latitude": 36.556911,
+    "longitude": 1.732054,
+    "coordinate_source": "https://www.openstreetmap.org/way/1017154573",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2609923,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage La Presqu'île — beach in Damous, Tipaza, Algeria.",
+      "fr": "Plage La Presqu'île — plage à Damous, Tipaza, Algérie.",
+      "ar": "Plage La Presqu'île — شاطئ في الداموس، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1017154573",
+        "url": "https://www.openstreetmap.org/way/1017154573",
+        "name": "Plage La Presqu'île",
+        "lon": 1.732054,
+        "lat": 36.556911,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n11074559107",
+    "name": "Plage larhat",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Larhat",
+    "commune_ar": "الأرهاط",
+    "latitude": 36.5574045,
+    "longitude": 1.7863172,
+    "coordinate_source": "https://www.openstreetmap.org/node/11074559107",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2612369,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage larhat — beach in Larhat, Tipaza, Algeria.",
+      "fr": "Plage larhat — plage à Larhat, Tipaza, Algérie.",
+      "ar": "Plage larhat — شاطئ في الأرهاط، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n11074559107",
+        "url": "https://www.openstreetmap.org/node/11074559107",
+        "name": "Plage larhat",
+        "lon": 1.7863172,
+        "lat": 36.5574045,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n11074578546",
+    "name": "Plage Maïouch",
+    "names": {
+      "ar": null,
+      "fr": "Plage Maïouch",
+      "en": null
+    },
+    "aliases": [
+      "Plage Ma3youche - شاطئ معيوش"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Larhat",
+    "commune_ar": "الأرهاط",
+    "latitude": 36.5582298,
+    "longitude": 1.7677956,
+    "coordinate_source": "https://www.openstreetmap.org/node/11074578546",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2612369,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Maïouch — beach in Larhat, Tipaza, Algeria.",
+      "fr": "Plage Maïouch — plage à Larhat, Tipaza, Algérie.",
+      "ar": "Plage Ma3youche - شاطئ معيوش — شاطئ في الأرهاط، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n11074578546",
+        "url": "https://www.openstreetmap.org/node/11074578546",
+        "name": "Plage Ma3youche - شاطئ معيوش",
+        "lon": 1.7677956,
+        "lat": 36.5582298,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w481077602",
+    "name": "Plage Matares",
+    "names": {
+      "ar": null,
+      "fr": "Plage Matares",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.5939886,
+    "longitude": 2.4316742,
+    "coordinate_source": "https://www.openstreetmap.org/way/481077602",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Matares — beach in Tipaza, Algeria.",
+      "fr": "Plage Matares — plage à Tipaza, Algérie.",
+      "ar": "Plage Matares — شاطئ في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w481077602",
+        "url": "https://www.openstreetmap.org/way/481077602",
+        "name": "Plage Matares",
+        "lon": 2.4316742,
+        "lat": 36.5939886,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w448688984",
+    "name": "Plage Mer et Soleil",
+    "names": {
+      "ar": null,
+      "fr": "Plage Mer et Soleil",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.6117591,
+    "longitude": 2.2018191,
+    "coordinate_source": "https://www.openstreetmap.org/way/448688984",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Mer et Soleil — beach in Cherchell, Tipaza, Algeria.",
+      "fr": "Plage Mer et Soleil — plage à Cherchell, Tipaza, Algérie.",
+      "ar": "Plage Mer et Soleil — شاطئ في شرشال، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w448688984",
+        "url": "https://www.openstreetmap.org/way/448688984",
+        "name": "Plage Mer et Soleil",
+        "lon": 2.2018191,
+        "lat": 36.6117591,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w366545339",
+    "name": "Plage sidi brahim 1",
+    "names": {
+      "ar": "شاطئ سيدي إبراهيم 1",
+      "fr": "Plage sidi brahim 1",
+      "en": "Plage Sidi Brahim 1"
+    },
+    "aliases": [
+      "شاطئ سيدي إبراهيم 1"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Gouraya",
+    "commune_ar": "قوراية",
+    "latitude": 36.5680413,
+    "longitude": 1.8613585,
+    "coordinate_source": "https://www.openstreetmap.org/way/366545339",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2614802,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Sidi Brahim 1 — beach in Gouraya, Tipaza, Algeria.",
+      "fr": "Plage sidi brahim 1 — plage à Gouraya, Tipaza, Algérie.",
+      "ar": "شاطئ سيدي إبراهيم 1 — شاطئ في قوراية، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w366545339",
+        "url": "https://www.openstreetmap.org/way/366545339",
+        "name": "شاطئ سيدي إبراهيم 1",
+        "lon": 1.8613585,
+        "lat": 36.5680413,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w240639944",
+    "name": "Plage Sidi Brahim 2",
+    "names": {
+      "ar": "شاطئ سيدي ابراهيم",
+      "fr": null,
+      "en": "Plage Sidi Brahim 2"
+    },
+    "aliases": [
+      "شاطئ سيدي ابراهيم"
+    ],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Larhat",
+    "commune_ar": "الأرهاط",
+    "latitude": 36.5687017,
+    "longitude": 1.8539991,
+    "coordinate_source": "https://www.openstreetmap.org/way/240639944",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2612369,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Sidi Brahim 2 — beach in Larhat, Tipaza, Algeria.",
+      "fr": "Plage Sidi Brahim 2 — plage à Larhat, Tipaza, Algérie.",
+      "ar": "شاطئ سيدي ابراهيم — شاطئ في الأرهاط، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w240639944",
+        "url": "https://www.openstreetmap.org/way/240639944",
+        "name": "شاطئ سيدي ابراهيم",
+        "lon": 1.8539991,
+        "lat": 36.5687017,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n14079343507",
+    "name": "Plage Tamzida",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Hadjret Ennous",
+    "commune_ar": "حجرة النص",
+    "latitude": 36.5758639,
+    "longitude": 2.0641736,
+    "coordinate_source": "https://www.openstreetmap.org/node/14079343507",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2318187,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Tamzida — beach in Hadjret Ennous, Tipaza, Algeria.",
+      "fr": "Plage Tamzida — plage à Hadjret Ennous, Tipaza, Algérie.",
+      "ar": "Plage Tamzida — شاطئ في حجرة النص، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n14079343507",
+        "url": "https://www.openstreetmap.org/node/14079343507",
+        "name": "Plage Tamzida",
+        "lon": 2.0641736,
+        "lat": 36.5758639,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w366997456",
+    "name": "Plage Youtar",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Damous",
+    "commune_ar": "الداموس",
+    "latitude": 36.5548531,
+    "longitude": 1.7200589,
+    "coordinate_source": "https://www.openstreetmap.org/way/366997456",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2609923,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Youtar — beach in Damous, Tipaza, Algeria.",
+      "fr": "Plage Youtar — plage à Damous, Tipaza, Algérie.",
+      "ar": "Plage Youtar — شاطئ في الداموس، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w366997456",
+        "url": "https://www.openstreetmap.org/way/366997456",
+        "name": "Plage Youtar",
+        "lon": 1.7200589,
+        "lat": 36.5548531,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n11074580344",
+    "name": "Plage zahra.y",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Larhat",
+    "commune_ar": "الأرهاط",
+    "latitude": 36.5588724,
+    "longitude": 1.7909869,
+    "coordinate_source": "https://www.openstreetmap.org/node/11074580344",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2612369,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage zahra.y — beach in Larhat, Tipaza, Algeria.",
+      "fr": "Plage zahra.y — plage à Larhat, Tipaza, Algérie.",
+      "ar": "Plage zahra.y — شاطئ في الأرهاط، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n11074580344",
+        "url": "https://www.openstreetmap.org/node/11074580344",
+        "name": "Plage zahra.y",
+        "lon": 1.7909869,
+        "lat": 36.5588724,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n2954337554",
+    "name": "Veau marin - petite plage -",
+    "names": {
+      "ar": null,
+      "fr": "Veau marin - petite plage -",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Hadjret Ennous",
+    "commune_ar": "حجرة النص",
+    "latitude": 36.5758606,
+    "longitude": 2.0634918,
+    "coordinate_source": "https://www.openstreetmap.org/node/2954337554",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2318187,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Veau marin - petite plage - — beach in Hadjret Ennous, Tipaza, Algeria.",
+      "fr": "Veau marin - petite plage - — plage à Hadjret Ennous, Tipaza, Algérie.",
+      "ar": "Veau marin - petite plage - — شاطئ في حجرة النص، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n2954337554",
+        "url": "https://www.openstreetmap.org/node/2954337554",
+        "name": "Veau marin - petite plage -",
+        "lon": 2.0634918,
+        "lat": 36.5758606,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n2483600827",
+    "name": "Grotte Sidi Brahim",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Gouraya",
+    "commune_ar": "قوراية",
+    "latitude": 36.5690107,
+    "longitude": 1.8585079,
+    "coordinate_source": "https://www.openstreetmap.org/node/2483600827",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2614802,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "Grotte Sidi Brahim — cave in Gouraya, Tipaza, Algeria.",
+      "fr": "Grotte Sidi Brahim — grotte à Gouraya, Tipaza, Algérie.",
+      "ar": "Grotte Sidi Brahim — كهف في قوراية، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "cave_entrance"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n2483600827",
+        "url": "https://www.openstreetmap.org/node/2483600827",
+        "name": "Grotte Sidi Brahim",
+        "lon": 1.8585079,
+        "lat": 36.5690107,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w459865264",
+    "name": "Fort Joinville",
+    "names": {
+      "ar": null,
+      "fr": "Fort Joinville",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.6113699,
+    "longitude": 2.1879567,
+    "coordinate_source": "https://www.openstreetmap.org/way/459865264",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort Joinville — fortification in Cherchell, Tipaza, Algeria.",
+      "fr": "Fort Joinville — fortification à Cherchell, Tipaza, Algérie.",
+      "ar": "Fort Joinville — حصن في شرشال، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "fort"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w459865264",
+        "url": "https://www.openstreetmap.org/way/459865264",
+        "name": "Fort Joinville",
+        "lon": 2.1879567,
+        "lat": 36.6113699,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3214915",
+    "name": "lac Halloula",
+    "names": {
+      "ar": null,
+      "fr": "lac Halloula",
+      "en": "Ancien Lac Halloula"
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Sidi Rached",
+    "commune_ar": "سيدي راشد",
+    "latitude": 36.5430556,
+    "longitude": 2.545,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3214915",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2305517,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "lake in Algeria",
+      "fr": "lac Halloula — lac à Sidi Rached, Tipaza, Algérie.",
+      "ar": "بحيرة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q3214915",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Lac_Halloula"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3214915",
+        "url": "https://www.wikidata.org/wiki/Q3214915",
+        "name": "lac Halloula",
+        "lon": 2.545,
+        "lat": 36.5430556,
+        "types": [
+          "Q23397"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q334948",
+    "name": "Chenoua",
+    "names": {
+      "ar": "جبل شنوة",
+      "fr": "Chenoua",
+      "en": "Chenoua"
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.6065,
+    "longitude": 2.3725,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q334948",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain",
+      "fr": "montagne algérienne",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q334948",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B4%D9%86%D9%88%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Mount_Chenoua",
+      "fr": "https://fr.wikipedia.org/wiki/Chenoua_(montagne)"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q334948",
+        "url": "https://www.wikidata.org/wiki/Q334948",
+        "name": "Chenoua",
+        "lon": 2.3725,
+        "lat": 36.6065,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Djebel Chenoua P-ad20071201-12h17m03s-ajg.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Djebel_Chenoua_P-ad20071201-12h17m03s-ajg.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Djebel_Chenoua_P-ad20071201-12h17m03s-ajg.jpg/960px-Djebel_Chenoua_P-ad20071201-12h17m03s-ajg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Baptiste Marcel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Djebel_Chenoua_P-ad20071201-12h17m03s-ajg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "4698b5d954b9fae7f5311194260cf892c579a7f915cd0e8dae491ff371598e92",
+      "width": 960,
+      "height": 411,
+      "path": "images/Q334948.jpg"
+    },
+    "image_path": "images/Q334948.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Djebel_Chenoua_P-ad20071201-12h17m03s-ajg.jpg/960px-Djebel_Chenoua_P-ad20071201-12h17m03s-ajg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3461539",
+    "name": "Sahel algérois",
+    "names": {
+      "ar": "جبال ساحل الجزائر",
+      "fr": "Sahel algérois",
+      "en": "Algiers Mountains"
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Sidi Rached",
+    "commune_ar": "سيدي راشد",
+    "latitude": 36.558329,
+    "longitude": 2.532852,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3461539",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2305517,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "Range of mountains in Algiers",
+      "fr": "chaîne de collines en Algérie",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q3461539",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%B3%D8%A7%D8%AD%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1",
+      "fr": "https://fr.wikipedia.org/wiki/Sahel_alg%C3%A9rois"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3461539",
+        "url": "https://www.wikidata.org/wiki/Q3461539",
+        "name": "Sahel algérois",
+        "lon": 2.532852,
+        "lat": 36.558329,
+        "types": [
+          "Q46831",
+          "Q55075651"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Collines du Sahel.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Collines_du_Sahel.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Collines_du_Sahel.jpg/960px-Collines_du_Sahel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Collines_du_Sahel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "580bcb4ee5a3db76581e21d6f65edbf92386f3166942a6024466583b9a00fe48",
+      "width": 960,
+      "height": 643,
+      "path": "images/Q3461539.jpg"
+    },
+    "image_path": "images/Q3461539.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Collines_du_Sahel.jpg/960px-Collines_du_Sahel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4583121443",
+    "name": "Musée Arabe d’Archéologie",
+    "names": {
+      "ar": null,
+      "fr": "Musée Arabe d’Archéologie",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "latitude": 36.5917497,
+    "longitude": 2.4585529,
+    "coordinate_source": "https://www.openstreetmap.org/node/4583121443",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312615,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée Arabe d’Archéologie — museum in Tipaza, Algeria.",
+      "fr": "Musée Arabe d’Archéologie — musée à Tipaza, Algérie.",
+      "ar": "Musée Arabe d’Archéologie — متحف في تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4583121443",
+        "url": "https://www.openstreetmap.org/node/4583121443",
+        "name": "Musée Arabe d’Archéologie",
+        "lon": 2.4585529,
+        "lat": 36.5917497,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w333462741",
+    "name": "Musée Césarée",
+    "names": {
+      "ar": null,
+      "fr": "Musée Césarée",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.6085419,
+    "longitude": 2.1959656,
+    "coordinate_source": "https://www.openstreetmap.org/way/333462741",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée Césarée — museum in Cherchell, Tipaza, Algeria.",
+      "fr": "Musée Césarée — musée à Cherchell, Tipaza, Algérie.",
+      "ar": "Musée Césarée — متحف في شرشال، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w333462741",
+        "url": "https://www.openstreetmap.org/way/333462741",
+        "name": "Musée Césarée",
+        "lon": 2.1959656,
+        "lat": 36.6085419,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q27664174",
+    "name": "mosquée Ennour",
+    "names": {
+      "ar": "مسجد الرحمان",
+      "fr": "mosquée Ennour",
+      "en": "El Rahman Mosque"
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "latitude": 36.6070316,
+    "longitude": 2.1900309,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q27664174",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2312620,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "mosque in Algeria",
+      "fr": "bâtiment en Afrique",
+      "ar": "مسجد الرحمان — معلم ديني في شرشال، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q27664174",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_(%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1)",
+      "en": "https://en.wikipedia.org/wiki/El_Rahman_Mosque",
+      "fr": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_Er-Rahman"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q27664174",
+        "url": "https://www.wikidata.org/wiki/Q27664174",
+        "name": "mosquée Ennour",
+        "lon": 2.1900309,
+        "lat": 36.6070316,
+        "types": [
+          "Q19899465",
+          "Q32815"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Mosquee-Cherchell.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mosquee-Cherchell.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mosquee-Cherchell.jpg/330px-Mosquee-Cherchell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "User:Cherchelli",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Mosquee-Cherchell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "8176dfcf2c42d409c639e98bdd345519dd4a0b6464b985f2709a3f8b96344f1c",
+      "width": 330,
+      "height": 199,
+      "path": "images/Q27664174.jpg"
+    },
+    "image_path": "images/Q27664174.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mosquee-Cherchell.jpg/330px-Mosquee-Cherchell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w172241191",
+    "name": "Aquarium de Bou Ismail",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "42",
+    "wilaya": "Tipaza",
+    "wilaya_ar": "تيبازة",
+    "legacy_wilaya_code": "42",
+    "commune": "Bou Ismaïl",
+    "commune_ar": "بو إسماعيل",
+    "latitude": 36.6500504,
+    "longitude": 2.6939898,
+    "coordinate_source": "https://www.openstreetmap.org/way/172241191",
+    "wilaya_osm_relation": 1286213,
+    "commune_osm_relation": 2297203,
+    "category": "zoo",
+    "category_labels": {
+      "en": "Wildlife park or aquarium",
+      "fr": "Parc animalier ou aquarium",
+      "ar": "حديقة حيوانات أو أكواريوم"
+    },
+    "description": {
+      "en": "Aquarium de Bou Ismail — wildlife park or aquarium in Bou Ismaïl, Tipaza, Algeria.",
+      "fr": "Aquarium de Bou Ismail — parc animalier ou aquarium à Bou Ismaïl, Tipaza, Algérie.",
+      "ar": "Aquarium de Bou Ismail — حديقة حيوانات أو أكواريوم في بو إسماعيل، تيبازة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "wildlife",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "aquarium"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w172241191",
+        "url": "https://www.openstreetmap.org/way/172241191",
+        "name": "Aquarium de Bou Ismail",
+        "lon": 2.6939898,
+        "lat": 36.6500504,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

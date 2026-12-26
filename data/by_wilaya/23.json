@@ -1,0 +1,4332 @@
+[
+  {
+    "id": "Q101095903",
+    "name": "Hafsid Castle",
+    "names": {
+      "ar": "القلعة الحفصية",
+      "fr": null,
+      "en": "Hafsid Castle"
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.906619,
+    "longitude": 7.765657,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q101095903",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Hafsid Castle — archaeological site in Annaba, Algeria.",
+      "fr": "Hafsid Castle — site archéologique à Annaba, Algérie.",
+      "ar": "قلعة تاريخية بمدينة عنابة"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar"
+    ],
+    "wikidata_id": "Q101095903",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%AD%D9%81%D8%B5%D9%8A%D8%A9"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q101095903",
+        "url": "https://www.wikidata.org/wiki/Q101095903",
+        "name": "Hafsid Castle",
+        "lon": 7.765657,
+        "lat": 36.906619,
+        "types": [
+          "Q23413",
+          "Q57821",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/annaba/p/citadelle-hafsi-ssxz"
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": 4.3,
+    "review_count": 31,
+    "review_count_display": "31",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/citadelle-hafsi-ssxz",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 11,
+    "visitor_rating_10": 8.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q858024",
+    "name": "Hippone",
+    "names": {
+      "ar": "هيبون",
+      "fr": "Hippone",
+      "en": "Hippo Regius"
+    },
+    "aliases": [
+      "Site archéologique d’Hippone (Annaba)"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.883651,
+    "longitude": 7.755129,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q858024",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient name for the modern city of Annaba, Algeria",
+      "fr": "ville antique en Algérie",
+      "ar": "مدينة فينيقية تقع شرق شمال الجزائر المسمات حاليا عنابة"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q858024",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%A8%D9%88%D9%86_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
+      "en": "https://en.wikipedia.org/wiki/Hippo_Regius",
+      "fr": "https://fr.wikipedia.org/wiki/Hippone"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q858024",
+        "url": "https://www.wikidata.org/wiki/Q858024",
+        "name": "Hippone",
+        "lon": 7.755129,
+        "lat": 36.883651,
+        "types": [
+          "Q2202509",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w341070034",
+        "url": "https://www.openstreetmap.org/way/341070034",
+        "name": "Site archéologique d’Hippone (Annaba)",
+        "lon": 7.7503634,
+        "lat": 36.8824031,
+        "distance_m": 446
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/annaba-wilaya/",
+        "name": "Vestiges d'Hippone"
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/annaba/p/ruins-of-hippo-hippo-regius-1nze"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": 4.5,
+    "review_count": 304,
+    "review_count_display": "304",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/ruins-of-hippo-hippo-regius-1nze",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 164,
+    "visitor_rating_10": 9.0,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Hippo Regius, Africa Proconsularis, Algeria - 52575435338.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hippo_Regius,_Africa_Proconsularis,_Algeria_-_52575435338.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Hippo_Regius%2C_Africa_Proconsularis%2C_Algeria_-_52575435338.jpg/960px-Hippo_Regius%2C_Africa_Proconsularis%2C_Algeria_-_52575435338.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Carole Raddato",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/Hippo_Regius%2C_Africa_Proconsularis%2C_Algeria_-_52575435338.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "eade8a4e2cfd14f1c4401c234bfb816d6b5caa205619e4866495c07c75fffce6",
+      "width": 960,
+      "height": 641,
+      "path": "images/Q858024.jpg"
+    },
+    "image_path": "images/Q858024.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Hippo_Regius%2C_Africa_Proconsularis%2C_Algeria_-_52575435338.jpg/960px-Hippo_Regius%2C_Africa_Proconsularis%2C_Algeria_-_52575435338.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w296899348",
+    "name": "Plage Ain Achir",
+    "names": {
+      "ar": "شاطئ عين عشير",
+      "fr": "Plage Ain Achir",
+      "en": "Beach Ain Achir"
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.9571351,
+    "longitude": 7.7801803,
+    "coordinate_source": "https://www.openstreetmap.org/way/296899348",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Beach Ain Achir — beach in Annaba, Algeria.",
+      "fr": "Plage Ain Achir — plage à Annaba, Algérie.",
+      "ar": "شاطئ عين عشير — شاطئ في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w296899348",
+        "url": "https://www.openstreetmap.org/way/296899348",
+        "name": "Plage Ain Achir",
+        "lon": 7.7801803,
+        "lat": 36.9571351,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/annaba/p/plage-ain-achir-1l0r"
+      }
+    ],
+    "rating_10": 8.4,
+    "rating_5": 4.2,
+    "review_count": 337,
+    "review_count_display": "337",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/plage-ain-achir-1l0r",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 41,
+    "visitor_rating_10": 8.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w394982762",
+    "name": "Plage Baie Ouest",
+    "names": {
+      "ar": "شاطئ الخليج الغربي",
+      "fr": "Plage Baie Ouest",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Chetaïbi",
+    "commune_ar": "شطايبي",
+    "latitude": 37.077273,
+    "longitude": 7.3720616,
+    "coordinate_source": "https://www.openstreetmap.org/way/394982762",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616147,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Baie Ouest — beach in Chetaïbi, Annaba, Algeria.",
+      "fr": "Plage Baie Ouest — plage à Chetaïbi, Annaba, Algérie.",
+      "ar": "شاطئ الخليج الغربي — شاطئ في شطايبي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w394982762",
+        "url": "https://www.openstreetmap.org/way/394982762",
+        "name": "Plage Baie Ouest",
+        "lon": 7.3720616,
+        "lat": 37.077273,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://www.top-rated.online/countries/Algeria/cities/Algeria/%40tourist_attraction/top-rated"
+      }
+    ],
+    "rating_10": 9.4,
+    "rating_5": 4.7,
+    "review_count": 94,
+    "review_count_display": "94",
+    "rating_provider": "Top-Rated.Online",
+    "rating_source": "https://www.top-rated.online/countries/Algeria/cities/Algeria/%40tourist_attraction/top-rated",
+    "rating_as_of": null,
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": null,
+    "visitor_rating_10": 9.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1305621731",
+    "name": "Plage des Juifs",
+    "names": {
+      "ar": "شاطئ اليهود",
+      "fr": "Plage des Juifs",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ اليهود"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.9165564,
+    "longitude": 7.7682272,
+    "coordinate_source": "https://www.openstreetmap.org/way/1305621731",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage des Juifs — beach in Annaba, Algeria.",
+      "fr": "Plage des Juifs — plage à Annaba, Algérie.",
+      "ar": "شاطئ اليهود — شاطئ في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1305621731",
+        "url": "https://www.openstreetmap.org/way/1305621731",
+        "name": "شاطئ اليهود",
+        "lon": 7.7682272,
+        "lat": 36.9165564,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/annaba/p/plage-des-juifs-1u82"
+      }
+    ],
+    "rating_10": 8.4,
+    "rating_5": 4.2,
+    "review_count": 78,
+    "review_count_display": "78",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/plage-des-juifs-1u82",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 38,
+    "visitor_rating_10": 8.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w421508704",
+    "name": "Plage La Caroube",
+    "names": {
+      "ar": null,
+      "fr": "Plage La Caroube",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.9336054,
+    "longitude": 7.7632561,
+    "coordinate_source": "https://www.openstreetmap.org/way/421508704",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage La Caroube — beach in Annaba, Algeria.",
+      "fr": "Plage La Caroube — plage à Annaba, Algérie.",
+      "ar": "Plage La Caroube — شاطئ في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w421508704",
+        "url": "https://www.openstreetmap.org/way/421508704",
+        "name": "Plage La Caroube",
+        "lon": 7.7632561,
+        "lat": 36.9336054,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/annaba/p/plage-la-caroube-1vh0"
+      }
+    ],
+    "rating_10": 8.2,
+    "rating_5": 4.1,
+    "review_count": 142,
+    "review_count_display": "142",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/plage-la-caroube-1vh0",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 46,
+    "visitor_rating_10": 8.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w108063412",
+    "name": "Plage Rizzi Amor",
+    "names": {
+      "ar": null,
+      "fr": "Plage Rizzi Amor",
+      "en": null
+    },
+    "aliases": [
+      "Plage Chapuis"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.9275959,
+    "longitude": 7.7608836,
+    "coordinate_source": "https://www.openstreetmap.org/way/108063412",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Rizzi Amor — beach in Annaba, Algeria.",
+      "fr": "Plage Rizzi Amor — plage à Annaba, Algérie.",
+      "ar": "Plage Chapuis — شاطئ في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w108063412",
+        "url": "https://www.openstreetmap.org/way/108063412",
+        "name": "Plage Chapuis",
+        "lon": 7.7608836,
+        "lat": 36.9275959,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/annaba/p/plage-chapuis-1tgd"
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": 4.3,
+    "review_count": 340,
+    "review_count_display": "340",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/plage-chapuis-1tgd",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 2,
+    "visitor_rating_10": 8.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w341356221",
+    "name": "Plage Sidi Salem",
+    "names": {
+      "ar": "شاطئ سيدي سالم",
+      "fr": "Plage Sidi Salem",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ سيدي سالم ⴰⴼⵜⵉⵙ ⵏ ⵙⵉⴷⵉ ⵙⴰⵍⵎ"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "El Bouni",
+    "commune_ar": "البوني",
+    "latitude": 36.8578047,
+    "longitude": 7.7899587,
+    "coordinate_source": "https://www.openstreetmap.org/way/341356221",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616108,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Sidi Salem — beach in El Bouni, Annaba, Algeria.",
+      "fr": "Plage Sidi Salem — plage à El Bouni, Annaba, Algérie.",
+      "ar": "شاطئ سيدي سالم — شاطئ في البوني، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w341356221",
+        "url": "https://www.openstreetmap.org/way/341356221",
+        "name": "شاطئ سيدي سالم ⴰⴼⵜⵉⵙ ⵏ ⵙⵉⴷⵉ ⵙⴰⵍⵎ",
+        "lon": 7.7899587,
+        "lat": 36.8578047,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/annaba/p/plage-sidi-salem-1uv3"
+      }
+    ],
+    "rating_10": 7.2,
+    "rating_5": 3.6,
+    "review_count": 90,
+    "review_count_display": "90",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/plage-sidi-salem-1uv3",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 534,
+    "visitor_rating_10": 7.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q17347104",
+    "name": "lac de Fetzara",
+    "names": {
+      "ar": "بحيرة فتزارة",
+      "fr": "lac de Fetzara",
+      "en": "Fetzara Lake"
+    },
+    "aliases": [
+      "Lac Fetzara"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Berrahal",
+    "commune_ar": "برحال",
+    "latitude": 36.79,
+    "longitude": 7.5188889,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q17347104",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616145,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "Lakes in Algeria",
+      "fr": "lac en Algérie",
+      "ar": "بحيرة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q17347104",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D8%AA%D8%B2%D8%A7%D8%B1%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Lake_Fetzara",
+      "fr": "https://fr.wikipedia.org/wiki/Lac_de_Fetzara"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "water",
+      "water": "lake",
+      "wikidata": "Q17347104",
+      "wikipedia": "fr:Lac de Fetzara"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q17347104",
+        "url": "https://www.wikidata.org/wiki/Q17347104",
+        "name": "lac de Fetzara",
+        "lon": 7.5188889,
+        "lat": 36.79,
+        "types": [
+          "Q23397"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w38895414",
+        "url": "https://www.openstreetmap.org/way/38895414",
+        "name": "Lac Fetzara",
+        "lon": 7.5073608,
+        "lat": 36.7888461,
+        "distance_m": 1035
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Photo lac fetzara 16112015.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Photo_lac_fetzara_16112015.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Photo_lac_fetzara_16112015.jpg/960px-Photo_lac_fetzara_16112015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Sandervalya",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/03/Photo_lac_fetzara_16112015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "325f07bbb64fc6503b23a7b3547028cad8b0c785ab7987f1e3449673108978ee",
+      "width": 960,
+      "height": 471,
+      "path": "images/Q17347104.jpg"
+    },
+    "image_path": "images/Q17347104.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Photo_lac_fetzara_16112015.jpg/960px-Photo_lac_fetzara_16112015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q30081761",
+    "name": "phare du Cap de Garde",
+    "names": {
+      "ar": "منارة عنابة",
+      "fr": "phare du Cap de Garde",
+      "en": "Cap de Garde Lighthouse"
+    },
+    "aliases": [
+      "Cap de Garde Lighthouse",
+      "Phare de Cap de Garde"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.96722,
+    "longitude": 7.78333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q30081761",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "lighthouse",
+    "category_labels": {
+      "en": "Lighthouse",
+      "fr": "Phare",
+      "ar": "منارة بحرية"
+    },
+    "description": {
+      "en": "lighthouses in Algeria",
+      "fr": "phare en Algérie",
+      "ar": "منارة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q30081761",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%B9%D9%86%D8%A7%D8%A8%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/Phare_du_cap_de_Garde"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q30081761",
+      "wikipedia": "fr:Phare de Cap de Garde"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q30081761",
+        "url": "https://www.wikidata.org/wiki/Q30081761",
+        "name": "phare du Cap de Garde",
+        "lon": 7.78333,
+        "lat": 36.96722,
+        "types": [
+          "Q39715"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n1408222792",
+        "url": "https://www.openstreetmap.org/node/1408222792",
+        "name": "Phare de Cap de Garde",
+        "lon": 7.7835559,
+        "lat": 36.967081,
+        "distance_m": 25
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-9853799",
+        "url": "https://www.geonames.org/9853799",
+        "name": "Cap de Garde Lighthouse",
+        "lon": 7.78338,
+        "lat": 36.96733,
+        "code": "LTHSE",
+        "distance_m": 13
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/annaba/p/cap-de-garde-far-1aqk"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": 4.5,
+    "review_count": 37,
+    "review_count_display": "37",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/cap-de-garde-far-1aqk",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 19,
+    "visitor_rating_10": 9.0,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Une autre vue du phare Cap de garde d'Annaba.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Une_autre_vue_du_phare_Cap_de_garde_d%27Annaba.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Une_autre_vue_du_phare_Cap_de_garde_d%27Annaba.jpg/960px-Une_autre_vue_du_phare_Cap_de_garde_d%27Annaba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ladyalgeria",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Une_autre_vue_du_phare_Cap_de_garde_d%27Annaba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "5a40404935e016d42d25e4c5cd4a18c42e8187c7f045091ec9abdf32e607bf4b",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q30081761.jpg"
+    },
+    "image_path": "images/Q30081761.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Une_autre_vue_du_phare_Cap_de_garde_d%27Annaba.jpg/960px-Une_autre_vue_du_phare_Cap_de_garde_d%27Annaba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q86724218",
+    "name": "musée d'Hippone",
+    "names": {
+      "ar": "متحف هيبون",
+      "fr": "musée d'Hippone",
+      "en": "Hippo Regius Museum"
+    },
+    "aliases": [
+      "Hippo Regius Museum",
+      "Musée d'Hippone",
+      "Musée des Ruines d'Hippone",
+      "متحف هيبون"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.8820735,
+    "longitude": 7.7516757,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q86724218",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Hippo Regius Museum — museum in Annaba, Algeria.",
+      "fr": "musée en Algérie",
+      "ar": "متحف في عنابة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q86724218",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Hippone"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum",
+      "wikidata": "Q86724218"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q86724218",
+        "url": "https://www.wikidata.org/wiki/Q86724218",
+        "name": "musée d'Hippone",
+        "lon": 7.7516757,
+        "lat": 36.8820735,
+        "types": [
+          "Q33506"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n3790232892",
+        "url": "https://www.openstreetmap.org/node/3790232892",
+        "name": "Musée des Ruines d'Hippone",
+        "lon": 7.7517817,
+        "lat": 36.8820339,
+        "distance_m": 10
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-8dd60e3e96ce46ce",
+        "url": "https://en.wikivoyage.org/wiki/Annaba",
+        "name": "Hippo Regius Museum",
+        "lon": 7.751676,
+        "lat": 36.882074,
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-a0474d13efdc64fc",
+        "url": "https://fr.wikivoyage.org/wiki/Annaba",
+        "name": "Musée d'Hippone",
+        "lon": 7.751676,
+        "lat": 36.882074,
+        "distance_m": 0
+      },
+      {
+        "provider": "wikidata",
+        "id": "Q30315035",
+        "url": "https://www.wikidata.org/wiki/Q30315035",
+        "name": "متحف هيبون",
+        "lon": 7.7447222,
+        "lat": 36.8819444,
+        "types": [
+          "Q33506"
+        ],
+        "distance_m": 619
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/annaba/p/musee-d-hippone-snrf"
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": 4.3,
+    "review_count": 254,
+    "review_count_display": "254",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/musee-d-hippone-snrf",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 26,
+    "visitor_rating_10": 8.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Musée hippone annaba 04.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_hippone_annaba_04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mus%C3%A9e_hippone_annaba_04.jpg/330px-Mus%C3%A9e_hippone_annaba_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Undertakerbih",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mus%C3%A9e_hippone_annaba_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "32633d266884a62c394161b4f6144b3b13a6961d9ff59f7992ed17faaaff4378",
+      "width": 330,
+      "height": 247,
+      "path": "images/Q86724218.jpg"
+    },
+    "image_path": "images/Q86724218.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mus%C3%A9e_hippone_annaba_04.jpg/330px-Mus%C3%A9e_hippone_annaba_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q1015167",
+    "name": "basilique de Saint-Augustin",
+    "names": {
+      "ar": "بازيليكا القديس أوغسطينوس",
+      "fr": "basilique de Saint-Augustin",
+      "en": "Saint Augustin Basilica"
+    },
+    "aliases": [
+      "Basilique Saint-Augustin",
+      "Basilique de Saint-Augustin",
+      "Church of Saint Augustine of Hippo"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.8819444,
+    "longitude": 7.7447222,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1015167",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Catholic basilica in Annaba, Algeria, dedicated to Saint Augustine of Hippo",
+      "fr": "basilique à Annaba en Algérie",
+      "ar": "بازيليكا القديس أوغسطينوس — معلم ديني في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1015167",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%D9%8A%D9%84%D9%8A%D9%83%D8%A7_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3_%D8%A3%D9%88%D8%BA%D8%B3%D8%B7%D9%8A%D9%86%D9%88%D8%B3",
+      "en": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Augustine_(Annaba)",
+      "fr": "https://fr.wikipedia.org/wiki/Basilique_Saint-Augustin_d%27Annaba"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q1015167",
+      "wikipedia": "fr:Basilique Saint-Augustin d'Annaba"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1015167",
+        "url": "https://www.wikidata.org/wiki/Q1015167",
+        "name": "basilique de Saint-Augustin",
+        "lon": 7.7447222,
+        "lat": 36.8819444,
+        "types": [
+          "Q120560",
+          "Q56242215"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w1176925222",
+        "url": "https://www.openstreetmap.org/way/1176925222",
+        "name": "Basilique Saint-Augustin",
+        "lon": 7.7447367,
+        "lat": 36.8819235,
+        "distance_m": 3
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-8c69cbb354c50de8",
+        "url": "https://en.wikivoyage.org/wiki/Annaba",
+        "name": "Church of Saint Augustine of Hippo",
+        "lon": 7.744722,
+        "lat": 36.881944,
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-8ac0852d91dec489",
+        "url": "https://fr.wikivoyage.org/wiki/Annaba",
+        "name": "Basilique de Saint-Augustin",
+        "lon": 7.744722,
+        "lat": 36.881944,
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/annaba-wilaya/",
+        "name": "Basilique Saint-Augustin"
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/annaba/p/saint-augustin-basilica-1j8w"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": 4.5,
+    "review_count": 603,
+    "review_count_display": "603",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/saint-augustin-basilica-1j8w",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 13,
+    "visitor_rating_10": 9.0,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Basilique saint augustin annaba 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Basilique_saint_augustin_annaba_2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Basilique_saint_augustin_annaba_2.jpg/960px-Basilique_saint_augustin_annaba_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "alioueche mokhtar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Basilique_saint_augustin_annaba_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "c34e71a598cdf8845598cb8ac8cf5f132fffae8410b2e819b8695dfd9071a7e3",
+      "width": 960,
+      "height": 616,
+      "path": "images/Q1015167.jpg"
+    },
+    "image_path": "images/Q1015167.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Basilique_saint_augustin_annaba_2.jpg/960px-Basilique_saint_augustin_annaba_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3324910",
+    "name": "mosquée de Sidi Bou Merouane",
+    "names": {
+      "ar": "مسجد أبو مروان الشريف",
+      "fr": "mosquée de Sidi Bou Merouane",
+      "en": "Mosquée de Sidi Bou Merouane"
+    },
+    "aliases": [
+      "Mosquée de Sidi Bou Merouane"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.898874,
+    "longitude": 7.764599,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3324910",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Mosquée de Sidi Bou Merouane — religious heritage in Annaba, Algeria.",
+      "fr": "mosquée à Annaba en Algérie",
+      "ar": "مسجد أبو مروان الشريف — معلم ديني في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q3324910",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%A8%D9%88_%D9%85%D8%B1%D9%88%D8%A7%D9%86_%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81",
+      "fr": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_de_Sidi_Bou_Merouane"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q3324910",
+      "wikipedia": "ar:مسجد أبو مروان الشريف"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3324910",
+        "url": "https://www.wikidata.org/wiki/Q3324910",
+        "name": "mosquée de Sidi Bou Merouane",
+        "lon": 7.764599,
+        "lat": 36.898874,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w342314638",
+        "url": "https://www.openstreetmap.org/way/342314638",
+        "name": "Mosquée de Sidi Bou Merouane",
+        "lon": 7.7641067,
+        "lat": 36.8984317,
+        "distance_m": 66
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Mosquée de Sidi Bou Merouane.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_de_Sidi_Bou_Merouane.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Mosqu%C3%A9e_de_Sidi_Bou_Merouane.jpg/330px-Mosqu%C3%A9e_de_Sidi_Bou_Merouane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "SamAlNumidi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Mosqu%C3%A9e_de_Sidi_Bou_Merouane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "2e9175e33814da53ead18ea11ff797161d0da129687c9c406db8c95e1a8f3968",
+      "width": 330,
+      "height": 330,
+      "path": "images/Q3324910.jpg"
+    },
+    "image_path": "images/Q3324910.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Mosqu%C3%A9e_de_Sidi_Bou_Merouane.jpg/330px-Mosqu%C3%A9e_de_Sidi_Bou_Merouane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3324876",
+    "name": "mosquée Salah-Bey",
+    "names": {
+      "ar": "مسجد صالح باي",
+      "fr": "mosquée Salah-Bey",
+      "en": "Salah Bey Mosque"
+    },
+    "aliases": [
+      "Mosquée Salah-Bey",
+      "Salah Bey Mosque",
+      "مسجد صالح باي"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.8989525,
+    "longitude": 7.7622542,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3324876",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "building in Algeria",
+      "fr": "bâtiment en Algérie",
+      "ar": "مسجد في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3324876",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B5%D8%A7%D9%84%D8%AD_%D8%A8%D8%A7%D9%8A_%D8%B9%D9%86%D8%A7%D8%A8%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Salah_Bey_Mosque",
+      "fr": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_Salah-Bey"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q3324876",
+      "wikipedia": "en:Salah Bey Mosque"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3324876",
+        "url": "https://www.wikidata.org/wiki/Q3324876",
+        "name": "mosquée Salah-Bey",
+        "lon": 7.7622542,
+        "lat": 36.8989525,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n2125010681",
+        "url": "https://www.openstreetmap.org/node/2125010681",
+        "name": "مسجد صالح باي",
+        "lon": 7.7623041,
+        "lat": 36.8990148,
+        "distance_m": 8
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-6eba4e5346598763",
+        "url": "https://en.wikivoyage.org/wiki/Annaba",
+        "name": "Salah Bey Mosque",
+        "lon": 7.762254,
+        "lat": 36.898953,
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-83c3df8bd1de088b",
+        "url": "https://fr.wikivoyage.org/wiki/Annaba",
+        "name": "Mosquée Salah-Bey",
+        "lon": 7.760224,
+        "lat": 36.899026,
+        "distance_m": 181
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Mezquita El Bey.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mezquita_El_Bey.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Mezquita_El_Bey.jpg/330px-Mezquita_El_Bey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Vicente Moratal Canales",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/50/Mezquita_El_Bey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "5ce6a04b27d61201f093205ace5fa74a3f48d25f69cf79e111d31c6889ffd716",
+      "width": 330,
+      "height": 247,
+      "path": "images/Q3324876.jpg"
+    },
+    "image_path": "images/Q3324876.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Mezquita_El_Bey.jpg/330px-Mezquita_El_Bey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1386288785",
+    "name": "Great Church Of Hippo Regius",
+    "names": {
+      "ar": null,
+      "fr": "Great Church Of Hippo Regius",
+      "en": null
+    },
+    "aliases": [
+      "Great Church of Hippo Regius"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.8830604,
+    "longitude": 7.750898,
+    "coordinate_source": "https://www.openstreetmap.org/way/1386288785",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Great Church Of Hippo Regius — archaeological site in Annaba, Algeria.",
+      "fr": "Great Church Of Hippo Regius — site archéologique à Annaba, Algérie.",
+      "ar": "Great Church of Hippo Regius — موقع أثري في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1386288785",
+        "url": "https://www.openstreetmap.org/way/1386288785",
+        "name": "Great Church of Hippo Regius",
+        "lon": 7.750898,
+        "lat": 36.8830604,
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-13100283",
+        "url": "https://www.geonames.org/13100283",
+        "name": "Great Church of Hippo Regius",
+        "lon": 7.75097,
+        "lat": 36.88298,
+        "code": "RUIN",
+        "distance_m": 11
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w422078177",
+    "name": "Oued El Guessab",
+    "names": {
+      "ar": "شاطئ واد القصب",
+      "fr": "Oued El Guessab",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Seraïdi",
+    "commune_ar": "سرايدي",
+    "latitude": 36.9613114,
+    "longitude": 7.6218749,
+    "coordinate_source": "https://www.openstreetmap.org/way/422078177",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616121,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Oued El Guessab — beach in Seraïdi, Annaba, Algeria.",
+      "fr": "Oued El Guessab — plage à Seraïdi, Annaba, Algérie.",
+      "ar": "شاطئ واد القصب — شاطئ في سرايدي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w422078177",
+        "url": "https://www.openstreetmap.org/way/422078177",
+        "name": "Oued El Guessab",
+        "lon": 7.6218749,
+        "lat": 36.9613114,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w424126756",
+    "name": "Plage Ain Romaine",
+    "names": {
+      "ar": "شاطئ عين الرمان",
+      "fr": "Plage Ain Romaine",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ عين الرمان ⴰⴼⵜⵉⵙ ⵏ ⵄⵉⵏ ⵔⵔⵓⵎⴰⵏ"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Chetaïbi",
+    "commune_ar": "شطايبي",
+    "latitude": 37.0556217,
+    "longitude": 7.3862101,
+    "coordinate_source": "https://www.openstreetmap.org/way/424126756",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616147,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Ain Romaine — beach in Chetaïbi, Annaba, Algeria.",
+      "fr": "Plage Ain Romaine — plage à Chetaïbi, Annaba, Algérie.",
+      "ar": "شاطئ عين الرمان — شاطئ في شطايبي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w424126756",
+        "url": "https://www.openstreetmap.org/way/424126756",
+        "name": "شاطئ عين الرمان ⴰⴼⵜⵉⵙ ⵏ ⵄⵉⵏ ⵔⵔⵓⵎⴰⵏ",
+        "lon": 7.3862101,
+        "lat": 37.0556217,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w427460510",
+    "name": "Plage Bassen",
+    "names": {
+      "ar": "شاطئ باسان",
+      "fr": "Plage Bassen",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Chetaïbi",
+    "commune_ar": "شطايبي",
+    "latitude": 37.0725772,
+    "longitude": 7.3734116,
+    "coordinate_source": "https://www.openstreetmap.org/way/427460510",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616147,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Bassen — beach in Chetaïbi, Annaba, Algeria.",
+      "fr": "Plage Bassen — plage à Chetaïbi, Annaba, Algérie.",
+      "ar": "شاطئ باسان — شاطئ في شطايبي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w427460510",
+        "url": "https://www.openstreetmap.org/way/427460510",
+        "name": "Plage Bassen",
+        "lon": 7.3734116,
+        "lat": 37.0725772,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w427528778",
+    "name": "Plage Coucha",
+    "names": {
+      "ar": "شاطئ كوشة",
+      "fr": "Plage Coucha",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Chetaïbi",
+    "commune_ar": "شطايبي",
+    "latitude": 37.0738542,
+    "longitude": 7.3736798,
+    "coordinate_source": "https://www.openstreetmap.org/way/427528778",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616147,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Coucha — beach in Chetaïbi, Annaba, Algeria.",
+      "fr": "Plage Coucha — plage à Chetaïbi, Annaba, Algérie.",
+      "ar": "شاطئ كوشة — شاطئ في شطايبي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w427528778",
+        "url": "https://www.openstreetmap.org/way/427528778",
+        "name": "Plage Coucha",
+        "lon": 7.3736798,
+        "lat": 37.0738542,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w339403841",
+    "name": "Plage de Chetabi",
+    "names": {
+      "ar": "شاطئ شطايبي",
+      "fr": "Plage de Chetabi",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Chetaïbi",
+    "commune_ar": "شطايبي",
+    "latitude": 37.0652099,
+    "longitude": 7.381103,
+    "coordinate_source": "https://www.openstreetmap.org/way/339403841",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616147,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage de Chetabi — beach in Chetaïbi, Annaba, Algeria.",
+      "fr": "Plage de Chetabi — plage à Chetaïbi, Annaba, Algérie.",
+      "ar": "شاطئ شطايبي — شاطئ في شطايبي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w339403841",
+        "url": "https://www.openstreetmap.org/way/339403841",
+        "name": "Plage de Chetabi",
+        "lon": 7.381103,
+        "lat": 37.0652099,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-plage-djenen-el-bey-1qhn",
+    "name": "Plage Djenen El Bey",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Seraïdi",
+    "commune_ar": "سرايدي",
+    "latitude": 36.9492799,
+    "longitude": 7.7046741,
+    "coordinate_source": "https://dotryvisit.com/annaba/p/plage-djenen-el-bey-1qhn",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616121,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Djenen El Bey — beach in Seraïdi, Annaba, Algeria.",
+      "fr": "Plage Djenen El Bey — plage à Seraïdi, Annaba, Algérie.",
+      "ar": "Plage Djenen El Bey — شاطئ في سرايدي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-plage-djenen-el-bey-1qhn",
+        "url": "https://dotryvisit.com/annaba/p/plage-djenen-el-bey-1qhn",
+        "name": "Plage Djenen El Bey",
+        "lon": 7.7046741,
+        "lat": 36.9492799,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": 4.5,
+    "review_count": 587,
+    "review_count_display": "587",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/plage-djenen-el-bey-1qhn",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 9.0,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w296899347",
+    "name": "Plage du Belvédère",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.946485,
+    "longitude": 7.7703065,
+    "coordinate_source": "https://www.openstreetmap.org/way/296899347",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage du Belvédère — beach in Annaba, Algeria.",
+      "fr": "Plage du Belvédère — plage à Annaba, Algérie.",
+      "ar": "Plage du Belvédère — شاطئ في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w296899347",
+        "url": "https://www.openstreetmap.org/way/296899347",
+        "name": "Plage du Belvédère",
+        "lon": 7.7703065,
+        "lat": 36.946485,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23805151",
+    "name": "Plage du Lever de l'Aurore",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Plage du Lever de l'Aurore"
+    },
+    "aliases": [
+      "Plage du Lever de l’Aurore"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.9166667,
+    "longitude": 7.7666667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23805151",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage du Lever de l'Aurore — beach in Annaba, Algeria.",
+      "fr": "Plage du Lever de l'Aurore — plage à Annaba, Algérie.",
+      "ar": "شاطئ في ولاية عنابة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23805151",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23805151",
+        "url": "https://www.wikidata.org/wiki/Q23805151",
+        "name": "Plage du Lever de l'Aurore",
+        "lon": 7.7666667,
+        "lat": 36.9166667,
+        "types": [
+          "Q40080"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2490825",
+        "url": "https://www.geonames.org/2490825",
+        "name": "Plage du Lever de l’Aurore",
+        "lon": 7.76667,
+        "lat": 36.91667,
+        "code": "BCH",
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w394985480",
+    "name": "Plage El Radma",
+    "names": {
+      "ar": "شاطئ رادمة",
+      "fr": "Plage El Radma",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ رادمة ⴰⴼⵜⵉⵙ ⵏ ⵔⵔⴰⴷⵎⴰ"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Chetaïbi",
+    "commune_ar": "شطايبي",
+    "latitude": 37.0806007,
+    "longitude": 7.3771123,
+    "coordinate_source": "https://www.openstreetmap.org/way/394985480",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616147,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage El Radma — beach in Chetaïbi, Annaba, Algeria.",
+      "fr": "Plage El Radma — plage à Chetaïbi, Annaba, Algérie.",
+      "ar": "شاطئ رادمة — شاطئ في شطايبي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w394985480",
+        "url": "https://www.openstreetmap.org/way/394985480",
+        "name": "شاطئ رادمة ⴰⴼⵜⵉⵙ ⵏ ⵔⵔⴰⴷⵎⴰ",
+        "lon": 7.3771123,
+        "lat": 37.0806007,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w427467835",
+    "name": "Plage Galgamiz",
+    "names": {
+      "ar": "شاطئ قلقاميز",
+      "fr": "Plage Galgamiz",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ قلقاميز ⴰⴼⵜⵉⵙ ⵏ ⴳⵍⴳⴰⵎⵉⵣ"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Chetaïbi",
+    "commune_ar": "شطايبي",
+    "latitude": 37.0805831,
+    "longitude": 7.3860685,
+    "coordinate_source": "https://www.openstreetmap.org/way/427467835",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616147,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Galgamiz — beach in Chetaïbi, Annaba, Algeria.",
+      "fr": "Plage Galgamiz — plage à Chetaïbi, Annaba, Algérie.",
+      "ar": "شاطئ قلقاميز — شاطئ في شطايبي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w427467835",
+        "url": "https://www.openstreetmap.org/way/427467835",
+        "name": "شاطئ قلقاميز ⴰⴼⵜⵉⵙ ⵏ ⴳⵍⴳⴰⵎⵉⵣ",
+        "lon": 7.3860685,
+        "lat": 37.0805831,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23812063",
+    "name": "Plage Gassiot",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Plage Gassiot"
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.9166667,
+    "longitude": 7.7666667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23812063",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Gassiot — beach in Annaba, Algeria.",
+      "fr": "Plage Gassiot — plage à Annaba, Algérie.",
+      "ar": "شاطئ في ولاية عنابة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23812063",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23812063",
+        "url": "https://www.wikidata.org/wiki/Q23812063",
+        "name": "Plage Gassiot",
+        "lon": 7.7666667,
+        "lat": 36.9166667,
+        "types": [
+          "Q40080"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2496067",
+        "url": "https://www.geonames.org/2496067",
+        "name": "Plage Gassiot",
+        "lon": 7.76667,
+        "lat": 36.91667,
+        "code": "BCH",
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w341085985",
+    "name": "Plage Kettara",
+    "names": {
+      "ar": "شاطئ قطارة",
+      "fr": "Plage Kettara",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ قطارة"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.9095245,
+    "longitude": 7.7721763,
+    "coordinate_source": "https://www.openstreetmap.org/way/341085985",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Kettara — beach in Annaba, Algeria.",
+      "fr": "Plage Kettara — plage à Annaba, Algérie.",
+      "ar": "شاطئ قطارة — شاطئ في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": "24/7",
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w341085985",
+        "url": "https://www.openstreetmap.org/way/341085985",
+        "name": "شاطئ قطارة",
+        "lon": 7.7721763,
+        "lat": 36.9095245,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w108063342",
+    "name": "Plage Oued Boaqrat",
+    "names": {
+      "ar": "شاطئ جنان الباي (واد بوقراط)",
+      "fr": "Plage Oued Boaqrat",
+      "en": "Beach Djenane El Bey"
+    },
+    "aliases": [
+      "Plage Djenane El Bey"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Seraïdi",
+    "commune_ar": "سرايدي",
+    "latitude": 36.9503422,
+    "longitude": 7.7030628,
+    "coordinate_source": "https://www.openstreetmap.org/way/108063342",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616121,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Beach Djenane El Bey — beach in Seraïdi, Annaba, Algeria.",
+      "fr": "Plage Oued Boaqrat — plage à Seraïdi, Annaba, Algérie.",
+      "ar": "شاطئ جنان الباي (واد بوقراط) — شاطئ في سرايدي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w108063342",
+        "url": "https://www.openstreetmap.org/way/108063342",
+        "name": "Plage Djenane El Bey",
+        "lon": 7.7030628,
+        "lat": 36.9503422,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-plage-oued-samhout-1n7u",
+    "name": "Plage oued samhout",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Seraïdi",
+    "commune_ar": "سرايدي",
+    "latitude": 36.9684867,
+    "longitude": 7.6801984,
+    "coordinate_source": "https://dotryvisit.com/annaba/p/plage-oued-samhout-1n7u",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616121,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage oued samhout — beach in Seraïdi, Annaba, Algeria.",
+      "fr": "Plage oued samhout — plage à Seraïdi, Annaba, Algérie.",
+      "ar": "Plage oued samhout — شاطئ في سرايدي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-plage-oued-samhout-1n7u",
+        "url": "https://dotryvisit.com/annaba/p/plage-oued-samhout-1n7u",
+        "name": "Plage oued samhout",
+        "lon": 7.6801984,
+        "lat": 36.9684867,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 34,
+    "review_count_display": "34",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/plage-oued-samhout-1n7u",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w296896887",
+    "name": "Plage Rachid Fellah",
+    "names": {
+      "ar": "شاطئ رشيد فلاح",
+      "fr": "Plage Rachid Fellah",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ رشيد فلاح"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.9190666,
+    "longitude": 7.765613,
+    "coordinate_source": "https://www.openstreetmap.org/way/296896887",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Rachid Fellah — beach in Annaba, Algeria.",
+      "fr": "Plage Rachid Fellah — plage à Annaba, Algérie.",
+      "ar": "شاطئ رشيد فلاح — شاطئ في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w296896887",
+        "url": "https://www.openstreetmap.org/way/296896887",
+        "name": "شاطئ رشيد فلاح",
+        "lon": 7.765613,
+        "lat": 36.9190666,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w296896883",
+    "name": "Plage Refas Zahouen",
+    "names": {
+      "ar": null,
+      "fr": "Plage Refas Zahouen",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.9433002,
+    "longitude": 7.7675182,
+    "coordinate_source": "https://www.openstreetmap.org/way/296896883",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Refas Zahouen — beach in Annaba, Algeria.",
+      "fr": "Plage Refas Zahouen — plage à Annaba, Algérie.",
+      "ar": "Plage Refas Zahouen — شاطئ في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w296896883",
+        "url": "https://www.openstreetmap.org/way/296896883",
+        "name": "Plage Refas Zahouen",
+        "lon": 7.7675182,
+        "lat": 36.9433002,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-r21709772",
+    "name": "Plage Sable D'or",
+    "names": {
+      "ar": "شاطئ الرمال الذهبية",
+      "fr": "Plage Sable D'or",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ رمال الذهبية ⴰⴼⵜⵉⵙ ⵏ ⵓⵎⵍⴰⵍ ⵏ ⵓⵡⵔⵖ"
+    ],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Chetaïbi",
+    "commune_ar": "شطايبي",
+    "latitude": 37.0664181,
+    "longitude": 7.3505506,
+    "coordinate_source": "https://www.openstreetmap.org/relation/21709772",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616147,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Sable D'or — beach in Chetaïbi, Annaba, Algeria.",
+      "fr": "Plage Sable D'or — plage à Chetaïbi, Annaba, Algérie.",
+      "ar": "شاطئ الرمال الذهبية — شاطئ في شطايبي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-r21709772",
+        "url": "https://www.openstreetmap.org/relation/21709772",
+        "name": "شاطئ رمال الذهبية ⴰⴼⵜⵉⵙ ⵏ ⵓⵎⵍⴰⵍ ⵏ ⵓⵡⵔⵖ",
+        "lon": 7.3505506,
+        "lat": 37.0664181,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n10297206909",
+    "name": "Plage Sable d’or 3",
+    "names": {
+      "ar": null,
+      "fr": "Plage Sable d’or 3",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Chetaïbi",
+    "commune_ar": "شطايبي",
+    "latitude": 37.0646143,
+    "longitude": 7.3368283,
+    "coordinate_source": "https://www.openstreetmap.org/node/10297206909",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616147,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Sable d’or 3 — beach in Chetaïbi, Annaba, Algeria.",
+      "fr": "Plage Sable d’or 3 — plage à Chetaïbi, Annaba, Algérie.",
+      "ar": "Plage Sable d’or 3 — شاطئ في شطايبي، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n10297206909",
+        "url": "https://www.openstreetmap.org/node/10297206909",
+        "name": "Plage Sable d’or 3",
+        "lon": 7.3368283,
+        "lat": 37.0646143,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q35583732",
+    "name": "Théatre national d'Annaba",
+    "names": {
+      "ar": "مسرح عنابة الجهوي",
+      "fr": "Théatre national d'Annaba",
+      "en": "National Theatre of Annaba"
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.89961,
+    "longitude": 7.75967,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q35583732",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "culture",
+    "category_labels": {
+      "en": "Cultural venue",
+      "fr": "Lieu culturel",
+      "ar": "فضاء ثقافي"
+    },
+    "description": {
+      "en": "theatre in Annaba, Algeria",
+      "fr": "salle de spectacle d'Annaba, Algerie",
+      "ar": "مسرح في عنابة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q35583732",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%B1%D8%AD_%D8%B9%D9%86%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A",
+      "fr": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_r%C3%A9gional_d%27Annaba"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q35583732",
+        "url": "https://www.wikidata.org/wiki/Q35583732",
+        "name": "Théatre national d'Annaba",
+        "lon": 7.75967,
+        "lat": 36.89961,
+        "types": [
+          "Q24354"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 4,
+      "other_family_count": 17,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-revolution-square-8w19",
+    "name": "Revolution square",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.8975957,
+    "longitude": 7.7604092,
+    "coordinate_source": "https://dotryvisit.com/annaba/p/revolution-square-8w19",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Revolution square — historic landmark in Annaba, Algeria.",
+      "fr": "Revolution square — monument historique à Annaba, Algérie.",
+      "ar": "Revolution square — معلم تاريخي في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-revolution-square-8w19",
+        "url": "https://dotryvisit.com/annaba/p/revolution-square-8w19",
+        "name": "Revolution square",
+        "lon": 7.7604092,
+        "lat": 36.8975957,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": 4.4,
+    "review_count": 727,
+    "review_count_display": "727",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/revolution-square-8w19",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 8.8,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3048243",
+    "name": "Edough",
+    "names": {
+      "ar": "جبل إيدوغ",
+      "fr": "Edough",
+      "en": "Edough massif"
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Oued El Aneb",
+    "commune_ar": "وادي العنب",
+    "latitude": 36.8666667,
+    "longitude": 7.65,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3048243",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616122,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountain range in Algeria",
+      "fr": "massif montagneux du nord-est de l'Algérie",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3048243",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%8A%D8%AF%D9%88%D8%BA",
+      "en": "https://en.wikipedia.org/wiki/Edough_Massif",
+      "fr": "https://fr.wikipedia.org/wiki/Edough"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3048243",
+        "url": "https://www.wikidata.org/wiki/Q3048243",
+        "name": "Edough",
+        "lon": 7.65,
+        "lat": 36.8666667,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Edough.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Edough.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Edough.jpg/960px-Edough.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jalel l'Apiculteur",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Edough.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "18676d33c6c3a1e3d9bedd6db0c4e9ed1e66d06ce02747779f5f3cd5efa88043",
+      "width": 960,
+      "height": 722,
+      "path": "images/Q3048243.jpg"
+    },
+    "image_path": "images/Q3048243.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Edough.jpg/960px-Edough.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-082d94ab81350f78",
+    "name": "Palais de la Culture Mohamed Boudiaf",
+    "names": {
+      "ar": null,
+      "fr": "Palais de la Culture Mohamed Boudiaf",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.902753,
+    "longitude": 7.757564,
+    "coordinate_source": "https://fr.wikivoyage.org/wiki/Annaba",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "palace",
+    "category_labels": {
+      "en": "Palace",
+      "fr": "Palais",
+      "ar": "قصر"
+    },
+    "description": {
+      "en": "Palais de la Culture Mohamed Boudiaf — palace in Annaba, Algeria.",
+      "fr": "Palais de la Culture Mohamed Boudiaf — palais à Annaba, Algérie.",
+      "ar": "Palais de la Culture Mohamed Boudiaf — قصر في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-082d94ab81350f78",
+        "url": "https://fr.wikivoyage.org/wiki/Annaba",
+        "name": "Palais de la Culture Mohamed Boudiaf",
+        "lon": 7.757564,
+        "lat": 36.902753,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.9,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 5,
+      "other_family_count": 52,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q54900475",
+    "name": "المسجد الكبير",
+    "names": {
+      "ar": "المسجد الكبير",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "El Bouni",
+    "commune_ar": "البوني",
+    "latitude": 36.8652778,
+    "longitude": 7.7269444,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q54900475",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616108,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "المسجد الكبير — religious heritage in El Bouni, Annaba, Algeria.",
+      "fr": "المسجد الكبير — patrimoine religieux à El Bouni, Annaba, Algérie.",
+      "ar": "المسجد الكبير — معلم ديني في البوني، عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "ar"
+    ],
+    "wikidata_id": "Q54900475",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_(%D8%B9%D9%86%D8%A7%D8%A8%D8%A9)"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q54900475",
+        "url": "https://www.wikidata.org/wiki/Q54900475",
+        "name": "المسجد الكبير",
+        "lon": 7.7269444,
+        "lat": 36.8652778,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w339550199",
+    "name": "Parc d'attraction Annaba",
+    "names": {
+      "ar": "حديقة التسلية عنابة",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.8739712,
+    "longitude": 7.7141586,
+    "coordinate_source": "https://www.openstreetmap.org/way/339550199",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "theme_park",
+    "category_labels": {
+      "en": "Amusement park",
+      "fr": "Parc de loisirs",
+      "ar": "حديقة ترفيهية"
+    },
+    "description": {
+      "en": "Parc d'attraction Annaba — amusement park in Annaba, Algeria.",
+      "fr": "Parc d'attraction Annaba — parc de loisirs à Annaba, Algérie.",
+      "ar": "حديقة التسلية عنابة — حديقة ترفيهية في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "leisure",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 180,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "theme_park"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w339550199",
+        "url": "https://www.openstreetmap.org/way/339550199",
+        "name": "Parc d'attraction Annaba",
+        "lon": 7.7141586,
+        "lat": 36.8739712,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-balcon-panoramique-annaba-1ac8",
+    "name": "Balcon panoramique Annaba",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "23",
+    "wilaya": "Annaba",
+    "wilaya_ar": "عنابة",
+    "legacy_wilaya_code": "23",
+    "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "latitude": 36.9225168,
+    "longitude": 7.7250805,
+    "coordinate_source": "https://dotryvisit.com/annaba/p/balcon-panoramique-annaba-1ac8",
+    "wilaya_osm_relation": 1455599,
+    "commune_osm_relation": 1616109,
+    "category": "viewpoint",
+    "category_labels": {
+      "en": "Viewpoint",
+      "fr": "Point de vue",
+      "ar": "نقطة إطلالة"
+    },
+    "description": {
+      "en": "Balcon panoramique Annaba — viewpoint in Annaba, Algeria.",
+      "fr": "Balcon panoramique Annaba — point de vue à Annaba, Algérie.",
+      "ar": "Balcon panoramique Annaba — نقطة إطلالة في عنابة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "photography"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 20,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-balcon-panoramique-annaba-1ac8",
+        "url": "https://dotryvisit.com/annaba/p/balcon-panoramique-annaba-1ac8",
+        "name": "Balcon panoramique Annaba",
+        "lon": 7.7250805,
+        "lat": 36.9225168,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 38,
+    "review_count_display": "38",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/annaba/p/balcon-panoramique-annaba-1ac8",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

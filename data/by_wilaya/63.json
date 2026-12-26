@@ -1,0 +1,107 @@
+[
+  {
+    "id": "osm-w419591635",
+    "name": "Daiet El Ferd",
+    "names": {
+      "ar": null,
+      "fr": "Daiet El Ferd",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "63",
+    "wilaya": "El Aricha",
+    "wilaya_ar": "العريشة",
+    "legacy_wilaya_code": "13",
+    "commune": "El Aricha",
+    "commune_ar": "العريشة",
+    "latitude": 34.4952709,
+    "longitude": -1.2442204,
+    "coordinate_source": "https://www.openstreetmap.org/way/419591635",
+    "wilaya_osm_relation": 20815946,
+    "commune_osm_relation": 6666587,
+    "category": "wetland",
+    "category_labels": {
+      "en": "Wetland",
+      "fr": "Zone humide",
+      "ar": "منطقة رطبة"
+    },
+    "description": {
+      "en": "Daiet El Ferd — wetland in El Aricha, Algeria.",
+      "fr": "Daiet El Ferd — zone humide à El Aricha, Algérie.",
+      "ar": "Daiet El Ferd — منطقة رطبة في العريشة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "water",
+      "water": "lake"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w419591635",
+        "url": "https://www.openstreetmap.org/way/419591635",
+        "name": "Daiet El Ferd",
+        "lon": -1.2442204,
+        "lat": 34.4952709,
+        "distance_m": 0
+      },
+      {
+        "provider": "ramsar",
+        "url": "https://rsis.ramsar.org/ris/1419",
+        "name": "Dayet El Ferd"
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

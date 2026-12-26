@@ -1,0 +1,640 @@
+[
+  {
+    "id": "Q500367",
+    "name": "Kalâa des Béni Hammad",
+    "names": {
+      "ar": "قلعة بني حماد",
+      "fr": "Kalâa des Béni Hammad",
+      "en": "Qal'at Bani Hammad"
+    },
+    "aliases": [
+      "Al Qal'a of Beni Hammad",
+      "Fort Beni Hammad",
+      "Kalaat Beni Hamad",
+      "Qalaa Beni Hammad"
+    ],
+    "wilaya_code": "28",
+    "wilaya": "M'Sila",
+    "wilaya_ar": "المسيلة",
+    "legacy_wilaya_code": "28",
+    "commune": "Maadid",
+    "commune_ar": "المعاضيد",
+    "latitude": 35.8138889,
+    "longitude": 4.7933333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q500367",
+    "wilaya_osm_relation": 1278767,
+    "commune_osm_relation": 6547247,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "fortified palatine city in Algeria UNESCO World Heritage since 1980.",
+      "fr": "site archéologique en Algérie Patrimoine mondial de l’UNESCO depuis 1980.",
+      "ar": "موقع أثري في الجزائر مدرج في قائمة اليونسكو للتراث العالمي منذ 1980."
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q500367",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%A8%D9%86%D9%8A_%D8%AD%D9%85%D8%A7%D8%AF",
+      "en": "https://en.wikipedia.org/wiki/Qal%27at_Bani_Hammad",
+      "fr": "https://fr.wikipedia.org/wiki/Kal%C3%A2a_des_B%C3%A9ni_Hammad"
+    },
+    "unesco_id": "102",
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle",
+      "heritage": "1",
+      "wikidata": "Q500367",
+      "wikipedia": "fr:Kalâa des Béni Hammad"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q500367",
+        "url": "https://www.wikidata.org/wiki/Q500367",
+        "name": "Kalâa des Béni Hammad",
+        "lon": 4.7933333,
+        "lat": 35.8138889,
+        "types": [
+          "Q486972",
+          "Q7265965",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w381561430",
+        "url": "https://www.openstreetmap.org/way/381561430",
+        "name": "Kalaat Beni Hamad",
+        "lon": 4.7894058,
+        "lat": 35.821211,
+        "distance_m": 888
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n4109388756",
+        "url": "https://www.openstreetmap.org/node/4109388756",
+        "name": "Fort Beni Hammad",
+        "lon": 4.7894088,
+        "lat": 35.8212149,
+        "distance_m": 888
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w1379249575",
+        "url": "https://www.openstreetmap.org/way/1379249575",
+        "name": "Qalaa Beni Hammad",
+        "lon": 4.7923441,
+        "lat": 35.8224018,
+        "distance_m": 951
+      },
+      {
+        "provider": "unesco",
+        "id": "102",
+        "url": "https://whc.unesco.org/en/list/102",
+        "name": "Al Qal'a of Beni Hammad",
+        "lon": 4.78684,
+        "lat": 35.81844,
+        "year": "1980",
+        "distance_m": 774
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/msila-wilaya/",
+        "name": "Qal'a des Beni Hammad"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:28-2 Kalâa de Beni Hammad (3).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:28-2_Kal%C3%A2a_de_Beni_Hammad_(3).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/28-2_Kal%C3%A2a_de_Beni_Hammad_%283%29.jpg/960px-28-2_Kal%C3%A2a_de_Beni_Hammad_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "R hakka",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/28-2_Kal%C3%A2a_de_Beni_Hammad_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "df2c354cceea78b0c4d353c7ff009fbb089c5900b497dd7ea6e1af9164e40f6e",
+      "width": 960,
+      "height": 636,
+      "path": "images/Q500367.jpg"
+    },
+    "image_path": "images/Q500367.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/28-2_Kal%C3%A2a_de_Beni_Hammad_%283%29.jpg/960px-28-2_Kal%C3%A2a_de_Beni_Hammad_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "world_heritage",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q745975",
+    "name": "chott el Hodna",
+    "names": {
+      "ar": "شط الحضنة",
+      "fr": "chott el Hodna",
+      "en": "Chott el Hodna"
+    },
+    "aliases": [],
+    "wilaya_code": "28",
+    "wilaya": "M'Sila",
+    "wilaya_ar": "المسيلة",
+    "legacy_wilaya_code": "28",
+    "commune": "Souamaa",
+    "commune_ar": "السوامع",
+    "latitude": 35.4416667,
+    "longitude": 4.7666667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q745975",
+    "wilaya_osm_relation": 1278767,
+    "commune_osm_relation": 6547262,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "lake",
+      "fr": "chott el Hodna — lac à Souamaa, M'Sila, Algérie.",
+      "ar": "بحيرة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q745975",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B7_%D8%A7%D9%84%D8%AD%D8%B6%D9%86%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Chott_el_Hodna",
+      "fr": "https://fr.wikipedia.org/wiki/Chott_el_Hodna"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q745975",
+        "url": "https://www.wikidata.org/wiki/Q745975",
+        "name": "chott el Hodna",
+        "lon": 4.7666667,
+        "lat": 35.4416667,
+        "types": [
+          "Q23397"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Chottaryel.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chottaryel.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chottaryel.jpg/960px-Chottaryel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Chottaryel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "cc9b855b1147adf1950f6c16d2cdc31cd6364c461d6c1a998c91975c3d6b964a",
+      "width": 960,
+      "height": 643,
+      "path": "images/Q745975.jpg"
+    },
+    "image_path": "images/Q745975.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chottaryel.jpg/960px-Chottaryel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q18207810",
+    "name": "Monts du Hodna",
+    "names": {
+      "ar": "جبال حضنة",
+      "fr": "Monts du Hodna",
+      "en": "Hodna Mountains"
+    },
+    "aliases": [],
+    "wilaya_code": "28",
+    "wilaya": "M'Sila",
+    "wilaya_ar": "المسيلة",
+    "legacy_wilaya_code": "28",
+    "commune": "Maadid",
+    "commune_ar": "المعاضيد",
+    "latitude": 35.8167,
+    "longitude": 4.85,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q18207810",
+    "wilaya_osm_relation": 1278767,
+    "commune_osm_relation": 6547247,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountains in Algeria",
+      "fr": "chaîne montagneuse d'Algérie située dans le centre-est du pays.",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q18207810",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%AD%D8%B6%D9%86%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Hodna_Mountains",
+      "fr": "https://fr.wikipedia.org/wiki/Monts_du_Hodna"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q18207810",
+        "url": "https://www.wikidata.org/wiki/Q18207810",
+        "name": "Monts du Hodna",
+        "lon": 4.85,
+        "lat": 35.8167,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Qal'at Bani Hammad, Maadid, M'Sila Province, Algeria 2008.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Qal%27at_Bani_Hammad,_Maadid,_M%27Sila_Province,_Algeria_2008.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Qal%27at_Bani_Hammad%2C_Maadid%2C_M%27Sila_Province%2C_Algeria_2008.jpg/330px-Qal%27at_Bani_Hammad%2C_Maadid%2C_M%27Sila_Province%2C_Algeria_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Fdebbi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Qal%27at_Bani_Hammad%2C_Maadid%2C_M%27Sila_Province%2C_Algeria_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "f54f71c143270eb7fe3c78742f872e85aa334a32bc6aa06fe7c38c2d89294269",
+      "width": 330,
+      "height": 247,
+      "path": "images/Q18207810.jpg"
+    },
+    "image_path": "images/Q18207810.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Qal%27at_Bani_Hammad%2C_Maadid%2C_M%27Sila_Province%2C_Algeria_2008.jpg/330px-Qal%27at_Bani_Hammad%2C_Maadid%2C_M%27Sila_Province%2C_Algeria_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1195065654",
+    "name": "Musée de la Qalaa des Beni Hammad",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "28",
+    "wilaya": "M'Sila",
+    "wilaya_ar": "المسيلة",
+    "legacy_wilaya_code": "28",
+    "commune": "Maadid",
+    "commune_ar": "المعاضيد",
+    "latitude": 35.8170717,
+    "longitude": 4.7974007,
+    "coordinate_source": "https://www.openstreetmap.org/way/1195065654",
+    "wilaya_osm_relation": 1278767,
+    "commune_osm_relation": 6547247,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée de la Qalaa des Beni Hammad — museum in Maadid, M'Sila, Algeria.",
+      "fr": "Musée de la Qalaa des Beni Hammad — musée à Maadid, M'Sila, Algérie.",
+      "ar": "Musée de la Qalaa des Beni Hammad — متحف في المعاضيد، المسيلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1195065654",
+        "url": "https://www.openstreetmap.org/way/1195065654",
+        "name": "Musée de la Qalaa des Beni Hammad",
+        "lon": 4.7974007,
+        "lat": 35.8170717,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q125510365",
+    "name": "Grande mosquée de Kalâa des Béni Hammad",
+    "names": {
+      "ar": "المسجد الكبير (قلعة بني حماد)",
+      "fr": "Grande mosquée de Kalâa des Béni Hammad",
+      "en": "Great Mosque of Qal'at Bani Hammad"
+    },
+    "aliases": [],
+    "wilaya_code": "28",
+    "wilaya": "M'Sila",
+    "wilaya_ar": "المسيلة",
+    "legacy_wilaya_code": "28",
+    "commune": "Maadid",
+    "commune_ar": "المعاضيد",
+    "latitude": 35.8138889,
+    "longitude": 4.7933333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q125510365",
+    "wilaya_osm_relation": 1278767,
+    "commune_osm_relation": 6547247,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Mosque in M'sila, Algeria",
+      "fr": "mosquée historique à Maadid en Algérie",
+      "ar": "مسجد في قلعة بني حماد بالجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q125510365",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_(%D9%82%D9%84%D8%B9%D8%A9_%D8%A8%D9%86%D9%8A_%D8%AD%D9%85%D8%A7%D8%AF)",
+      "en": "https://en.wikipedia.org/wiki/Great_Mosque_of_Qal%27at_Bani_Hammad",
+      "fr": "https://fr.wikipedia.org/wiki/Grande_mosqu%C3%A9e_de_Kal%C3%A2a_des_B%C3%A9ni_Hammad"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q125510365",
+        "url": "https://www.wikidata.org/wiki/Q125510365",
+        "name": "Grande mosquée de Kalâa des Béni Hammad",
+        "lon": 4.7933333,
+        "lat": 35.8138889,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:28-2 Kalâa de Beni Hammad (4) (cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:28-2_Kal%C3%A2a_de_Beni_Hammad_(4)_(cropped).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/28-2_Kal%C3%A2a_de_Beni_Hammad_%284%29_%28cropped%29.jpg/960px-28-2_Kal%C3%A2a_de_Beni_Hammad_%284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "R hakka",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/28-2_Kal%C3%A2a_de_Beni_Hammad_%284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "9561ea1d8674d49cac2c0fdbb42d0ee5b416113b0194c8810d50075f2f2921bd",
+      "width": 960,
+      "height": 819,
+      "path": "images/Q125510365.jpg"
+    },
+    "image_path": "images/Q125510365.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/28-2_Kal%C3%A2a_de_Beni_Hammad_%284%29_%28cropped%29.jpg/960px-28-2_Kal%C3%A2a_de_Beni_Hammad_%284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

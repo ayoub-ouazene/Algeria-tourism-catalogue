@@ -1,0 +1,3656 @@
+[
+  {
+    "id": "osm-n5280672657",
+    "name": "Aqueduc Romain",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3501957,
+    "longitude": 6.6175773,
+    "coordinate_source": "https://www.openstreetmap.org/node/5280672657",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Aqueduc Romain — archaeological site in Constantine, Algeria.",
+      "fr": "Aqueduc Romain — site archéologique à Constantine, Algérie.",
+      "ar": "Aqueduc Romain — موقع أثري في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "ruins"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5280672657",
+        "url": "https://www.openstreetmap.org/node/5280672657",
+        "name": "Aqueduc Romain",
+        "lon": 6.6175773,
+        "lat": 36.3501957,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/aqueduc-romain-yfpm"
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": 4.4,
+    "review_count": 69,
+    "review_count_display": "69",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/aqueduc-romain-yfpm",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 27,
+    "visitor_rating_10": 8.8,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q1396850",
+    "name": "Tiddis",
+    "names": {
+      "ar": "تيديس",
+      "fr": "Tiddis",
+      "en": "Tiddis"
+    },
+    "aliases": [
+      "Ruines Romaines Tiddis",
+      "Ruines romaines de Tiddis"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Beni Hamidene",
+    "commune_ar": "بني حميدان",
+    "latitude": 36.4633333,
+    "longitude": 6.4838889,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1396850",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 4437758,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "a Roman city located in the Constantine Province in Algeria.",
+      "fr": "ville antique en Algérie",
+      "ar": "موقع أثري في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1396850",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D8%AF%D9%8A%D8%B3",
+      "en": "https://en.wikipedia.org/wiki/Tiddis",
+      "fr": "https://fr.wikipedia.org/wiki/Tiddis"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q1396850",
+      "wikipedia": "en:Tiddis"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1396850",
+        "url": "https://www.wikidata.org/wiki/Q1396850",
+        "name": "Tiddis",
+        "lon": 6.4838889,
+        "lat": 36.4633333,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n3650432490",
+        "url": "https://www.openstreetmap.org/node/3650432490",
+        "name": "Ruines Romaines Tiddis",
+        "lon": 6.4823717,
+        "lat": 36.4623723,
+        "distance_m": 173
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w215927252",
+        "url": "https://www.openstreetmap.org/way/215927252",
+        "name": "Ruines romaines de Tiddis",
+        "lon": 6.482455,
+        "lat": 36.462569,
+        "distance_m": 154
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/constantine-wilaya/",
+        "name": "Tiddis"
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/tiddis-ruins-9u4w"
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 132,
+    "review_count_display": "132",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/tiddis-ruins-9u4w",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 45,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Castellum Tidditanorum (Tiddis), Numidia, Algeria - 52574068083.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Castellum_Tidditanorum_(Tiddis),_Numidia,_Algeria_-_52574068083.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Castellum_Tidditanorum_%28Tiddis%29%2C_Numidia%2C_Algeria_-_52574068083.jpg/960px-Castellum_Tidditanorum_%28Tiddis%29%2C_Numidia%2C_Algeria_-_52574068083.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Carole Raddato",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Castellum_Tidditanorum_%28Tiddis%29%2C_Numidia%2C_Algeria_-_52574068083.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "052741d3cf4867e90c011954937e37c557b262d218665af496ab1a6fd0713cdc",
+      "width": 960,
+      "height": 641,
+      "path": "images/Q1396850.jpg"
+    },
+    "image_path": "images/Q1396850.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Castellum_Tidditanorum_%28Tiddis%29%2C_Numidia%2C_Algeria_-_52574068083.jpg/960px-Castellum_Tidditanorum_%28Tiddis%29%2C_Numidia%2C_Algeria_-_52574068083.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q62070288",
+    "name": "théâtre régional de Constantine Mohamed Tahar Fergani",
+    "names": {
+      "ar": null,
+      "fr": "théâtre régional de Constantine Mohamed Tahar Fergani",
+      "en": "Théâtre Régional de Constantine Mohamed Tahar Fergani"
+    },
+    "aliases": [
+      "Théâtre Régional de Constantine Mohamed Tahar Fergani"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.365165,
+    "longitude": 6.61072,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q62070288",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "culture",
+    "category_labels": {
+      "en": "Cultural venue",
+      "fr": "Lieu culturel",
+      "ar": "فضاء ثقافي"
+    },
+    "description": {
+      "en": "theatre in Constantine (Qasentina), Algeria",
+      "fr": "salle de spectacle à Constantine, Algérie",
+      "ar": "مسرح في قسنطينة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q62070288",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q62070288",
+        "url": "https://www.wikidata.org/wiki/Q62070288",
+        "name": "théâtre régional de Constantine Mohamed Tahar Fergani",
+        "lon": 6.61072,
+        "lat": 36.365165,
+        "types": [
+          "Q24354"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-5f7a2699cffca9a8",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Théâtre Régional de Constantine Mohamed Tahar Fergani",
+        "lon": 6.61072,
+        "lat": 36.365165,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 4,
+      "other_family_count": 17,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-2f81cbb133a2f44a",
+    "name": "Bab El Kantra Bridge",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Bab El Kantra Bridge"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.36906,
+    "longitude": 6.618211,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Constantine",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Bab El Kantra Bridge — historic landmark in Constantine, Algeria.",
+      "fr": "Bab El Kantra Bridge — monument historique à Constantine, Algérie.",
+      "ar": "Bab El Kantra Bridge — معلم تاريخي في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-2f81cbb133a2f44a",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Bab El Kantra Bridge",
+        "lon": 6.618211,
+        "lat": 36.36906,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/bab-el-kantra-bridge-hzw3"
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 472,
+    "review_count_display": "472",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/bab-el-kantra-bridge-hzw3",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 27,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Constantine, les gorges du Rhummel, l'arche naturelle et le pont El Kantara.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Constantine,_les_gorges_du_Rhummel,_l%27arche_naturelle_et_le_pont_El_Kantara.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Constantine%2C_les_gorges_du_Rhummel%2C_l%27arche_naturelle_et_le_pont_El_Kantara.jpg/960px-Constantine%2C_les_gorges_du_Rhummel%2C_l%27arche_naturelle_et_le_pont_El_Kantara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Abdelmadjid Louadfel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Constantine%2C_les_gorges_du_Rhummel%2C_l%27arche_naturelle_et_le_pont_El_Kantara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "ef2dedf1773b71e6069c6ae251e6509ae18368c942044c69d518565e380d3b6e",
+      "width": 960,
+      "height": 1440,
+      "path": "images/wv-2f81cbb133a2f44a.jpg"
+    },
+    "image_path": "images/wv-2f81cbb133a2f44a.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Constantine%2C_les_gorges_du_Rhummel%2C_l%27arche_naturelle_et_le_pont_El_Kantara.jpg/960px-Constantine%2C_les_gorges_du_Rhummel%2C_l%27arche_naturelle_et_le_pont_El_Kantara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q21012240",
+    "name": "monument aux morts de Constantine",
+    "names": {
+      "ar": null,
+      "fr": "monument aux morts de Constantine",
+      "en": "Monument aux morts de Constantine"
+    },
+    "aliases": [
+      "Monument aux morts"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3752,
+    "longitude": 6.6136,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q21012240",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Monument aux morts de Constantine — historic landmark in Constantine, Algeria.",
+      "fr": "arc de triomphe moderne en Algérie",
+      "ar": "monument aux morts de Constantine — معلم تاريخي في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q21012240",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Monument_aux_morts_de_Constantine"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "monument",
+      "wikidata": "Q21012240"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q21012240",
+        "url": "https://www.wikidata.org/wiki/Q21012240",
+        "name": "monument aux morts de Constantine",
+        "lon": 6.6136,
+        "lat": 36.3752,
+        "types": [
+          "Q143912"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w324456135",
+        "url": "https://www.openstreetmap.org/way/324456135",
+        "name": "Monument aux morts",
+        "lon": 6.6136928,
+        "lat": 36.3751977,
+        "distance_m": 8
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/monument-aux-morts-pk6d"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": 4.5,
+    "review_count": 787,
+    "review_count_display": "787",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/monument-aux-morts-pk6d",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 11,
+    "visitor_rating_10": 9.0,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Monument aux morts (Constantine).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Monument_aux_morts_(Constantine).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Monument_aux_morts_%28Constantine%29.jpg/960px-Monument_aux_morts_%28Constantine%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Monument_aux_morts_%28Constantine%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "e2e96bad85ff143a474445130bfa42590678c160d78b0d3c030b307f51efff72",
+      "width": 960,
+      "height": 685,
+      "path": "images/Q21012240.jpg"
+    },
+    "image_path": "images/Q21012240.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Monument_aux_morts_%28Constantine%29.jpg/960px-Monument_aux_morts_%28Constantine%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w24271655",
+    "name": "Passerelle Slimane Mellah",
+    "names": {
+      "ar": "جسر ملاح سليمان",
+      "fr": "Passerelle Slimane Mellah",
+      "en": "Slimane Mellah Bridge"
+    },
+    "aliases": [
+      "passerelle Slimane Mellah",
+      "جسر ملاح سليمان"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.36625,
+    "longitude": 6.6149797,
+    "coordinate_source": "https://www.openstreetmap.org/way/24271655",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Slimane Mellah Bridge — historic landmark in Constantine, Algeria.",
+      "fr": "Passerelle Slimane Mellah — monument historique à Constantine, Algérie.",
+      "ar": "جسر ملاح سليمان — معلم تاريخي في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "wikidata": "Q3368272",
+      "wikipedia": "ar:جسر ملاح سليمان"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w24271655",
+        "url": "https://www.openstreetmap.org/way/24271655",
+        "name": "جسر ملاح سليمان",
+        "lon": 6.6149797,
+        "lat": 36.36625,
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-23f08061f2ba3044",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "passerelle Slimane Mellah",
+        "lon": 6.61514,
+        "lat": 36.36632,
+        "distance_m": 16
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-c2973d35c2d21ad5",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Passerelle Slimane Mellah",
+        "lon": 6.61501,
+        "lat": 36.36631,
+        "distance_m": 7
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/mellah-slimane-bridge-1n1m"
+      }
+    ],
+    "rating_10": 9.4,
+    "rating_5": 4.7,
+    "review_count": 295,
+    "review_count_display": "295",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/mellah-slimane-bridge-1n1m",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 6,
+    "visitor_rating_10": 9.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Passerelle Mellah-Slimane 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Passerelle_Mellah-Slimane_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Passerelle_Mellah-Slimane_01.jpg/960px-Passerelle_Mellah-Slimane_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Passerelle_Mellah-Slimane_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "05271dc84f8b2a0cc59a38e790c5bb20a1ab851e4d6335932b68a16a0457a2c5",
+      "width": 960,
+      "height": 593,
+      "path": "images/osm-w24271655.jpg"
+    },
+    "image_path": "images/osm-w24271655.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Passerelle_Mellah-Slimane_01.jpg/960px-Passerelle_Mellah-Slimane_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-a09b9de0b48978ed",
+    "name": "Salah Bey Viaduct",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Salah Bey Viaduct"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.357405,
+    "longitude": 6.614478,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Constantine",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Salah Bey Viaduct — historic landmark in Constantine, Algeria.",
+      "fr": "Salah Bey Viaduct — monument historique à Constantine, Algérie.",
+      "ar": "Salah Bey Viaduct — معلم تاريخي في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-a09b9de0b48978ed",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Salah Bey Viaduct",
+        "lon": 6.614478,
+        "lat": 36.357405,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/salah-bey-bridge-1iln"
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 430,
+    "review_count_display": "430",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/salah-bey-bridge-1iln",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 34,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Constantine, le pont Salah Bey -1-.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Constantine,_le_pont_Salah_Bey_-1-.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Constantine%2C_le_pont_Salah_Bey_-1-.jpg/960px-Constantine%2C_le_pont_Salah_Bey_-1-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Louadfel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Constantine%2C_le_pont_Salah_Bey_-1-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "a3160820f6ff37bec4c2344d29308cb51641e7d443fb3dac50903977058a77b2",
+      "width": 960,
+      "height": 540,
+      "path": "images/wv-a09b9de0b48978ed.jpg"
+    },
+    "image_path": "images/wv-a09b9de0b48978ed.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Constantine%2C_le_pont_Salah_Bey_-1-.jpg/960px-Constantine%2C_le_pont_Salah_Bey_-1-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-26c899c92b9596fe",
+    "name": "Sidi M'Cid Bridge",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Sidi M'Cid Bridge"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.372446,
+    "longitude": 6.614317,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Constantine",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Sidi M'Cid Bridge — historic landmark in Constantine, Algeria.",
+      "fr": "Sidi M'Cid Bridge — monument historique à Constantine, Algérie.",
+      "ar": "Sidi M'Cid Bridge — معلم تاريخي في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-26c899c92b9596fe",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Sidi M'Cid Bridge",
+        "lon": 6.614317,
+        "lat": 36.372446,
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/sidi-m-cid-bridge-1jvp"
+      }
+    ],
+    "rating_10": 9.4,
+    "rating_5": 4.7,
+    "review_count": 1748,
+    "review_count_display": "1,748",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/sidi-m-cid-bridge-1jvp",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 18,
+    "visitor_rating_10": 9.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Pont de Sidi M'Cid Constantine.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pont_de_Sidi_M%27Cid_Constantine.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Pont_de_Sidi_M%27Cid_Constantine.jpg/960px-Pont_de_Sidi_M%27Cid_Constantine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Berrahma.lamine",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pont_de_Sidi_M%27Cid_Constantine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "515dcfc56070e3c297934b0de5cdddaf57ca1135766b395fb2e964b532ed0ea9",
+      "width": 960,
+      "height": 720,
+      "path": "images/wv-26c899c92b9596fe.jpg"
+    },
+    "image_path": "images/wv-26c899c92b9596fe.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Pont_de_Sidi_M%27Cid_Constantine.jpg/960px-Pont_de_Sidi_M%27Cid_Constantine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q16665606",
+    "name": "musée national Cirta",
+    "names": {
+      "ar": "المتحف الوطني سيرتا",
+      "fr": "musée national Cirta",
+      "en": "Cirta National Museum"
+    },
+    "aliases": [
+      "Gustave Mercier Museum",
+      "Musée Public National Cirta"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3631,
+    "longitude": 6.6073,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q16665606",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Algerian archaeological museum",
+      "fr": "musée archéologique algérien",
+      "ar": "متحف أثري جزائري"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q16665606",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A_%D8%B3%D9%8A%D8%B1%D8%AA%D8%A7",
+      "fr": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_Cirta"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": "Su-Th 08:30-16:30; Fr 10:00-12:00, 14:00-20:00; Sa 10:00-12:00, 13:00-20:00",
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": "http://cirtamuseum.org.dz",
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum",
+      "wikidata": "Q16665606",
+      "wikipedia": "fr:Musée Cirta"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q16665606",
+        "url": "https://www.wikidata.org/wiki/Q16665606",
+        "name": "musée national Cirta",
+        "lon": 6.6073,
+        "lat": 36.3631,
+        "types": [
+          "Q17431399",
+          "Q3329412",
+          "Q33506"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w312353688",
+        "url": "https://www.openstreetmap.org/way/312353688",
+        "name": "Musée Public National Cirta",
+        "lon": 6.6071112,
+        "lat": 36.3628499,
+        "distance_m": 33
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-3915aa563bd07766",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Gustave Mercier Museum",
+        "lon": 6.6073,
+        "lat": 36.36288,
+        "distance_m": 24
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/cirta-museum-4ak0"
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": 4.4,
+    "review_count": 500,
+    "review_count_display": "500",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/cirta-museum-4ak0",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 4,
+    "visitor_rating_10": 8.8,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Musée national Cirta 03.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_national_Cirta_03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mus%C3%A9e_national_Cirta_03.jpg/960px-Mus%C3%A9e_national_Cirta_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Mus%C3%A9e_national_Cirta_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "53dca7ee7fca9a7c3677ee1cae195202e8589025fe52022d9247ca83e3930f20",
+      "width": 960,
+      "height": 663,
+      "path": "images/Q16665606.jpg"
+    },
+    "image_path": "images/Q16665606.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mus%C3%A9e_national_Cirta_03.jpg/960px-Mus%C3%A9e_national_Cirta_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w312325317",
+    "name": "Palais du Bey",
+    "names": {
+      "ar": "قصر الباي",
+      "fr": "Palais du Bey",
+      "en": "Ahmed Bey Palace"
+    },
+    "aliases": [
+      "Ahmed Bey Palace",
+      "Palace of Ahmed Bey"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3677546,
+    "longitude": 6.611644,
+    "coordinate_source": "https://www.openstreetmap.org/way/312325317",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "palace",
+    "category_labels": {
+      "en": "Palace",
+      "fr": "Palais",
+      "ar": "قصر"
+    },
+    "description": {
+      "en": "Ahmed Bey Palace — palace in Constantine, Algeria.",
+      "fr": "Palais du Bey — palais à Constantine, Algérie.",
+      "ar": "قصر الباي — قصر في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "castle"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w312325317",
+        "url": "https://www.openstreetmap.org/way/312325317",
+        "name": "Palais du Bey",
+        "lon": 6.611644,
+        "lat": 36.3677546,
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-11127626",
+        "url": "https://www.geonames.org/11127626",
+        "name": "Palais du Bey",
+        "lon": 6.61188,
+        "lat": 36.36763,
+        "code": "MNMT",
+        "distance_m": 25
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-c9780354994a76e0",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Ahmed Bey Palace",
+        "lon": 6.611195,
+        "lat": 36.367654,
+        "distance_m": 42
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-849a24db80cf4291",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Palace of Ahmed Bey",
+        "lon": 6.61147,
+        "lat": 36.36784,
+        "distance_m": 18
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/constantine-wilaya/",
+        "name": "Le palais d'Ahmed Bey"
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/place-1rne"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": 4.5,
+    "review_count": 102,
+    "review_count_display": "102",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/place-1rne",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 10,
+    "visitor_rating_10": 9.0,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23830105",
+    "name": "Bois de la Légion d'Honneur",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Bois de la Légion d'Honneur"
+    },
+    "aliases": [
+      "Bois de la Légion d’Honneur"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3722222,
+    "longitude": 6.6336111,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23830105",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "park",
+    "category_labels": {
+      "en": "Park",
+      "fr": "Parc",
+      "ar": "منتزه"
+    },
+    "description": {
+      "en": "park in Constantine Province, Algeria",
+      "fr": "Bois de la Légion d'Honneur — parc à Constantine, Algérie.",
+      "ar": "متنزه في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23830105",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23830105",
+        "url": "https://www.wikidata.org/wiki/Q23830105",
+        "name": "Bois de la Légion d'Honneur",
+        "lon": 6.6336111,
+        "lat": 36.3722222,
+        "types": [
+          "Q22698"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-22e111f8069cb509",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Bois de la Légion d'Honneur",
+        "lon": 6.633611,
+        "lat": 36.372222,
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2575972",
+        "url": "https://www.geonames.org/2575972",
+        "name": "Bois de la Légion d’Honneur",
+        "lon": 6.63361,
+        "lat": 36.37222,
+        "code": "PRK",
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 6,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q97328004",
+    "name": "Grande Mosquée de Constantine",
+    "names": {
+      "ar": "مسجد الجامع الكبير",
+      "fr": "Grande Mosquée de Constantine",
+      "en": "Great Mosque of Constantine"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3658333,
+    "longitude": 6.6127778,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q97328004",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "mosque in Constantine City, Constantine Province, Algeria",
+      "fr": "Grande Mosquée de Constantine — patrimoine religieux à Constantine, Algérie.",
+      "ar": "مسجد في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q97328004",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_(%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9)",
+      "en": "https://en.wikipedia.org/wiki/Great_Mosque_of_Constantine",
+      "fr": "https://fr.wikipedia.org/wiki/Grande_Mosqu%C3%A9e_de_Constantine"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q97328004",
+        "url": "https://www.wikidata.org/wiki/Q97328004",
+        "name": "Grande Mosquée de Constantine",
+        "lon": 6.6127778,
+        "lat": 36.3658333,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/grande-mosquee-de-constantine-13te"
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 98,
+    "review_count_display": "98",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/grande-mosquee-de-constantine-13te",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 14,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:La grande mosquée (la médina).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:La_grande_mosqu%C3%A9e_(la_m%C3%A9dina).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/La_grande_mosqu%C3%A9e_%28la_m%C3%A9dina%29.jpg/330px-La_grande_mosqu%C3%A9e_%28la_m%C3%A9dina%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Lilith108",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d1/La_grande_mosqu%C3%A9e_%28la_m%C3%A9dina%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "ea4edb19e1f7a9054b11369ff92abaa2789c5d28d7b281f00fec10e8895f8ef8",
+      "width": 330,
+      "height": 440,
+      "path": "images/Q97328004.jpg"
+    },
+    "image_path": "images/Q97328004.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/La_grande_mosqu%C3%A9e_%28la_m%C3%A9dina%29.jpg/330px-La_grande_mosqu%C3%A9e_%28la_m%C3%A9dina%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q85829801",
+    "name": "Mausolée royal de Soumaâ El Khroub",
+    "names": {
+      "ar": "ضريح الملك ماسينيسا",
+      "fr": "Mausolée royal de Soumaâ El Khroub",
+      "en": "Royal Mausoleum of Soumaâ El Khroub"
+    },
+    "aliases": [
+      "Soumma Mausoleum"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "El Khroub",
+    "commune_ar": "الخروب",
+    "latitude": 36.2721,
+    "longitude": 6.7252,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q85829801",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 4437507,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Tombs in Algeria",
+      "fr": "tombeau en Algérie",
+      "ar": "ضريح ملكي نوميدي"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q85829801",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B6%D8%B1%D9%8A%D8%AD_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%85%D8%A7%D8%B3%D9%8A%D9%86%D9%8A%D8%B3%D8%A7",
+      "fr": "https://fr.wikipedia.org/wiki/Souma%C3%A2_du_Khroub"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q85829801",
+        "url": "https://www.wikidata.org/wiki/Q85829801",
+        "name": "Mausolée royal de Soumaâ El Khroub",
+        "lon": 6.7252,
+        "lat": 36.2721,
+        "types": [
+          "Q162875"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-91d7d7b1a66e3e21",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Soumma Mausoleum",
+        "lon": 6.72512,
+        "lat": 36.27216,
+        "distance_m": 10
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/massinissa-royal-tomb-1d6u"
+      }
+    ],
+    "rating_10": 8.4,
+    "rating_5": 4.2,
+    "review_count": 266,
+    "review_count_display": "266",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/massinissa-royal-tomb-1d6u",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 2,
+    "visitor_rating_10": 8.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Massinissa Tomb 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Massinissa_Tomb_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Massinissa_Tomb_01.jpg/960px-Massinissa_Tomb_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Massinissa_Tomb_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "0892e1880514ed10c129aba817a7a0674001732482aa1fc7f9a8d0d983b8fad8",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q85829801.jpg"
+    },
+    "image_path": "images/Q85829801.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Massinissa_Tomb_01.jpg/960px-Massinissa_Tomb_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q3846204",
+    "name": "mosquée Émir Abdelkader",
+    "names": {
+      "ar": "مسجد الأمير عبد القادر",
+      "fr": "mosquée Émir Abdelkader",
+      "en": "Emir Abdelkader Mosque"
+    },
+    "aliases": [
+      "Emir Abd Elkader Mosque",
+      "Emir Abdel Kader University & Mosque",
+      "Mosquée Emir Abdelkader"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.347063,
+    "longitude": 6.6033373,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3846204",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "mosque in Constantine, Algeria",
+      "fr": "mosquée en Algérie",
+      "ar": "مسجد يقع في قسنطينة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3846204",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1",
+      "en": "https://en.wikipedia.org/wiki/Emir_Abdelkader_Mosque",
+      "fr": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_%C3%89mir_Abdelkader"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": "http://www.univ-emir.dz/",
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q3846204",
+      "wikipedia": "fr:Mosquée Émir Abdelkader"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3846204",
+        "url": "https://www.wikidata.org/wiki/Q3846204",
+        "name": "mosquée Émir Abdelkader",
+        "lon": 6.6033373,
+        "lat": 36.347063,
+        "types": [
+          "Q2319498",
+          "Q32815"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-r5397416",
+        "url": "https://www.openstreetmap.org/relation/5397416",
+        "name": "Mosquée Emir Abdelkader",
+        "lon": 6.6033193,
+        "lat": 36.3468413,
+        "distance_m": 25
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-b91e76a0e2ec961b",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Emir Abd Elkader Mosque",
+        "lon": 6.60335,
+        "lat": 36.34687,
+        "distance_m": 21
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-3b6f63bb7ad7b5c8",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Emir Abdel Kader University & Mosque",
+        "lon": 6.60352,
+        "lat": 36.34711,
+        "distance_m": 17
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/constantine-wilaya/",
+        "name": "La mosquée de l'Émir Abdelkader"
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/amir-abdel-kader-mosque-1bwg"
+      }
+    ],
+    "rating_10": 9.6,
+    "rating_5": 4.8,
+    "review_count": 2066,
+    "review_count_display": "2,066",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/amir-abdel-kader-mosque-1bwg",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 9.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Abd al-Qádir 18.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Abd_al-Q%C3%A1dir_18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Abd_al-Q%C3%A1dir_18.jpg/960px-Abd_al-Q%C3%A1dir_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Abd_al-Q%C3%A1dir_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "312ce710bf389655e50e6dd5517bf5f5f97dae139ccdf480d952324d5931f1a5",
+      "width": 960,
+      "height": 794,
+      "path": "images/Q3846204.jpg"
+    },
+    "image_path": "images/Q3846204.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Abd_al-Q%C3%A1dir_18.jpg/960px-Abd_al-Q%C3%A1dir_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q110443035",
+    "name": "mosquée Sidi Lakhdar",
+    "names": {
+      "ar": "الجامع الأخضر",
+      "fr": "mosquée Sidi Lakhdar",
+      "en": "Sidi Lakhdar Mosque"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3676706,
+    "longitude": 6.6138792,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q110443035",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "mosque in Constantine City, Constantine Province, Algeria",
+      "fr": "bâtiment en Algérie",
+      "ar": "مسجد يقع في قسنطينة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q110443035",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1_(%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9)",
+      "en": "https://en.wikipedia.org/wiki/Sidi_Lakhdar_Mosque",
+      "fr": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_Sidi_Lakhdar"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q110443035",
+        "url": "https://www.wikidata.org/wiki/Q110443035",
+        "name": "mosquée Sidi Lakhdar",
+        "lon": 6.6138792,
+        "lat": 36.3676706,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/constantine/p/mosque-sidi-lakhdar-hbck"
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": 4.3,
+    "review_count": 33,
+    "review_count_display": "33",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/mosque-sidi-lakhdar-hbck",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 38,
+    "visitor_rating_10": 8.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Sidi Lakhdar Mosque 2 Constantine 1900.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sidi_Lakhdar_Mosque_2_Constantine_1900.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sidi_Lakhdar_Mosque_2_Constantine_1900.jpg/330px-Sidi_Lakhdar_Mosque_2_Constantine_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "ARNAVILLE",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sidi_Lakhdar_Mosque_2_Constantine_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "4fedc4f6d2d9cc80ca4190491be74403493229f72722cf5360cf8b3fce39dcbb",
+      "width": 330,
+      "height": 483,
+      "path": "images/Q110443035.jpg"
+    },
+    "image_path": "images/Q110443035.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sidi_Lakhdar_Mosque_2_Constantine_1900.jpg/330px-Sidi_Lakhdar_Mosque_2_Constantine_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q110206884",
+    "name": "Arsacal",
+    "names": {
+      "ar": null,
+      "fr": "Arsacal",
+      "en": "Arsacal"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Aïn Smara",
+    "commune_ar": "عين سمارة",
+    "latitude": 36.306151,
+    "longitude": 6.45677,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q110206884",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 4434146,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient village in Numidia",
+      "fr": "ville antique en Algérie",
+      "ar": "Arsacal — موقع أثري في عين سمارة، قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q110206884",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Arsacal"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q110206884",
+        "url": "https://www.wikidata.org/wiki/Q110206884",
+        "name": "Arsacal",
+        "lon": 6.45677,
+        "lat": 36.306151,
+        "types": [
+          "Q15661340"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q1093156",
+    "name": "Cirta",
+    "names": {
+      "ar": "سيرتا",
+      "fr": "Cirta",
+      "en": "Cirta"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.368115,
+    "longitude": 6.613303,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q1093156",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "major ancient city of Numidia, now Constantine in Algeria",
+      "fr": "ville antique capitale du Royaume de Numidie, correspondant à la ville moderne de Constantine en Algérie",
+      "ar": "مدينة نوميدية عاصمة مملكة نوميديا قسنطينة حاليا"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q1093156",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%B1%D8%AA%D8%A7",
+      "en": "https://en.wikipedia.org/wiki/Cirta",
+      "fr": "https://fr.wikipedia.org/wiki/Cirta"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q1093156",
+        "url": "https://www.wikidata.org/wiki/Q1093156",
+        "name": "Cirta",
+        "lon": 6.613303,
+        "lat": 36.368115,
+        "types": [
+          "Q15661340",
+          "Q2202509",
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Cirta mosaic.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cirta_mosaic.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cirta_mosaic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Ghirlandajo at en.wikipedia",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cirta_mosaic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "2649809c3f7d56902596544b92afe012650482a42a1eb5818cfbd92f0ec113e1",
+      "width": 375,
+      "height": 600,
+      "path": "images/Q1093156.jpg"
+    },
+    "image_path": "images/Q1093156.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cirta_mosaic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1268274982",
+    "name": "Mausolée de Quintus Lollius Urbicus",
+    "names": {
+      "ar": null,
+      "fr": "Mausolée de Quintus Lollius Urbicus",
+      "en": "Mausoleum of Quintus Lollius Urbicus"
+    },
+    "aliases": [
+      "Quintus Lollius Urbicus Mausoleum"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Beni Hamidene",
+    "commune_ar": "بني حميدان",
+    "latitude": 36.4897774,
+    "longitude": 6.4834583,
+    "coordinate_source": "https://www.openstreetmap.org/way/1268274982",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 4437758,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Mausoleum of Quintus Lollius Urbicus — archaeological site in Beni Hamidene, Constantine, Algeria.",
+      "fr": "Mausolée de Quintus Lollius Urbicus — site archéologique à Beni Hamidene, Constantine, Algérie.",
+      "ar": "Quintus Lollius Urbicus Mausoleum — موقع أثري في بني حميدان، قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q86725228",
+      "wikipedia": "ar:ضريح لوليوس أربيكيوس"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1268274982",
+        "url": "https://www.openstreetmap.org/way/1268274982",
+        "name": "Quintus Lollius Urbicus Mausoleum",
+        "lon": 6.4834583,
+        "lat": 36.4897774,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-d1381c735daffa27",
+    "name": "Ruins of the Antonian Roman aqueduct",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Ruins of the Antonian Roman aqueduct"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.35037,
+    "longitude": 6.61738,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Constantine",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Ruins of the Antonian Roman aqueduct — archaeological site in Constantine, Algeria.",
+      "fr": "Ruins of the Antonian Roman aqueduct — site archéologique à Constantine, Algérie.",
+      "ar": "Ruins of the Antonian Roman aqueduct — موقع أثري في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-d1381c735daffa27",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Ruins of the Antonian Roman aqueduct",
+        "lon": 6.61738,
+        "lat": 36.35037,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n13679576220",
+    "name": "Grotte des Ours",
+    "names": {
+      "ar": "كهف الدببة",
+      "fr": "Grotte des Ours",
+      "en": null
+    },
+    "aliases": [
+      "كهف الدببة"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3810706,
+    "longitude": 6.6180569,
+    "coordinate_source": "https://www.openstreetmap.org/node/13679576220",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "Grotte des Ours — cave in Constantine, Algeria.",
+      "fr": "Grotte des Ours — grotte à Constantine, Algérie.",
+      "ar": "كهف الدببة — كهف في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "cave_entrance"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n13679576220",
+        "url": "https://www.openstreetmap.org/node/13679576220",
+        "name": "كهف الدببة",
+        "lon": 6.6180569,
+        "lat": 36.3810706,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n13681558719",
+    "name": "Grotte des pigeons",
+    "names": {
+      "ar": "غار الحمام",
+      "fr": "Grotte des pigeons",
+      "en": "Pigeons' Grotto"
+    },
+    "aliases": [
+      "غار الحمام"
+    ],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.372009,
+    "longitude": 6.6122168,
+    "coordinate_source": "https://www.openstreetmap.org/node/13681558719",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "Pigeons' Grotto — cave in Constantine, Algeria.",
+      "fr": "Grotte des pigeons — grotte à Constantine, Algérie.",
+      "ar": "غار الحمام — كهف في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "cave_entrance"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n13681558719",
+        "url": "https://www.openstreetmap.org/node/13681558719",
+        "name": "غار الحمام",
+        "lon": 6.6122168,
+        "lat": 36.372009,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-culture-palace-1doi",
+    "name": "Culture Palace",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.351318,
+    "longitude": 6.609087,
+    "coordinate_source": "https://dotryvisit.com/constantine/p/culture-palace-1doi",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "culture",
+    "category_labels": {
+      "en": "Cultural venue",
+      "fr": "Lieu culturel",
+      "ar": "فضاء ثقافي"
+    },
+    "description": {
+      "en": "Culture Palace — cultural venue in Constantine, Algeria.",
+      "fr": "Culture Palace — lieu culturel à Constantine, Algérie.",
+      "ar": "Culture Palace — فضاء ثقافي في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-culture-palace-1doi",
+        "url": "https://dotryvisit.com/constantine/p/culture-palace-1doi",
+        "name": "Culture Palace",
+        "lon": 6.609087,
+        "lat": 36.351318,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": 4.3,
+    "review_count": 141,
+    "review_count_display": "141",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/culture-palace-1doi",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 8.6,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q12242909",
+    "name": "théâtre régional de Constantine",
+    "names": {
+      "ar": "مسرح قسنطينة الجهوي",
+      "fr": "théâtre régional de Constantine",
+      "en": "Constantine Regional Theater"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3652816,
+    "longitude": 6.6104764,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q12242909",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "culture",
+    "category_labels": {
+      "en": "Cultural venue",
+      "fr": "Lieu culturel",
+      "ar": "فضاء ثقافي"
+    },
+    "description": {
+      "en": "theatre in Algeria",
+      "fr": "théâtre en Algérie",
+      "ar": "مسرح في قسنطينة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q12242909",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%B1%D8%AD_%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A",
+      "fr": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_r%C3%A9gional_de_Constantine"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q12242909",
+        "url": "https://www.wikidata.org/wiki/Q12242909",
+        "name": "théâtre régional de Constantine",
+        "lon": 6.6104764,
+        "lat": 36.3652816,
+        "types": [
+          "Q24354"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 4,
+      "other_family_count": 17,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Intérieur du théâtre de Constantine.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_du_th%C3%A9%C3%A2tre_de_Constantine.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Int%C3%A9rieur_du_th%C3%A9%C3%A2tre_de_Constantine.jpg/960px-Int%C3%A9rieur_du_th%C3%A9%C3%A2tre_de_Constantine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mouhieddinek",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/Int%C3%A9rieur_du_th%C3%A9%C3%A2tre_de_Constantine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "89ae8a719c21f71cb907fd487e137743bfebe45d4c8a1c6d1907c4c750977628",
+      "width": 960,
+      "height": 815,
+      "path": "images/Q12242909.jpg"
+    },
+    "image_path": "images/Q12242909.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Int%C3%A9rieur_du_th%C3%A9%C3%A2tre_de_Constantine.jpg/960px-Int%C3%A9rieur_du_th%C3%A9%C3%A2tre_de_Constantine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-djebel-el-wahch-forest-12te",
+    "name": "Djebel El Wahch Forest",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.4002507,
+    "longitude": 6.6661708,
+    "coordinate_source": "https://dotryvisit.com/constantine/p/djebel-el-wahch-forest-12te",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "forest",
+    "category_labels": {
+      "en": "Forest",
+      "fr": "Forêt",
+      "ar": "غابة"
+    },
+    "description": {
+      "en": "Djebel El Wahch Forest — forest in Constantine, Algeria.",
+      "fr": "Djebel El Wahch Forest — forêt à Constantine, Algérie.",
+      "ar": "Djebel El Wahch Forest — غابة في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-djebel-el-wahch-forest-12te",
+        "url": "https://dotryvisit.com/constantine/p/djebel-el-wahch-forest-12te",
+        "name": "Djebel El Wahch Forest",
+        "lon": 6.6661708,
+        "lat": 36.4002507,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.4,
+    "rating_5": 4.2,
+    "review_count": 198,
+    "review_count_display": "198",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/djebel-el-wahch-forest-12te",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 8.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-2cd5aeb3cc0b042d",
+    "name": "Casbah",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Casbah"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.36765,
+    "longitude": 6.61233,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Constantine",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "ksar",
+    "category_labels": {
+      "en": "Historic settlement",
+      "fr": "Habitat historique",
+      "ar": "تجمع عمراني تاريخي"
+    },
+    "description": {
+      "en": "Casbah — historic settlement in Constantine, Algeria.",
+      "fr": "Casbah — habitat historique à Constantine, Algérie.",
+      "ar": "Casbah — تجمع عمراني تاريخي في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-2cd5aeb3cc0b042d",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Casbah",
+        "lon": 6.61233,
+        "lat": 36.36765,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-souika-vieille-ville-de-constantine-1afx",
+    "name": "SOUIKA _ vieille ville de constantine",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3650722,
+    "longitude": 6.6124714,
+    "coordinate_source": "https://dotryvisit.com/constantine/p/souika-vieille-ville-de-constantine-1afx",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "ksar",
+    "category_labels": {
+      "en": "Historic settlement",
+      "fr": "Habitat historique",
+      "ar": "تجمع عمراني تاريخي"
+    },
+    "description": {
+      "en": "SOUIKA _ vieille ville de constantine — historic settlement in Constantine, Algeria.",
+      "fr": "SOUIKA _ vieille ville de constantine — habitat historique à Constantine, Algérie.",
+      "ar": "SOUIKA _ vieille ville de constantine — تجمع عمراني تاريخي في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-souika-vieille-ville-de-constantine-1afx",
+        "url": "https://dotryvisit.com/constantine/p/souika-vieille-ville-de-constantine-1afx",
+        "name": "SOUIKA _ vieille ville de constantine",
+        "lon": 6.6124714,
+        "lat": 36.3650722,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": 4.4,
+    "review_count": 42,
+    "review_count_display": "42",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/souika-vieille-ville-de-constantine-1afx",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 8.8,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-sidi-rached-bridge-d32m",
+    "name": "Sidi Rached Bridge",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3624189,
+    "longitude": 6.6137001,
+    "coordinate_source": "https://dotryvisit.com/constantine/p/sidi-rached-bridge-d32m",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Sidi Rached Bridge — historic landmark in Constantine, Algeria.",
+      "fr": "Sidi Rached Bridge — monument historique à Constantine, Algérie.",
+      "ar": "Sidi Rached Bridge — معلم تاريخي في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-sidi-rached-bridge-d32m",
+        "url": "https://dotryvisit.com/constantine/p/sidi-rached-bridge-d32m",
+        "name": "Sidi Rached Bridge",
+        "lon": 6.6137001,
+        "lat": 36.3624189,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 147,
+    "review_count_display": "147",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/sidi-rached-bridge-d32m",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-the-falls-bridge-1mwh",
+    "name": "The Falls Bridge",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.373025,
+    "longitude": 6.6112272,
+    "coordinate_source": "https://dotryvisit.com/constantine/p/the-falls-bridge-1mwh",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "The Falls Bridge — historic landmark in Constantine, Algeria.",
+      "fr": "The Falls Bridge — monument historique à Constantine, Algérie.",
+      "ar": "The Falls Bridge — معلم تاريخي في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-the-falls-bridge-1mwh",
+        "url": "https://dotryvisit.com/constantine/p/the-falls-bridge-1mwh",
+        "name": "The Falls Bridge",
+        "lon": 6.6112272,
+        "lat": 36.373025,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.4,
+    "rating_5": 4.7,
+    "review_count": 82,
+    "review_count_display": "82",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/the-falls-bridge-1mwh",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 9.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-parc-du-bardo-1so0",
+    "name": "Parc du Bardo",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3616508,
+    "longitude": 6.6119282,
+    "coordinate_source": "https://dotryvisit.com/constantine/p/parc-du-bardo-1so0",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "park",
+    "category_labels": {
+      "en": "Park",
+      "fr": "Parc",
+      "ar": "منتزه"
+    },
+    "description": {
+      "en": "Parc du Bardo — park in Constantine, Algeria.",
+      "fr": "Parc du Bardo — parc à Constantine, Algérie.",
+      "ar": "Parc du Bardo — منتزه في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-parc-du-bardo-1so0",
+        "url": "https://dotryvisit.com/constantine/p/parc-du-bardo-1so0",
+        "name": "Parc du Bardo",
+        "lon": 6.6119282,
+        "lat": 36.3616508,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.4,
+    "rating_5": 4.2,
+    "review_count": 100,
+    "review_count_display": "100",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/parc-du-bardo-1so0",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 8.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-d1c1bb4b237cb33a",
+    "name": "Ben-Badis Mosque",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Ben-Badis Mosque"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.31148,
+    "longitude": 6.63173,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Constantine",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Ben-Badis Mosque — religious heritage in Constantine, Algeria.",
+      "fr": "Ben-Badis Mosque — patrimoine religieux à Constantine, Algérie.",
+      "ar": "Ben-Badis Mosque — معلم ديني في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-d1c1bb4b237cb33a",
+        "url": "https://en.wikivoyage.org/wiki/Constantine",
+        "name": "Ben-Badis Mosque",
+        "lon": 6.63173,
+        "lat": 36.31148,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q131375558",
+    "name": "mosquée Abu Musa Al-Ashari",
+    "names": {
+      "ar": "مسجد أبي موسى الأشعري",
+      "fr": "mosquée Abu Musa Al-Ashari",
+      "en": "Abu Musa Al-Ashari Mosque"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3044444,
+    "longitude": 6.6194444,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q131375558",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Abu Musa Al-Ashari Mosque, Constantine",
+      "fr": "mosquée Abu Musa Al-Ashari, Constantine",
+      "ar": "مسجد أبي موسى الأشعري، قسنطينة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar"
+    ],
+    "wikidata_id": "Q131375558",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%A8%D9%8A_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%A3%D8%B4%D8%B9%D8%B1%D9%8A"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q131375558",
+        "url": "https://www.wikidata.org/wiki/Q131375558",
+        "name": "mosquée Abu Musa Al-Ashari",
+        "lon": 6.6194444,
+        "lat": 36.3044444,
+        "types": [
+          "Q2319498",
+          "Q32815"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:مسجد أبي موسى الأشعري قسنطينة الجزائر.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%A8%D9%8A_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%A3%D8%B4%D8%B9%D8%B1%D9%8A_%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%A8%D9%8A_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%A3%D8%B4%D8%B9%D8%B1%D9%8A_%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1.jpg/330px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%A8%D9%8A_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%A3%D8%B4%D8%B9%D8%B1%D9%8A_%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Radhy365",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/88/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%A8%D9%8A_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%A3%D8%B4%D8%B9%D8%B1%D9%8A_%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "86e40a8a7098f5d7cc0dad5b40e8a232f03e9c085a0e702ce91b361d007a0bab",
+      "width": 330,
+      "height": 328,
+      "path": "images/Q131375558.jpg"
+    },
+    "image_path": "images/Q131375558.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%A8%D9%8A_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%A3%D8%B4%D8%B9%D8%B1%D9%8A_%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1.jpg/330px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%A8%D9%8A_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%A3%D8%B4%D8%B9%D8%B1%D9%8A_%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q110128473",
+    "name": "mosquée Hassan Bey",
+    "names": {
+      "ar": "مسجد الباي",
+      "fr": "mosquée Hassan Bey",
+      "en": "Hassan Bey Mosque"
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.36723,
+    "longitude": 6.61176,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q110128473",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Mosque in Constantine, Algeria",
+      "fr": "mosquée à Constantine en Algérie",
+      "ar": "مسجد في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q110128473",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A8%D8%A7%D9%8A_(%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1)",
+      "en": "https://en.wikipedia.org/wiki/El_Bey_Mosque",
+      "fr": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_Hassan_Bey"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q110128473",
+        "url": "https://www.wikidata.org/wiki/Q110128473",
+        "name": "mosquée Hassan Bey",
+        "lon": 6.61176,
+        "lat": 36.36723,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-view-of-the-rhummel-gorges-vh3z",
+    "name": "View of the Rhummel Gorges",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "25",
+    "wilaya": "Constantine",
+    "wilaya_ar": "قسنطينة",
+    "legacy_wilaya_code": "25",
+    "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "latitude": 36.3722484,
+    "longitude": 6.6130507,
+    "coordinate_source": "https://dotryvisit.com/constantine/p/view-of-the-rhummel-gorges-vh3z",
+    "wilaya_osm_relation": 1273368,
+    "commune_osm_relation": 2245418,
+    "category": "viewpoint",
+    "category_labels": {
+      "en": "Viewpoint",
+      "fr": "Point de vue",
+      "ar": "نقطة إطلالة"
+    },
+    "description": {
+      "en": "View of the Rhummel Gorges — viewpoint in Constantine, Algeria.",
+      "fr": "View of the Rhummel Gorges — point de vue à Constantine, Algérie.",
+      "ar": "View of the Rhummel Gorges — نقطة إطلالة في قسنطينة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "photography"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 20,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-view-of-the-rhummel-gorges-vh3z",
+        "url": "https://dotryvisit.com/constantine/p/view-of-the-rhummel-gorges-vh3z",
+        "name": "View of the Rhummel Gorges",
+        "lon": 6.6130507,
+        "lat": 36.3722484,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 28,
+    "review_count_display": "28",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/constantine/p/view-of-the-rhummel-gorges-vh3z",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

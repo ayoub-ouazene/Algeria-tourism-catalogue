@@ -1,0 +1,420 @@
+[
+  {
+    "id": "osm-w385862082",
+    "name": "Ruines d'Achir",
+    "names": {
+      "ar": "اطلال المدينة الاثرية آشير",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "67",
+    "wilaya": "Ksar El Boukhari",
+    "wilaya_ar": "قصر البخاري",
+    "legacy_wilaya_code": "26",
+    "commune": "Kef Lakhdar",
+    "commune_ar": "الكاف الأخضر",
+    "latitude": 35.9450377,
+    "longitude": 3.2847927,
+    "coordinate_source": "https://www.openstreetmap.org/way/385862082",
+    "wilaya_osm_relation": 20953792,
+    "commune_osm_relation": 2901631,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Ruines d'Achir — archaeological site in Kef Lakhdar, Ksar El Boukhari, Algeria.",
+      "fr": "Ruines d'Achir — site archéologique à Kef Lakhdar, Ksar El Boukhari, Algérie.",
+      "ar": "اطلال المدينة الاثرية آشير — موقع أثري في الكاف الأخضر، قصر البخاري، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "wikidata": "Q2401317",
+      "wikipedia": "fr:Achir"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w385862082",
+        "url": "https://www.openstreetmap.org/way/385862082",
+        "name": "Ruines d'Achir",
+        "lon": 3.2847927,
+        "lat": 35.9450377,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:ARachir.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:ARachir.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/ARachir.JPG/960px-ARachir.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c1/ARachir.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "5c749c7471813092202cb2d14b955f2e131b5b17c847744b552a08d38f4e8483",
+      "width": 960,
+      "height": 720,
+      "path": "images/osm-w385862082.jpg"
+    },
+    "image_path": "images/osm-w385862082.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/ARachir.JPG/960px-ARachir.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1532803724",
+    "name": "Ruines d'Achir Benia",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "67",
+    "wilaya": "Ksar El Boukhari",
+    "wilaya_ar": "قصر البخاري",
+    "legacy_wilaya_code": "26",
+    "commune": "Kef Lakhdar",
+    "commune_ar": "الكاف الأخضر",
+    "latitude": 35.9237488,
+    "longitude": 3.288401,
+    "coordinate_source": "https://www.openstreetmap.org/way/1532803724",
+    "wilaya_osm_relation": 20953792,
+    "commune_osm_relation": 2901631,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Ruines d'Achir Benia — archaeological site in Kef Lakhdar, Ksar El Boukhari, Algeria.",
+      "fr": "Ruines d'Achir Benia — site archéologique à Kef Lakhdar, Ksar El Boukhari, Algérie.",
+      "ar": "Ruines d'Achir Benia — موقع أثري في الكاف الأخضر، قصر البخاري، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1532803724",
+        "url": "https://www.openstreetmap.org/way/1532803724",
+        "name": "Ruines d'Achir Benia",
+        "lon": 3.288401,
+        "lat": 35.9237488,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1532803725",
+    "name": "Ruines d'Achir ouest",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "67",
+    "wilaya": "Ksar El Boukhari",
+    "wilaya_ar": "قصر البخاري",
+    "legacy_wilaya_code": "26",
+    "commune": "Kef Lakhdar",
+    "commune_ar": "الكاف الأخضر",
+    "latitude": 35.9370773,
+    "longitude": 3.2569191,
+    "coordinate_source": "https://www.openstreetmap.org/way/1532803725",
+    "wilaya_osm_relation": 20953792,
+    "commune_osm_relation": 2901631,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Ruines d'Achir ouest — archaeological site in Kef Lakhdar, Ksar El Boukhari, Algeria.",
+      "fr": "Ruines d'Achir ouest — site archéologique à Kef Lakhdar, Ksar El Boukhari, Algérie.",
+      "ar": "Ruines d'Achir ouest — موقع أثري في الكاف الأخضر، قصر البخاري، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "archaeological_site"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1532803725",
+        "url": "https://www.openstreetmap.org/way/1532803725",
+        "name": "Ruines d'Achir ouest",
+        "lon": 3.2569191,
+        "lat": 35.9370773,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q7905058",
+    "name": "Uzinaza",
+    "names": {
+      "ar": "أوزينازا",
+      "fr": null,
+      "en": "Uzinaza"
+    },
+    "aliases": [],
+    "wilaya_code": "67",
+    "wilaya": "Ksar El Boukhari",
+    "wilaya_ar": "قصر البخاري",
+    "legacy_wilaya_code": "26",
+    "commune": "Saneg",
+    "commune_ar": "سانق",
+    "latitude": 35.85,
+    "longitude": 2.8833333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q7905058",
+    "wilaya_osm_relation": 20953792,
+    "commune_osm_relation": 2525173,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient Roman-Berber city situated in present-day Saneg, Algeria",
+      "fr": "Uzinaza — site archéologique à Saneg, Ksar El Boukhari, Algérie.",
+      "ar": "موقع أثري في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q7905058",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B2%D9%8A%D9%86%D8%A7%D8%B2%D8%A7",
+      "en": "https://en.wikipedia.org/wiki/Uzinaza"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q7905058",
+        "url": "https://www.wikidata.org/wiki/Q7905058",
+        "name": "Uzinaza",
+        "lon": 2.8833333,
+        "lat": 35.85,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

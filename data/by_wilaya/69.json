@@ -1,0 +1,123 @@
+[
+  {
+    "id": "Q15240675",
+    "name": "monts des Ksour",
+    "names": {
+      "ar": "جبال القصور",
+      "fr": "monts des Ksour",
+      "en": "Ksour Range"
+    },
+    "aliases": [],
+    "wilaya_code": "69",
+    "wilaya": "El Abiodh Sidi Cheikh",
+    "wilaya_ar": "الأبيض سيدي الشيخ",
+    "legacy_wilaya_code": "32",
+    "commune": "El Abiodh Sidi Cheikh",
+    "commune_ar": "الأبيض سيدي الشيخ",
+    "latitude": 32.8666667,
+    "longitude": 0.4833333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q15240675",
+    "wilaya_osm_relation": 20816671,
+    "commune_osm_relation": 6533980,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "mountains in Algeria",
+      "fr": "chaîne de montagnes en Algérie",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q15240675",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1",
+      "en": "https://en.wikipedia.org/wiki/Ksour_Range",
+      "fr": "https://fr.wikipedia.org/wiki/Monts_des_Ksour"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q15240675",
+        "url": "https://www.wikidata.org/wiki/Q15240675",
+        "name": "monts des Ksour",
+        "lon": 0.4833333,
+        "lat": 32.8666667,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Vue d Ain Sefra, Algérie.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vue_d_Ain_Sefra,_Alg%C3%A9rie.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Vue_d_Ain_Sefra%2C_Alg%C3%A9rie.jpg/960px-Vue_d_Ain_Sefra%2C_Alg%C3%A9rie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Denis Daggett from Nantes, France",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Vue_d_Ain_Sefra%2C_Alg%C3%A9rie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "5aa56275d53835f6fb2c0cb5faf725d451a7d5e4fa1a7ed27f5a581f66e97342",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q15240675.jpg"
+    },
+    "image_path": "images/Q15240675.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Vue_d_Ain_Sefra%2C_Alg%C3%A9rie.jpg/960px-Vue_d_Ain_Sefra%2C_Alg%C3%A9rie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

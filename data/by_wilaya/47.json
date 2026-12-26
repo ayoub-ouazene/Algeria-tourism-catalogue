@@ -1,0 +1,1631 @@
+[
+  {
+    "id": "Q817274",
+    "name": "Ksar Beni Isguen",
+    "names": {
+      "ar": "بني يزقن",
+      "fr": "Ksar Beni Isguen",
+      "en": "Ksar Beni Isguen"
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Bounoura",
+    "commune_ar": "بونورة",
+    "latitude": 32.4752222,
+    "longitude": 3.6961944,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q817274",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4873420,
+    "category": "ksar",
+    "category_labels": {
+      "en": "Historic settlement",
+      "fr": "Habitat historique",
+      "ar": "تجمع عمراني تاريخي"
+    },
+    "description": {
+      "en": "Historical ksar in the Mzab valley, in Bounoura, province of Ghardaia, Algeria",
+      "fr": "Ksar historique de la vallée du Mzab, à Bounoura, wilaya de Ghardaïa, Algérie",
+      "ar": "مدينة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q817274",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%8A_%D9%8A%D8%B2%D9%82%D9%86",
+      "fr": "https://fr.wikipedia.org/wiki/Beni_Isguen"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q817274",
+        "url": "https://www.wikidata.org/wiki/Q817274",
+        "name": "Ksar Beni Isguen",
+        "lon": 3.6961944,
+        "lat": 32.4752222,
+        "types": [
+          "Q89691"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/ghardaia-wilaya/",
+        "name": "Beni Isguen"
+      },
+      {
+        "provider": "visitor_ratings",
+        "url": "https://dotryvisit.com/ghardaia/p/ksar-beni-isguen-9v87"
+      }
+    ],
+    "rating_10": 9.2,
+    "rating_5": 4.6,
+    "review_count": 109,
+    "review_count_display": "109",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/ghardaia/p/ksar-beni-isguen-9v87",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 3,
+    "visitor_rating_10": 9.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": {
+      "title": "File:Ksar de Beni Isguen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ksar_de_Beni_Isguen.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ksar_de_Beni_Isguen.jpg/960px-Ksar_de_Beni_Isguen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ksar_de_Beni_Isguen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "58e2de5305a4941fb77bcf00ee9fc639e45c5622bf50796106fa02aed6b78973",
+      "width": 960,
+      "height": 609,
+      "path": "images/Q817274.jpg"
+    },
+    "image_path": "images/Q817274.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ksar_de_Beni_Isguen.jpg/960px-Ksar_de_Beni_Isguen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "strong_visitor_feedback",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q89427445",
+    "name": "ksar de Ghardaïa",
+    "names": {
+      "ar": "قصر غرداية",
+      "fr": "ksar de Ghardaïa",
+      "en": "Ksar Ghardaia"
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Ghardaïa",
+    "commune_ar": "غرداية",
+    "latitude": 32.4888333,
+    "longitude": 3.6745278,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q89427445",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4503228,
+    "category": "ksar",
+    "category_labels": {
+      "en": "Historic settlement",
+      "fr": "Habitat historique",
+      "ar": "تجمع عمراني تاريخي"
+    },
+    "description": {
+      "en": "Historical ksar of M'Zab valley, Algeria",
+      "fr": "ksar historique de la vallée du M'Zab, en Algérie",
+      "ar": "قرية تاريخية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q89427445",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q89427445",
+        "url": "https://www.wikidata.org/wiki/Q89427445",
+        "name": "ksar de Ghardaïa",
+        "lon": 3.6745278,
+        "lat": 32.4888333,
+        "types": [
+          "Q89691"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/ghardaia-wilaya/",
+        "name": "Ksar de Ghardaïa"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Grand Mosque of Ghardaïa 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_Mosque_of_Gharda%C3%AFa_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Grand_Mosque_of_Gharda%C3%AFa_01.jpg/960px-Grand_Mosque_of_Gharda%C3%AFa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Grand_Mosque_of_Gharda%C3%AFa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "07266540fa0350289e802d13ed18454f3b08ef9c5d998ec73c78daecc7df92cc",
+      "width": 960,
+      "height": 565,
+      "path": "images/Q89427445.jpg"
+    },
+    "image_path": "images/Q89427445.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Grand_Mosque_of_Gharda%C3%AFa_01.jpg/960px-Grand_Mosque_of_Gharda%C3%AFa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_tourism_office_highlight",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q724484",
+    "name": "Mzab",
+    "names": {
+      "ar": "مزاب",
+      "fr": "Mzab",
+      "en": "M'zab"
+    },
+    "aliases": [
+      "M'Zab Valley"
+    ],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Ghardaïa",
+    "commune_ar": "غرداية",
+    "latitude": 32.4872222,
+    "longitude": 3.6813889,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q724484",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4503228,
+    "category": "ksar",
+    "category_labels": {
+      "en": "Historic settlement",
+      "fr": "Habitat historique",
+      "ar": "تجمع عمراني تاريخي"
+    },
+    "description": {
+      "en": "Valley in the north of Algerian Sahara, in the Ghardaïa province UNESCO World Heritage since 1982.",
+      "fr": "Région du nord du Sahara algérien, dans la wilaya de Ghardaïa Patrimoine mondial de l’UNESCO depuis 1982.",
+      "ar": "منطقة جغرافية في شمال الصحراء الجزائرية ولاية غرداية، الجزائر مدرج في قائمة اليونسكو للتراث العالمي منذ 1982."
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q724484",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D9%85%D9%8A%D8%B2%D8%A7%D8%A8",
+      "en": "https://en.wikipedia.org/wiki/M%27zab",
+      "fr": "https://fr.wikipedia.org/wiki/Mzab"
+    },
+    "unesco_id": "188",
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q724484",
+        "url": "https://www.wikidata.org/wiki/Q724484",
+        "name": "Mzab",
+        "lon": 3.6813889,
+        "lat": 32.4872222,
+        "types": [
+          "Q1620908",
+          "Q39816",
+          "Q43742",
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "unesco",
+        "id": "188",
+        "url": "https://whc.unesco.org/en/list/188",
+        "name": "M'Zab Valley",
+        "lon": 3.6868056,
+        "lat": 32.4849722,
+        "year": "1982",
+        "distance_m": 566
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/ghardaia-wilaya/",
+        "name": "Vallée du M'zab"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Ksar Beni Isguen 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ksar_Beni_Isguen_2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ksar_Beni_Isguen_2.jpg/960px-Ksar_Beni_Isguen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Camille Gillet",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/21/Ksar_Beni_Isguen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "7b80e1aa83124fdb34c9556b0a4291dac2a67ca62c5c68269ded5bca54e55624",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q724484.jpg"
+    },
+    "image_path": "images/Q724484.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ksar_Beni_Isguen_2.jpg/960px-Ksar_Beni_Isguen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "world_heritage",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q24289778",
+    "name": "Cathédrale de Ghardaïa",
+    "names": {
+      "ar": "كاتدرائية غرداية",
+      "fr": "Cathédrale de Ghardaïa",
+      "en": "Pro-Cathedral of Ghardaïa"
+    },
+    "aliases": [
+      "Cathédrale de Ghardaïa;كاتدرائية غرداية",
+      "Pro-Cathedral of Ghardaïa"
+    ],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Ghardaïa",
+    "commune_ar": "غرداية",
+    "latitude": 32.4883333,
+    "longitude": 3.6708333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q24289778",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4503228,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "building in Algeria",
+      "fr": "bâtiment en Algérie",
+      "ar": "كاتدرائية غرداية — معلم ديني في غرداية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en"
+    ],
+    "wikidata_id": "Q24289778",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%AA%D8%AF%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9_%D8%BA%D8%B1%D8%AF%D8%A7%D9%8A%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Pro-Cathedral_of_Gharda%C3%AFa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q24289778",
+      "wikipedia": "ar:كاتدرائية غرداية"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q24289778",
+        "url": "https://www.wikidata.org/wiki/Q24289778",
+        "name": "Pro-Cathedral of Ghardaïa",
+        "lon": 3.6708333,
+        "lat": 32.4883333,
+        "types": [
+          "Q1088552",
+          "Q1649060"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w425979282",
+        "url": "https://www.openstreetmap.org/way/425979282",
+        "name": "Cathédrale de Ghardaïa;كاتدرائية غرداية",
+        "lon": 3.670747,
+        "lat": 32.4882729,
+        "distance_m": 11
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23816145",
+    "name": "Debaa",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Debaa"
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Zelfana",
+    "commune_ar": "زلفانة",
+    "latitude": 32.3766667,
+    "longitude": 4.4533333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23816145",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4874098,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "Debaa — cave in Zelfana, Ghardaïa, Algeria.",
+      "fr": "Debaa — grotte à Zelfana, Ghardaïa, Algérie.",
+      "ar": "كهف في ولاية غرداية، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23816145",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23816145",
+        "url": "https://www.wikidata.org/wiki/Q23816145",
+        "name": "Debaa",
+        "lon": 4.4533333,
+        "lat": 32.3766667,
+        "types": [
+          "Q35509"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2500799",
+        "url": "https://www.geonames.org/2500799",
+        "name": "Debaa",
+        "lon": 4.4534,
+        "lat": 32.37676,
+        "code": "CAVE",
+        "distance_m": 12
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w511655104",
+    "name": "Meghara",
+    "names": {
+      "ar": "مغارة",
+      "fr": "Meghara",
+      "en": null
+    },
+    "aliases": [
+      "مغارة"
+    ],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Zelfana",
+    "commune_ar": "زلفانة",
+    "latitude": 32.3766533,
+    "longitude": 4.453392,
+    "coordinate_source": "https://www.openstreetmap.org/way/511655104",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4874098,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "Meghara — cave in Zelfana, Ghardaïa, Algeria.",
+      "fr": "Meghara — grotte à Zelfana, Ghardaïa, Algérie.",
+      "ar": "مغارة — كهف في زلفانة، غرداية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "cave_entrance"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w511655104",
+        "url": "https://www.openstreetmap.org/way/511655104",
+        "name": "مغارة",
+        "lon": 4.453392,
+        "lat": 32.3766533,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q65643516",
+    "name": "Ksar Melika",
+    "names": {
+      "ar": "مليكة",
+      "fr": "Ksar Melika",
+      "en": "Ksar Melika"
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Ghardaïa",
+    "commune_ar": "غرداية",
+    "latitude": 32.4831,
+    "longitude": 3.6867,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q65643516",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4503228,
+    "category": "ksar",
+    "category_labels": {
+      "en": "Historic settlement",
+      "fr": "Habitat historique",
+      "ar": "تجمع عمراني تاريخي"
+    },
+    "description": {
+      "en": "Historical ksar in the Mzab valley, in Ghardaia, province of Ghardaia, Algeria",
+      "fr": "Ksar historique de la vallée du Mzab, à Ghardaïa, wilaya de Ghardaïa, Algérie",
+      "ar": "مليكة — تجمع عمراني تاريخي في غرداية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q65643516",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D9%8A%D9%83%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/Melika"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q65643516",
+        "url": "https://www.wikidata.org/wiki/Q65643516",
+        "name": "Ksar Melika",
+        "lon": 3.6867,
+        "lat": 32.4831,
+        "types": [
+          "Q89691"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q75366459",
+    "name": "Ksar Tafilelt",
+    "names": {
+      "ar": null,
+      "fr": "Ksar Tafilelt",
+      "en": "Ksar Tafilelt"
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Bounoura",
+    "commune_ar": "بونورة",
+    "latitude": 32.460888,
+    "longitude": 3.691011,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q75366459",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4873420,
+    "category": "ksar",
+    "category_labels": {
+      "en": "Historic settlement",
+      "fr": "Habitat historique",
+      "ar": "تجمع عمراني تاريخي"
+    },
+    "description": {
+      "en": "Neighborhood attached to the commune of Bounoura, Ghardaia province, Algeria. Known for its ecological design employing the principles of Ksourian architecture.",
+      "fr": "quartier rattaché à la commune de Bounoura, wilaya de Ghardaïa, Algérie, connu pour sa conception écologique employant les principes de l'architecture ksourienne",
+      "ar": "Ksar Tafilelt — تجمع عمراني تاريخي في بونورة، غرداية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q75366459",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Ksar_Tafilelt"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q75366459",
+        "url": "https://www.wikidata.org/wiki/Q75366459",
+        "name": "Ksar Tafilelt",
+        "lon": 3.691011,
+        "lat": 32.460888,
+        "types": [
+          "Q123705",
+          "Q89691"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Tafilelt rue.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tafilelt_rue.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tafilelt_rue.jpg/960px-Tafilelt_rue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Camille Gillet",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/30/Tafilelt_rue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "f1d6d77577dd05988ebefa58b05c2b886344c4376e58848755f55e28926e73ee",
+      "width": 960,
+      "height": 1280,
+      "path": "images/Q75366459.jpg"
+    },
+    "image_path": "images/Q75366459.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tafilelt_rue.jpg/960px-Tafilelt_rue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-ghardaia-market-1ta2",
+    "name": "Ghardaia Market",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Ghardaïa",
+    "commune_ar": "غرداية",
+    "latitude": 32.4876964,
+    "longitude": 3.672904,
+    "coordinate_source": "https://dotryvisit.com/ghardaia/p/ghardaia-market-1ta2",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4503228,
+    "category": "market",
+    "category_labels": {
+      "en": "Traditional market",
+      "fr": "Marché traditionnel",
+      "ar": "سوق تقليدية"
+    },
+    "description": {
+      "en": "Ghardaia Market — traditional market in Ghardaïa, Algeria.",
+      "fr": "Ghardaia Market — marché traditionnel à Ghardaïa, Algérie.",
+      "ar": "Ghardaia Market — سوق تقليدية في غرداية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 45,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-ghardaia-market-1ta2",
+        "url": "https://dotryvisit.com/ghardaia/p/ghardaia-market-1ta2",
+        "name": "Ghardaia Market",
+        "lon": 3.672904,
+        "lat": 32.4876964,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": 4.5,
+    "review_count": 388,
+    "review_count_display": "388",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/ghardaia/p/ghardaia-market-1ta2",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 9.0,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-parc-ecologique-tafilelt-vpra",
+    "name": "Parc écologique Tafilelt",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Bounoura",
+    "commune_ar": "بونورة",
+    "latitude": 32.4602989,
+    "longitude": 3.6882422,
+    "coordinate_source": "https://dotryvisit.com/ghardaia/p/parc-ecologique-tafilelt-vpra",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4873420,
+    "category": "park",
+    "category_labels": {
+      "en": "Park",
+      "fr": "Parc",
+      "ar": "منتزه"
+    },
+    "description": {
+      "en": "Parc écologique Tafilelt — park in Bounoura, Ghardaïa, Algeria.",
+      "fr": "Parc écologique Tafilelt — parc à Bounoura, Ghardaïa, Algérie.",
+      "ar": "Parc écologique Tafilelt — منتزه في بونورة، غرداية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-parc-ecologique-tafilelt-vpra",
+        "url": "https://dotryvisit.com/ghardaia/p/parc-ecologique-tafilelt-vpra",
+        "name": "Parc écologique Tafilelt",
+        "lon": 3.6882422,
+        "lat": 32.4602989,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.2,
+    "rating_5": 4.1,
+    "review_count": 52,
+    "review_count_display": "52",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/ghardaia/p/parc-ecologique-tafilelt-vpra",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 8.2,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q118792952",
+    "name": "Grande Mosquée de Ghardaïa",
+    "names": {
+      "ar": "المسجد الكبير في غرداية",
+      "fr": "Grande Mosquée de Ghardaïa",
+      "en": "Grand Mosque of Gardaya"
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Ghardaïa",
+    "commune_ar": "غرداية",
+    "latitude": 32.4962509,
+    "longitude": 3.6429682,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q118792952",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4503228,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "mosque in Algeria",
+      "fr": "mosquée en Algérie",
+      "ar": "مبنى في غرداية، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q118792952",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D9%81%D9%8A_%D8%BA%D8%B1%D8%AF%D8%A7%D9%8A%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/Grande_Mosqu%C3%A9e_de_Gharda%C3%AFa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q118792952",
+        "url": "https://www.wikidata.org/wiki/Q118792952",
+        "name": "Grande Mosquée de Ghardaïa",
+        "lon": 3.6429682,
+        "lat": 32.4962509,
+        "types": [
+          "Q32815"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Grande Mosquée de Ghardaïa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grande_Mosqu%C3%A9e_de_Gharda%C3%AFa.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Grande_Mosqu%C3%A9e_de_Gharda%C3%AFa.jpg/960px-Grande_Mosqu%C3%A9e_de_Gharda%C3%AFa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Gigi Sorrentino",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Grande_Mosqu%C3%A9e_de_Gharda%C3%AFa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "d31d523b717c905e5e878ae680ce100ff91853fbe838c9007166ef8bf4163979",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q118792952.jpg"
+    },
+    "image_path": "images/Q118792952.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Grande_Mosqu%C3%A9e_de_Gharda%C3%AFa.jpg/960px-Grande_Mosqu%C3%A9e_de_Gharda%C3%AFa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4805793122",
+    "name": "Mausolée Sidi Brahim",
+    "names": {
+      "ar": "ضريح آمي ابراهيم",
+      "fr": "Mausolée Sidi Brahim",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "El Atteuf",
+    "commune_ar": "العطف",
+    "latitude": 32.4736489,
+    "longitude": 3.7448504,
+    "coordinate_source": "https://www.openstreetmap.org/node/4805793122",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4873693,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Mausolée Sidi Brahim — religious heritage in El Atteuf, Ghardaïa, Algeria.",
+      "fr": "Mausolée Sidi Brahim — patrimoine religieux à El Atteuf, Ghardaïa, Algérie.",
+      "ar": "ضريح آمي ابراهيم — معلم ديني في العطف، غرداية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "tomb"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4805793122",
+        "url": "https://www.openstreetmap.org/node/4805793122",
+        "name": "Mausolée Sidi Brahim",
+        "lon": 3.7448504,
+        "lat": 32.4736489,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "dtv-the-ancient-ibadi-grand-mosque-ghardaia-palace-cy27",
+    "name": "The ancient Ibadi Grand Mosque - Ghardaïa Palace -",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "Ghardaïa",
+    "commune_ar": "غرداية",
+    "latitude": 32.4888174,
+    "longitude": 3.6744735,
+    "coordinate_source": "https://dotryvisit.com/ghardaia/p/the-ancient-ibadi-grand-mosque-ghardaia-palace-cy27",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4503228,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "The ancient Ibadi Grand Mosque - Ghardaïa Palace - — religious heritage in Ghardaïa, Algeria.",
+      "fr": "The ancient Ibadi Grand Mosque - Ghardaïa Palace - — patrimoine religieux à Ghardaïa, Algérie.",
+      "ar": "The ancient Ibadi Grand Mosque - Ghardaïa Palace - — معلم ديني في غرداية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "dotryvisit",
+        "id": "dtv-the-ancient-ibadi-grand-mosque-ghardaia-palace-cy27",
+        "url": "https://dotryvisit.com/ghardaia/p/the-ancient-ibadi-grand-mosque-ghardaia-palace-cy27",
+        "name": "The ancient Ibadi Grand Mosque - Ghardaïa Palace -",
+        "lon": 3.6744735,
+        "lat": 32.4888174,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.4,
+    "rating_5": 4.7,
+    "review_count": 49,
+    "review_count_display": "49",
+    "rating_provider": "Google Maps via Do Try Visit",
+    "rating_source": "https://dotryvisit.com/ghardaia/p/the-ancient-ibadi-grand-mosque-ghardaia-palace-cy27",
+    "rating_as_of": "Dec 2026",
+    "rating_retrieved": "2026-12-26",
+    "rating_distance_m": 0,
+    "visitor_rating_10": 9.4,
+    "rating_kind": "observed",
+    "estimate_basis": null,
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w421916051",
+    "name": "Zoo adaya",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": null,
+    "commune_ar": null,
+    "latitude": 32.567422,
+    "longitude": 3.5618757,
+    "coordinate_source": "https://www.openstreetmap.org/way/421916051",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": null,
+    "category": "zoo",
+    "category_labels": {
+      "en": "Wildlife park or aquarium",
+      "fr": "Parc animalier ou aquarium",
+      "ar": "حديقة حيوانات أو أكواريوم"
+    },
+    "description": {
+      "en": "Zoo adaya — wildlife park or aquarium in Ghardaïa, Algeria.",
+      "fr": "Zoo adaya — parc animalier ou aquarium à Ghardaïa, Algérie.",
+      "ar": "Zoo adaya — حديقة حيوانات أو أكواريوم في غرداية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "wildlife",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "zoo"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w421916051",
+        "url": "https://www.openstreetmap.org/way/421916051",
+        "name": "Zoo adaya",
+        "lon": 3.5618757,
+        "lat": 32.567422,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w421774356",
+    "name": "Zoo des reptiles d'El Atteuf",
+    "names": {
+      "ar": "حديقة الزواحف بالعطف",
+      "fr": "Zoo des reptiles d'El Atteuf",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "47",
+    "wilaya": "Ghardaïa",
+    "wilaya_ar": "غرداية",
+    "legacy_wilaya_code": "47",
+    "commune": "El Atteuf",
+    "commune_ar": "العطف",
+    "latitude": 32.4408932,
+    "longitude": 3.7157462,
+    "coordinate_source": "https://www.openstreetmap.org/way/421774356",
+    "wilaya_osm_relation": 1279666,
+    "commune_osm_relation": 4873693,
+    "category": "zoo",
+    "category_labels": {
+      "en": "Wildlife park or aquarium",
+      "fr": "Parc animalier ou aquarium",
+      "ar": "حديقة حيوانات أو أكواريوم"
+    },
+    "description": {
+      "en": "Zoo des reptiles d'El Atteuf — wildlife park or aquarium in El Atteuf, Ghardaïa, Algeria.",
+      "fr": "Zoo des reptiles d'El Atteuf — parc animalier ou aquarium à El Atteuf, Ghardaïa, Algérie.",
+      "ar": "حديقة الزواحف بالعطف — حديقة حيوانات أو أكواريوم في العطف، غرداية، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "wildlife",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "zoo"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w421774356",
+        "url": "https://www.openstreetmap.org/way/421774356",
+        "name": "Zoo des reptiles d'El Atteuf",
+        "lon": 3.7157462,
+        "lat": 32.4408932,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

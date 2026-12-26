@@ -1,0 +1,5493 @@
+[
+  {
+    "id": "osm-n1182372902",
+    "name": "Djebel Haïzer",
+    "names": {
+      "ar": "جبل حيزر",
+      "fr": "Djebel Haïzer",
+      "en": "Djebel Haizer"
+    },
+    "aliases": [
+      "Adrar n Ḥiẓer"
+    ],
+    "wilaya_code": "10",
+    "wilaya": "Bouira",
+    "wilaya_ar": "البويرة",
+    "legacy_wilaya_code": "10",
+    "commune": "Haizer",
+    "commune_ar": "الحيزر",
+    "latitude": 36.4607949,
+    "longitude": 4.0369046,
+    "coordinate_source": "https://www.openstreetmap.org/node/1182372902",
+    "wilaya_osm_relation": 1283093,
+    "commune_osm_relation": 3414631,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "The high limestone massif rises above the Tala Guilef approach. The plateau walk and summit are different objectives.",
+      "fr": "Djebel Haïzer — paysage de montagne dans la wilaya de Bouira, Algérie.",
+      "ar": "جبل حيزر — منطقة جبلية في ولاية البويرة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "2161",
+    "osm_tags": {
+      "natural": "peak"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1182372902",
+        "url": "https://www.openstreetmap.org/node/1182372902",
+        "name": "Adrar n Ḥiẓer",
+        "lon": 4.0369046,
+        "lat": 36.4607949,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Djebel Haïzer",
+        "url": "https://fr.wikiloc.com/itineraires-randonnee/tala-guilef-1er-plateau-haizer-289034596"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Djurdjura",
+      "why_visit": "The high limestone massif rises above the Tala Guilef approach. The plateau walk and summit are different objectives.",
+      "effort_estimate": "hard",
+      "approach": "mountain_trek",
+      "planning_note": "Plan a sustained mountain hike with appropriate footwear and navigation. Check snow, exposure and the return route with a local guide.",
+      "source": "https://fr.wikiloc.com/itineraires-randonnee/tala-guilef-1er-plateau-haizer-289034596",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "mountain_trek",
+    "circuit": "Djurdjura"
+  },
+  {
+    "id": "Q3216533",
+    "name": "Lalla Khedidja",
+    "names": {
+      "ar": "لالة خديجة",
+      "fr": "Lalla-Khadîdja",
+      "en": "Lalla-Khedidja"
+    },
+    "aliases": [
+      "Lalla-Khadîdja",
+      "Tamguṭ"
+    ],
+    "wilaya_code": "10",
+    "wilaya": "Bouira",
+    "wilaya_ar": "البويرة",
+    "legacy_wilaya_code": "10",
+    "commune": "Saharidj",
+    "commune_ar": "الصهاريج",
+    "latitude": 36.4472222,
+    "longitude": 4.2286111,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q3216533",
+    "wilaya_osm_relation": 1283093,
+    "commune_osm_relation": 3397675,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "The highest summit of the Djurdjura rewards a sustained climb with wide views of the surrounding ridges.",
+      "fr": "sommet montagneux en Algérie",
+      "ar": "جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q3216533",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D9%84%D8%A9_%D8%AE%D8%AF%D9%8A%D8%AC%D8%A9_(%D8%AC%D8%A8%D9%84)",
+      "en": "https://en.wikipedia.org/wiki/Lalla_Khedidja",
+      "fr": "https://fr.wikipedia.org/wiki/Lalla_Khedidja"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "2308",
+    "osm_tags": {
+      "natural": "peak",
+      "wikidata": "Q3216533",
+      "wikipedia": "fr:Lalla Khedidja"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q3216533",
+        "url": "https://www.wikidata.org/wiki/Q3216533",
+        "name": "Lalla-Khadîdja",
+        "lon": 4.2286111,
+        "lat": 36.4472222,
+        "types": [
+          "Q207326"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n1194355971",
+        "url": "https://www.openstreetmap.org/node/1194355971",
+        "name": "Tamguṭ",
+        "lon": 4.2283514,
+        "lat": 36.4475623,
+        "distance_m": 44
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Lalla Khedidja",
+        "url": "https://www.wildyness.com/public/news/djurdjura-mountains-hiking-alg"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Djurdjura",
+      "why_visit": "The highest summit of the Djurdjura rewards a sustained climb with wide views of the surrounding ridges.",
+      "effort_estimate": "hard",
+      "approach": "mountain_trek",
+      "planning_note": "Plan a sustained mountain hike with appropriate footwear and navigation. Check snow, exposure and the return route with a local guide.",
+      "source": "https://www.wildyness.com/public/news/djurdjura-mountains-hiking-alg",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Tamgutar.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Tamgutar.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tamgutar.JPG/960px-Tamgutar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Tamgutar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "f5556eb02c47d9c6f40e00aef47635f1e51b3fd8de0fa3def2a0646ca28a18cd",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q3216533.jpg"
+    },
+    "image_path": "images/Q3216533.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tamgutar.JPG/960px-Tamgutar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "mountain_trek",
+    "circuit": "Djurdjura"
+  },
+  {
+    "id": "osm-n5399361157",
+    "name": "Plateau de Tikjda",
+    "names": {
+      "ar": "تكجدة",
+      "fr": "Plateau de Tikjda",
+      "en": "Tikjda"
+    },
+    "aliases": [
+      "Tigejda",
+      "Tikjda"
+    ],
+    "wilaya_code": "10",
+    "wilaya": "Bouira",
+    "wilaya_ar": "البويرة",
+    "legacy_wilaya_code": "10",
+    "commune": "El Asnam",
+    "commune_ar": "الأصنام",
+    "latitude": 36.4477991,
+    "longitude": 4.1258995,
+    "coordinate_source": "https://www.openstreetmap.org/node/5399361157",
+    "wilaya_osm_relation": 1283093,
+    "commune_osm_relation": 3414084,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "A high cedar plateau near the national sports centre offers shorter forest outings and access to limestone mountain trails.",
+      "fr": "Plateau de Tikjda — paysage de montagne dans la wilaya de Bouira, Algérie.",
+      "ar": "تكجدة — منطقة جبلية في ولاية البويرة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q3528392",
+      "wikipedia": "ar:تيكجدة"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5399361157",
+        "url": "https://www.openstreetmap.org/node/5399361157",
+        "name": "Tigejda",
+        "lon": 4.1258995,
+        "lat": 36.4477991,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Plateau de Tikjda",
+        "url": "https://www.wildyness.com/public/news/djurdjura-mountains-hiking-alg"
+      }
+    ],
+    "adventure": {
+      "circuit": "Djurdjura",
+      "why_visit": "A high cedar plateau near the national sports centre offers shorter forest outings and access to limestone mountain trails.",
+      "effort_estimate": "moderate",
+      "approach": "mountain_walk",
+      "planning_note": "Allow for mountain road conditions. Confirm trail openings and weather locally before walking.",
+      "source": "https://www.wildyness.com/public/news/djurdjura-mountains-hiking-alg",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Village de Tikjda W. Bouira.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Village_de_Tikjda_W._Bouira.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Village_de_Tikjda_W._Bouira.jpg/960px-Village_de_Tikjda_W._Bouira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "MohamedMtec",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Village_de_Tikjda_W._Bouira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "e6b0d9f693bd7d982e8f048f8c8f139db25ecab8c658cdc060ad3b49a8fcde9a",
+      "width": 960,
+      "height": 540,
+      "path": "images/osm-n5399361157.jpg"
+    },
+    "image_path": "images/osm-n5399361157.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Village_de_Tikjda_W._Bouira.jpg/960px-Village_de_Tikjda_W._Bouira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "mountain_walk",
+    "circuit": "Djurdjura"
+  },
+  {
+    "id": "osm-n316488456",
+    "name": "El Ghessour",
+    "names": {
+      "ar": null,
+      "fr": "El Ghessour",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tamanrasset",
+    "commune_ar": "تمنراست",
+    "latitude": 21.8245727,
+    "longitude": 6.4933813,
+    "coordinate_source": "https://www.openstreetmap.org/node/316488456",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175374,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Explore the plateau on foot between eroded formations, a cave and a natural pool.",
+      "fr": "El Ghessour — formation géologique dans la wilaya de Tamanrasset, Algérie.",
+      "ar": "El Ghessour — تكوين جيولوجي في ولاية تامنغست، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316488456",
+        "url": "https://www.openstreetmap.org/node/316488456",
+        "name": "El Ghessour",
+        "lon": 6.4933813,
+        "lat": 21.8245727,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "El Ghessour",
+        "url": "https://tanezrouft-voyages.com/tassili-hoggar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili du Hoggar",
+      "why_visit": "Explore the plateau on foot between eroded formations, a cave and a natural pool.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://tanezrouft-voyages.com/tassili-hoggar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Tassili du Hoggar"
+  },
+  {
+    "id": "osm-n316488458",
+    "name": "Tagrera",
+    "names": {
+      "ar": null,
+      "fr": "Tagrera",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tamanrasset",
+    "commune_ar": "تمنراست",
+    "latitude": 21.5804644,
+    "longitude": 6.4591712,
+    "coordinate_source": "https://www.openstreetmap.org/node/316488458",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175374,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "A walking stage through sandstone formations and dunes between Tin Akachaker and the Tin Tarabine valley.",
+      "fr": "Tagrera — formation géologique dans la wilaya de Tamanrasset, Algérie.",
+      "ar": "Tagrera — تكوين جيولوجي في ولاية تامنغست، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316488458",
+        "url": "https://www.openstreetmap.org/node/316488458",
+        "name": "Tagrera",
+        "lon": 6.4591712,
+        "lat": 21.5804644,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Tagrera",
+        "url": "https://tanezrouft-voyages.com/tassili-hoggar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili du Hoggar",
+      "why_visit": "A walking stage through sandstone formations and dunes between Tin Akachaker and the Tin Tarabine valley.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://tanezrouft-voyages.com/tassili-hoggar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Tassili du Hoggar"
+  },
+  {
+    "id": "osm-n316488457",
+    "name": "Tin Akachaker",
+    "names": {
+      "ar": null,
+      "fr": "Tin Akachaker",
+      "en": null
+    },
+    "aliases": [
+      "Tin Akaschaker"
+    ],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tamanrasset",
+    "commune_ar": "تمنراست",
+    "latitude": 21.6173057,
+    "longitude": 6.4390016,
+    "coordinate_source": "https://www.openstreetmap.org/node/316488457",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175374,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Sand gathers around isolated towers of weathered stone along the trek from El Ghessour.",
+      "fr": "Tin Akachaker — formation géologique dans la wilaya de Tamanrasset, Algérie.",
+      "ar": "Tin Akachaker — تكوين جيولوجي في ولاية تامنغست، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316488457",
+        "url": "https://www.openstreetmap.org/node/316488457",
+        "name": "Tin Akaschaker",
+        "lon": 6.4390016,
+        "lat": 21.6173057,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Tin Akachaker",
+        "url": "https://tanezrouft-voyages.com/tassili-hoggar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili du Hoggar",
+      "why_visit": "Sand gathers around isolated towers of weathered stone along the trek from El Ghessour.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://tanezrouft-voyages.com/tassili-hoggar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Tassili du Hoggar"
+  },
+  {
+    "id": "osm-n2737380733",
+    "name": "Akar-Akar",
+    "names": {
+      "ar": null,
+      "fr": "Akar-Akar",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tamanrasset",
+    "commune_ar": "تمنراست",
+    "latitude": 23.033114,
+    "longitude": 5.6996208,
+    "coordinate_source": "https://www.openstreetmap.org/node/2737380733",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175374,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "Volcanic rock towers rise from the plateau at the start of an Atakor walking circuit. The point marks the mountain, not a climbing route.",
+      "fr": "Akar-Akar — paysage de montagne dans la wilaya de Tamanrasset, Algérie.",
+      "ar": "Akar-Akar — منطقة جبلية في ولاية تامنغست، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "2111",
+    "osm_tags": {
+      "natural": "peak",
+      "wikidata": "Q23826577"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n2737380733",
+        "url": "https://www.openstreetmap.org/node/2737380733",
+        "name": "Akar-Akar",
+        "lon": 5.6996208,
+        "lat": 23.033114,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Akar-Akar",
+        "url": "https://tanezrouft-voyages.com/tassili-hoggar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Atakor",
+      "why_visit": "Volcanic rock towers rise from the plateau at the start of an Atakor walking circuit. The point marks the mountain, not a climbing route.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://tanezrouft-voyages.com/tassili-hoggar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Atakor"
+  },
+  {
+    "id": "osm-n5483793267",
+    "name": "Assekrem",
+    "names": {
+      "ar": "أسكرم",
+      "fr": "Assekrem",
+      "en": "Assekrem"
+    },
+    "aliases": [],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tamanrasset",
+    "commune_ar": "تمنراست",
+    "latitude": 23.2621897,
+    "longitude": 5.6312924,
+    "coordinate_source": "https://www.openstreetmap.org/node/5483793267",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175374,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "Look across a skyline of volcanic towers from the plateau above the Atakor. The mapped summit is separate from the refuge.",
+      "fr": "Assekrem — paysage de montagne dans la wilaya de Tamanrasset, Algérie.",
+      "ar": "أسكرم — منطقة جبلية في ولاية تامنغست، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "2780",
+    "osm_tags": {
+      "natural": "peak",
+      "wikipedia": "ar:أسكرام"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5483793267",
+        "url": "https://www.openstreetmap.org/node/5483793267",
+        "name": "Assekrem",
+        "lon": 5.6312924,
+        "lat": 23.2621897,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Assekrem",
+        "url": "https://www.assikel.com/voyage-en-4x4"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Atakor",
+      "why_visit": "Look across a skyline of volcanic towers from the plateau above the Atakor. The mapped summit is separate from the refuge.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.assikel.com/voyage-en-4x4",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "location_note": "OSM summit and nearby viewpoint agree. The conflicting Wikidata point was excluded."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Assekrem Peaks at Sunset — Hoggar Mountains, Tamanrasset.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Assekrem_Peaks_at_Sunset_%E2%80%94_Hoggar_Mountains,_Tamanrasset.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Assekrem_Peaks_at_Sunset_%E2%80%94_Hoggar_Mountains%2C_Tamanrasset.jpg/960px-Assekrem_Peaks_at_Sunset_%E2%80%94_Hoggar_Mountains%2C_Tamanrasset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Rachid Hamatou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Assekrem_Peaks_at_Sunset_%E2%80%94_Hoggar_Mountains%2C_Tamanrasset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "f3318d42fbcbfe5c6dcfd56f564470c463a6069d63d4a224addf197ba63ce7ba",
+      "width": 960,
+      "height": 720,
+      "path": "images/osm-n5483793267.jpg"
+    },
+    "image_path": "images/osm-n5483793267.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Assekrem_Peaks_at_Sunset_%E2%80%94_Hoggar_Mountains%2C_Tamanrasset.jpg/960px-Assekrem_Peaks_at_Sunset_%E2%80%94_Hoggar_Mountains%2C_Tamanrasset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Atakor"
+  },
+  {
+    "id": "Q26399",
+    "name": "Hoggar",
+    "names": {
+      "ar": "جبال هقار",
+      "fr": "Hoggar",
+      "en": "Hoggar Mountains"
+    },
+    "aliases": [
+      "جبال هقار"
+    ],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tamanrasset",
+    "commune_ar": "تمنراست",
+    "latitude": 23.16667,
+    "longitude": 5.83333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q26399",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175374,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "A broad volcanic massif with lava flows, high plateaus and isolated rock spires. Choose a specific excursion before routing.",
+      "fr": "massif montagneux du sud de l'Algérie",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q26399",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D9%87%D9%82%D8%A7%D8%B1",
+      "en": "https://en.wikipedia.org/wiki/Hoggar_Mountains",
+      "fr": "https://fr.wikipedia.org/wiki/Hoggar"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "mountain_range",
+      "wikidata": "Q26399",
+      "wikipedia": "ar:جبال هقار"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q26399",
+        "url": "https://www.wikidata.org/wiki/Q26399",
+        "name": "Hoggar",
+        "lon": 5.83333,
+        "lat": 23.16667,
+        "types": [
+          "Q1061151",
+          "Q135642887",
+          "Q3502482",
+          "Q46831",
+          "Q75520"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n5073346323",
+        "url": "https://www.openstreetmap.org/node/5073346323",
+        "name": "جبال هقار",
+        "lon": 5.5320051,
+        "lat": 23.284083,
+        "distance_m": 33432
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/tamanrasset-wilaya/",
+        "name": "Monts du Hoggar"
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Hoggar",
+        "url": "https://www.assikel.com/voyage-en-4x4"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Atakor",
+      "why_visit": "A broad volcanic massif with lava flows, high plateaus and isolated rock spires. Choose a specific excursion before routing.",
+      "effort_estimate": "variable",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.assikel.com/voyage-en-4x4",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Parc culturel de l'Ahaggar 08.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Parc_culturel_de_l%27Ahaggar_08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Parc_culturel_de_l%27Ahaggar_08.jpg/960px-Parc_culturel_de_l%27Ahaggar_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Parc_culturel_de_l%27Ahaggar_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "7b946b88ed80ce4db9a2b9ad12a43177f6683d11cb8746063ef758cb22638846",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q26399.jpg"
+    },
+    "image_path": "images/Q26399.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Parc_culturel_de_l%27Ahaggar_08.jpg/960px-Parc_culturel_de_l%27Ahaggar_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "variable",
+    "approach": "4wd_walk",
+    "circuit": "Atakor"
+  },
+  {
+    "id": "Q822326",
+    "name": "Tahat",
+    "names": {
+      "ar": "تاهات",
+      "fr": "Tahat",
+      "en": "Mount Tahat"
+    },
+    "aliases": [
+      "تاهات"
+    ],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tamanrasset",
+    "commune_ar": "تمنراست",
+    "latitude": 23.2888889,
+    "longitude": 5.5336111,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q822326",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175374,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "The highest summit in Algeria rises over the volcanic Atakor. Treat the ascent as a separate mountain objective.",
+      "fr": "montagne en Algérie",
+      "ar": "أعلى جبل في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q822326",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D9%87%D8%A7%D8%AA",
+      "en": "https://en.wikipedia.org/wiki/Mount_Tahat",
+      "fr": "https://fr.wikipedia.org/wiki/Tahat"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "2918",
+    "osm_tags": {
+      "natural": "volcano",
+      "wikidata": "Q822326",
+      "wikipedia": "ar:تاهات"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q822326",
+        "url": "https://www.wikidata.org/wiki/Q822326",
+        "name": "Tahat",
+        "lon": 5.5336111,
+        "lat": 23.2888889,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n2181211614",
+        "url": "https://www.openstreetmap.org/node/2181211614",
+        "name": "تاهات",
+        "lon": 5.5366009,
+        "lat": 23.2887852,
+        "distance_m": 306
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/tamanrasset-wilaya/",
+        "name": "Mont Tahat"
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Tahat",
+        "url": "https://ont.dz/fr/destination/tamanrasset-wilaya/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Atakor",
+      "why_visit": "The highest summit in Algeria rises over the volcanic Atakor. Treat the ascent as a separate mountain objective.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://ont.dz/fr/destination/tamanrasset-wilaya/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Tahat matin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tahat_matin.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Tahat_matin.jpg/960px-Tahat_matin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Olivier Morice",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Tahat_matin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "065c02976bb83ab38e48a85e97cc53fddac5ba60bcfb24562859a30473741eb7",
+      "width": 960,
+      "height": 593,
+      "path": "images/Q822326.jpg"
+    },
+    "image_path": "images/Q822326.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Tahat_matin.jpg/960px-Tahat_matin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Atakor"
+  },
+  {
+    "id": "osm-n1574871522",
+    "name": "Oasis de Tazrouk",
+    "names": {
+      "ar": "تاظروك",
+      "fr": "Oasis de Tazrouk",
+      "en": "Tazrouk"
+    },
+    "aliases": [
+      "Tazrouk",
+      "تاظروك ⵜⴰⵥⵔⵓⴽ"
+    ],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tazrouk",
+    "commune_ar": "تاظروك",
+    "latitude": 23.4196225,
+    "longitude": 6.2658907,
+    "coordinate_source": "https://www.openstreetmap.org/node/1574871522",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175375,
+    "category": "oasis",
+    "category_labels": {
+      "en": "Oasis or palm grove",
+      "fr": "Oasis ou palmeraie",
+      "ar": "واحة أو بستان نخيل"
+    },
+    "description": {
+      "en": "Market gardens and fruit trees occupy a high valley among the volcanic mountains. The village is a reference point for the oasis.",
+      "fr": "Oasis de Tazrouk — oasis ou palmeraie dans la wilaya de Tamanrasset, Algérie.",
+      "ar": "تاظروك — واحة أو بستان نخيل في ولاية تامنغست، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q1650305",
+      "wikipedia": "fr:Tazrouk"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1574871522",
+        "url": "https://www.openstreetmap.org/node/1574871522",
+        "name": "تاظروك ⵜⴰⵥⵔⵓⴽ",
+        "lon": 6.2658907,
+        "lat": 23.4196225,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Oasis de Tazrouk",
+        "url": "https://www.assikel.com/voyage-en-4x4"
+      }
+    ],
+    "adventure": {
+      "circuit": "Atakor",
+      "why_visit": "Market gardens and fruit trees occupy a high valley among the volcanic mountains. The village is a reference point for the oasis.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.assikel.com/voyage-en-4x4",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Tazrouk algeria.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tazrouk_algeria.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tazrouk_algeria.jpg/960px-Tazrouk_algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Samiha22samo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Tazrouk_algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "8ebb8cfb88cb0166968f13a7dc19ebee2db72e5e7316d662ce1b4dee627301c4",
+      "width": 960,
+      "height": 720,
+      "path": "images/osm-n1574871522.jpg"
+    },
+    "image_path": "images/osm-n1574871522.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tazrouk_algeria.jpg/960px-Tazrouk_algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Atakor"
+  },
+  {
+    "id": "osm-n316491238",
+    "name": "Youf Aghlal",
+    "names": {
+      "ar": null,
+      "fr": "Youf Aghlal",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tazrouk",
+    "commune_ar": "تاظروك",
+    "latitude": 22.1884241,
+    "longitude": 6.7764158,
+    "coordinate_source": "https://www.openstreetmap.org/node/316491238",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175375,
+    "category": "valley",
+    "category_labels": {
+      "en": "Valley",
+      "fr": "Vallée",
+      "ar": "واد"
+    },
+    "description": {
+      "en": "An overnight trekking stage follows a dry valley through isolated sandstone outcrops.",
+      "fr": "Youf Aghlal — vallée dans la wilaya de Tamanrasset, Algérie.",
+      "ar": "Youf Aghlal — واد في ولاية تامنغست، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316491238",
+        "url": "https://www.openstreetmap.org/node/316491238",
+        "name": "Youf Aghlal",
+        "lon": 6.7764158,
+        "lat": 22.1884241,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Youf Aghlal",
+        "url": "https://tanezrouft-voyages.com/tassili-hoggar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili du Hoggar",
+      "why_visit": "An overnight trekking stage follows a dry valley through isolated sandstone outcrops.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://tanezrouft-voyages.com/tassili-hoggar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Tassili du Hoggar"
+  },
+  {
+    "id": "osm-n316491235",
+    "name": "Youf Ahakit",
+    "names": {
+      "ar": null,
+      "fr": "Youf Ahakit",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tazrouk",
+    "commune_ar": "تاظروك",
+    "latitude": 22.0059858,
+    "longitude": 6.7598624,
+    "coordinate_source": "https://www.openstreetmap.org/node/316491235",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175375,
+    "category": "valley",
+    "category_labels": {
+      "en": "Valley",
+      "fr": "Vallée",
+      "ar": "واد"
+    },
+    "description": {
+      "en": "The wadi opens a route through the sculpted rock of the Tin Tarabine region, reached by a mix of desert driving and walking.",
+      "fr": "Youf Ahakit — vallée dans la wilaya de Tamanrasset, Algérie.",
+      "ar": "Youf Ahakit — واد في ولاية تامنغست، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316491235",
+        "url": "https://www.openstreetmap.org/node/316491235",
+        "name": "Youf Ahakit",
+        "lon": 6.7598624,
+        "lat": 22.0059858,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Youf Ahakit",
+        "url": "https://tanezrouft-voyages.com/tassili-hoggar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili du Hoggar",
+      "why_visit": "The wadi opens a route through the sculpted rock of the Tin Tarabine region, reached by a mix of desert driving and walking.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://tanezrouft-voyages.com/tassili-hoggar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Tassili du Hoggar"
+  },
+  {
+    "id": "osm-n5178496637",
+    "name": "Oued Tameskrest",
+    "names": {
+      "ar": null,
+      "fr": "Oued Tameskrest",
+      "en": "Tamikrest"
+    },
+    "aliases": [
+      "Tameskrest"
+    ],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tamanrasset",
+    "commune_ar": "تمنراست",
+    "latitude": 22.7875571,
+    "longitude": 5.8135271,
+    "coordinate_source": "https://www.openstreetmap.org/node/5178496637",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175374,
+    "category": "waterfall",
+    "category_labels": {
+      "en": "Waterfall",
+      "fr": "Cascade",
+      "ar": "شلال"
+    },
+    "description": {
+      "en": "A seasonal cascade cuts through a rocky desert valley. Expect exposed rock when the channel is dry.",
+      "fr": "Oued Tameskrest — cascade dans la wilaya de Tamanrasset, Algérie.",
+      "ar": "Oued Tameskrest — شلال في ولاية تامنغست، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "waterway": "waterfall"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5178496637",
+        "url": "https://www.openstreetmap.org/node/5178496637",
+        "name": "Tameskrest",
+        "lon": 5.8135271,
+        "lat": 22.7875571,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Oued Tameskrest",
+        "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/hoggar/oued-tameskrest"
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Atakor",
+      "why_visit": "A seasonal cascade cuts through a rocky desert valley. Expect exposed rock when the channel is dry.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/hoggar/oued-tameskrest",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 4,
+      "other_family_count": 2,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Atakor"
+  },
+  {
+    "id": "osm-n8329606618",
+    "name": "Gueltas d’Afilal",
+    "names": {
+      "ar": "افيلال",
+      "fr": "Gueltas d’Afilal",
+      "en": null
+    },
+    "aliases": [
+      "Afilal"
+    ],
+    "wilaya_code": "11",
+    "wilaya": "Tamanrasset",
+    "wilaya_ar": "تامنغست",
+    "legacy_wilaya_code": "11",
+    "commune": "Tamanrasset",
+    "commune_ar": "تمنراست",
+    "latitude": 23.1509626,
+    "longitude": 5.7351206,
+    "coordinate_source": "https://www.openstreetmap.org/node/8329606618",
+    "wilaya_osm_relation": 1279667,
+    "commune_osm_relation": 4175374,
+    "category": "wetland",
+    "category_labels": {
+      "en": "Wetland",
+      "fr": "Zone humide",
+      "ar": "منطقة رطبة"
+    },
+    "description": {
+      "en": "A chain of pools occupies hollows in dark lava. Water levels change with recent rains.",
+      "fr": "Gueltas d’Afilal — zone humide dans la wilaya de Tamanrasset, Algérie.",
+      "ar": "افيلال — منطقة رطبة في ولاية تامنغست، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n8329606618",
+        "url": "https://www.openstreetmap.org/node/8329606618",
+        "name": "Afilal",
+        "lon": 5.7351206,
+        "lat": 23.1509626,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Gueltas d’Afilal",
+        "url": "https://www.assikel.com/voyage-en-4x4"
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Atakor",
+      "why_visit": "A chain of pools occupies hollows in dark lava. Water levels change with recent rains.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.assikel.com/voyage-en-4x4",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Atakor"
+  },
+  {
+    "id": "Q2852383",
+    "name": "Anou Boussouil",
+    "names": {
+      "ar": "أنو بوسويل",
+      "fr": "Anou Boussouil",
+      "en": "Anou Boussouil"
+    },
+    "aliases": [
+      "Anu n uswel"
+    ],
+    "wilaya_code": "15",
+    "wilaya": "Tizi Ouzou",
+    "wilaya_ar": "تيزي وزو",
+    "legacy_wilaya_code": "15",
+    "commune": "Aït Boumahdi",
+    "commune_ar": "أيت بومهدي",
+    "latitude": 36.4689944,
+    "longitude": 4.1913806,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q2852383",
+    "wilaya_osm_relation": 1283601,
+    "commune_osm_relation": 4289197,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "A deep vertical karst system under the Aswel plateau. Underground access is a specialist caving expedition.",
+      "fr": "Anou Boussouil — grotte à Aït Boumahdi, Tizi Ouzou, Algérie.",
+      "ar": "كهف من الحجر الجيري الكارستي يقع في جبال جرجرة بولاية البويرة الجزائرية"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q2852383",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D9%88_%D8%A8%D9%88%D8%B3%D9%88%D9%8A%D9%84",
+      "en": "https://en.wikipedia.org/wiki/Anou_Boussouil",
+      "fr": "https://fr.wikipedia.org/wiki/Anou_Boussouil"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "cave_entrance",
+      "wikidata": "Q2852383",
+      "wikipedia": "fr:Anou Boussouil"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q2852383",
+        "url": "https://www.wikidata.org/wiki/Q2852383",
+        "name": "Anou Boussouil",
+        "lon": 4.1913806,
+        "lat": 36.4689944,
+        "types": [
+          "Q7558985"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n6905324275",
+        "url": "https://www.openstreetmap.org/node/6905324275",
+        "name": "Anu n uswel",
+        "lon": 4.1917184,
+        "lat": 36.4687923,
+        "distance_m": 38
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Anou Boussouil",
+        "url": "https://dspace.ummto.dz/server/api/core/bitstreams/e0d2c9d5-842d-4de4-b4d5-257281f4200b/content#page=52"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Djurdjura",
+      "why_visit": "A deep vertical karst system under the Aswel plateau. Underground access is a specialist caving expedition.",
+      "effort_estimate": "technical",
+      "approach": "specialist_only",
+      "planning_note": "Surface viewing only for general visitors. Vertical access requires a specialist caving team, authorization and technical equipment.",
+      "source": "https://dspace.ummto.dz/server/api/core/bitstreams/e0d2c9d5-842d-4de4-b4d5-257281f4200b/content#page=52",
+      "check_local_access": true,
+      "specialist_only": true,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:1983-08 LHFage Anou Boussouil-puits.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1983-08_LHFage_Anou_Boussouil-puits.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/1983-08_LHFage_Anou_Boussouil-puits.jpg/960px-1983-08_LHFage_Anou_Boussouil-puits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Lhfage",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/70/1983-08_LHFage_Anou_Boussouil-puits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "a485546a5af601b06fe2ca8be81af3e75da32559d73cdf38868cfb1dcf7e17fa",
+      "width": 960,
+      "height": 1424,
+      "path": "images/Q2852383.jpg"
+    },
+    "image_path": "images/Q2852383.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/1983-08_LHFage_Anou_Boussouil-puits.jpg/960px-1983-08_LHFage_Anou_Boussouil-puits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "technical",
+    "approach": "specialist_only",
+    "circuit": "Djurdjura"
+  },
+  {
+    "id": "Q23812148",
+    "name": "Lac Agoulmim",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Lac Goulmine"
+    },
+    "aliases": [
+      "Lac Goulmine"
+    ],
+    "wilaya_code": "15",
+    "wilaya": "Tizi Ouzou",
+    "wilaya_ar": "تيزي وزو",
+    "legacy_wilaya_code": "15",
+    "commune": "Aït Bouadou",
+    "commune_ar": "أيت بوعدو",
+    "latitude": 36.4646,
+    "longitude": 4.06714,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23812148",
+    "wilaya_osm_relation": 1283601,
+    "commune_osm_relation": 4292593,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "A seasonal mountain lake in a limestone basin. Water levels and snow cover change substantially through the year.",
+      "fr": "Lac Goulmine — lac à Aït Bouadou, Tizi Ouzou, Algérie.",
+      "ar": "بحيرة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23812148",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23812148",
+        "url": "https://www.wikidata.org/wiki/Q23812148",
+        "name": "Lac Goulmine",
+        "lon": 4.06714,
+        "lat": 36.4646,
+        "types": [
+          "Q23397"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2495946",
+        "url": "https://www.geonames.org/2495946",
+        "name": "Lac Goulmine",
+        "lon": 4.06714,
+        "lat": 36.4646,
+        "code": "LK",
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Lac Agoulmim",
+        "url": "https://www.wildyness.com/public/news/djurdjura-mountains-hiking-alg"
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Djurdjura",
+      "why_visit": "A seasonal mountain lake in a limestone basin. Water levels and snow cover change substantially through the year.",
+      "effort_estimate": "moderate",
+      "approach": "mountain_trek",
+      "planning_note": "Plan a sustained mountain hike with appropriate footwear and navigation. Check snow, exposure and the return route with a local guide.",
+      "source": "https://www.wildyness.com/public/news/djurdjura-mountains-hiking-alg",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:The Aguelmim Lake, Tikjda, Algeria.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Aguelmim_Lake,_Tikjda,_Algeria.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/The_Aguelmim_Lake%2C_Tikjda%2C_Algeria.jpg/960px-The_Aguelmim_Lake%2C_Tikjda%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "KEBIR",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/92/The_Aguelmim_Lake%2C_Tikjda%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "8c148424c7a0f6418d2e5847684b82629fc616cd446039bc6f8617955d9c1651",
+      "width": 960,
+      "height": 640,
+      "path": "images/Q23812148.jpg"
+    },
+    "image_path": "images/Q23812148.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/The_Aguelmim_Lake%2C_Tikjda%2C_Algeria.jpg/960px-The_Aguelmim_Lake%2C_Tikjda%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "mountain_trek",
+    "circuit": "Djurdjura"
+  },
+  {
+    "id": "osm-n1194355952",
+    "name": "Pic Timedouine",
+    "names": {
+      "ar": null,
+      "fr": "Pic Timedouine",
+      "en": null
+    },
+    "aliases": [
+      "Icc n tmedwin"
+    ],
+    "wilaya_code": "15",
+    "wilaya": "Tizi Ouzou",
+    "wilaya_ar": "تيزي وزو",
+    "legacy_wilaya_code": "15",
+    "commune": "Agouni Gueghrane",
+    "commune_ar": "أقني قغران",
+    "latitude": 36.4699627,
+    "longitude": 4.1428828,
+    "coordinate_source": "https://www.openstreetmap.org/node/1194355952",
+    "wilaya_osm_relation": 1283601,
+    "commune_osm_relation": 4291805,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "The high crest above Tikjda overlooks the deeply folded limestone relief. Check snow and visibility before considering a summit day.",
+      "fr": "Pic Timedouine — paysage de montagne dans la wilaya de Tizi Ouzou, Algérie.",
+      "ar": "Pic Timedouine — منطقة جبلية في ولاية تيزي وزو، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "2305",
+    "osm_tags": {
+      "natural": "peak"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1194355952",
+        "url": "https://www.openstreetmap.org/node/1194355952",
+        "name": "Icc n tmedwin",
+        "lon": 4.1428828,
+        "lat": 36.4699627,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Pic Timedouine",
+        "url": "https://www.ummto.dz/dspace/bitstream/handle/ummto/1849/Meddour_th%25C3%25A8se_22_12_2010.pdf#page=28"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Djurdjura",
+      "why_visit": "The high crest above Tikjda overlooks the deeply folded limestone relief. Check snow and visibility before considering a summit day.",
+      "effort_estimate": "hard",
+      "approach": "mountain_trek",
+      "planning_note": "Plan a sustained mountain hike with appropriate footwear and navigation. Check snow, exposure and the return route with a local guide.",
+      "source": "https://www.ummto.dz/dspace/bitstream/handle/ummto/1849/Meddour_th%25C3%25A8se_22_12_2010.pdf#page=28",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:1983-Paques-LHFage Lapiaz et puits à neige du Ras Timédouine ou s'ouvre l'anou Ifflis.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1983-Paques-LHFage_Lapiaz_et_puits_%C3%A0_neige_du_Ras_Tim%C3%A9douine_ou_s%27ouvre_l%27anou_Ifflis.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1983-Paques-LHFage_Lapiaz_et_puits_%C3%A0_neige_du_Ras_Tim%C3%A9douine_ou_s%27ouvre_l%27anou_Ifflis.jpg/960px-1983-Paques-LHFage_Lapiaz_et_puits_%C3%A0_neige_du_Ras_Tim%C3%A9douine_ou_s%27ouvre_l%27anou_Ifflis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Lhfage",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/1983-Paques-LHFage_Lapiaz_et_puits_%C3%A0_neige_du_Ras_Tim%C3%A9douine_ou_s%27ouvre_l%27anou_Ifflis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "f13d9346a3ab56827f67b4e9ce0f5da0dd5607b526e35154a45c46eeabe22fa8",
+      "width": 960,
+      "height": 631,
+      "path": "images/osm-n1194355952.jpg"
+    },
+    "image_path": "images/osm-n1194355952.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1983-Paques-LHFage_Lapiaz_et_puits_%C3%A0_neige_du_Ras_Tim%C3%A9douine_ou_s%27ouvre_l%27anou_Ifflis.jpg/960px-1983-Paques-LHFage_Lapiaz_et_puits_%C3%A0_neige_du_Ras_Tim%C3%A9douine_ou_s%27ouvre_l%27anou_Ifflis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "mountain_trek",
+    "circuit": "Djurdjura"
+  },
+  {
+    "id": "osm-n6533778785",
+    "name": "Plateau d’Aswel",
+    "names": {
+      "ar": null,
+      "fr": "Plateau d’Aswel",
+      "en": null
+    },
+    "aliases": [
+      "Aswel"
+    ],
+    "wilaya_code": "15",
+    "wilaya": "Tizi Ouzou",
+    "wilaya_ar": "تيزي وزو",
+    "legacy_wilaya_code": "15",
+    "commune": "Aït Boumahdi",
+    "commune_ar": "أيت بومهدي",
+    "latitude": 36.4696836,
+    "longitude": 4.1894248,
+    "coordinate_source": "https://www.openstreetmap.org/node/6533778785",
+    "wilaya_osm_relation": 1283601,
+    "commune_osm_relation": 4289197,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "An open upland meadow surrounded by karst formations. Stay on established surface trails near the cave shafts.",
+      "fr": "Plateau d’Aswel — paysage de montagne dans la wilaya de Tizi Ouzou, Algérie.",
+      "ar": "Plateau d’Aswel — منطقة جبلية في ولاية تيزي وزو، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n6533778785",
+        "url": "https://www.openstreetmap.org/node/6533778785",
+        "name": "Aswel",
+        "lon": 4.1894248,
+        "lat": 36.4696836,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Plateau d’Aswel",
+        "url": "https://dspace.ummto.dz/server/api/core/bitstreams/e0d2c9d5-842d-4de4-b4d5-257281f4200b/content#page=52"
+      }
+    ],
+    "adventure": {
+      "circuit": "Djurdjura",
+      "why_visit": "An open upland meadow surrounded by karst formations. Stay on established surface trails near the cave shafts.",
+      "effort_estimate": "moderate",
+      "approach": "mountain_walk",
+      "planning_note": "Allow for mountain road conditions. Confirm trail openings and weather locally before walking.",
+      "source": "https://dspace.ummto.dz/server/api/core/bitstreams/e0d2c9d5-842d-4de4-b4d5-257281f4200b/content#page=52",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Aswel Tikjda.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aswel_Tikjda.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Aswel_Tikjda.jpg/960px-Aswel_Tikjda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bouizriphotography",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Aswel_Tikjda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "ab9f22cf7729473c3f7947dee29a30d7d5d73fbfe2dea50d0a972adf615dfcea",
+      "width": 960,
+      "height": 636,
+      "path": "images/osm-n6533778785.jpg"
+    },
+    "image_path": "images/osm-n6533778785.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Aswel_Tikjda.jpg/960px-Aswel_Tikjda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "mountain_walk",
+    "circuit": "Djurdjura"
+  },
+  {
+    "id": "osm-n7188629085",
+    "name": "Cascades de Tifrit",
+    "names": {
+      "ar": "تيفريت",
+      "fr": "Cascades de Tifrit",
+      "en": null
+    },
+    "aliases": [
+      "Tifrit",
+      "تيفريت"
+    ],
+    "wilaya_code": "20",
+    "wilaya": "Saïda",
+    "wilaya_ar": "سعيدة",
+    "legacy_wilaya_code": "20",
+    "commune": "Aïn Soltane",
+    "commune_ar": "عين السلطان",
+    "latitude": 34.945229,
+    "longitude": 0.3802442,
+    "coordinate_source": "https://www.openstreetmap.org/node/7188629085",
+    "wilaya_osm_relation": 1281260,
+    "commune_osm_relation": 6544864,
+    "category": "waterfall",
+    "category_labels": {
+      "en": "Waterfall",
+      "fr": "Cascade",
+      "ar": "شلال"
+    },
+    "description": {
+      "en": "The cascades and surrounding rock make a natural stop outside Saïda. Check seasonal flow before setting out.",
+      "fr": "Cascades de Tifrit — cascade dans la wilaya de Saïda, Algérie.",
+      "ar": "تيفريت — شلال في ولاية سعيدة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "waterway": "waterfall"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7188629085",
+        "url": "https://www.openstreetmap.org/node/7188629085",
+        "name": "تيفريت",
+        "lon": 0.3802442,
+        "lat": 34.945229,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Cascades de Tifrit",
+        "url": "https://ont.dz/fr/destination/saida-wilaya/"
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Saïda",
+      "why_visit": "The cascades and surrounding rock make a natural stop outside Saïda. Check seasonal flow before setting out.",
+      "effort_estimate": "variable",
+      "approach": "nature_walk",
+      "planning_note": "Check seasonal flow, trail access and current local conditions before visiting.",
+      "source": "https://ont.dz/fr/destination/saida-wilaya/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 4,
+      "other_family_count": 2,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "variable",
+    "approach": "nature_walk",
+    "circuit": "Saïda"
+  },
+  {
+    "id": "osm-n1316612080",
+    "name": "Oasis de Brézina",
+    "names": {
+      "ar": "برزينة",
+      "fr": "Oasis de Brézina",
+      "en": "Brezina"
+    },
+    "aliases": [
+      "Brezina",
+      "برزينة ⴱⴻⵔⵣⵉⵏⴰ"
+    ],
+    "wilaya_code": "32",
+    "wilaya": "El Bayadh",
+    "wilaya_ar": "البيض",
+    "legacy_wilaya_code": "32",
+    "commune": "Brezina",
+    "commune_ar": "برزينة",
+    "latitude": 33.0984038,
+    "longitude": 1.2571394,
+    "coordinate_source": "https://www.openstreetmap.org/node/1316612080",
+    "wilaya_osm_relation": 1258649,
+    "commune_osm_relation": 6533977,
+    "category": "oasis",
+    "category_labels": {
+      "en": "Oasis or palm grove",
+      "fr": "Oasis ou palmeraie",
+      "ar": "واحة أو بستان نخيل"
+    },
+    "description": {
+      "en": "Rocky desert ridges frame a palm oasis where the high steppe gives way to the Sahara.",
+      "fr": "Oasis de Brézina — oasis ou palmeraie dans la wilaya de El Bayadh, Algérie.",
+      "ar": "برزينة — واحة أو بستان نخيل في ولاية البيض، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1316612080",
+        "url": "https://www.openstreetmap.org/node/1316612080",
+        "name": "برزينة ⴱⴻⵔⵣⵉⵏⴰ",
+        "lon": 1.2571394,
+        "lat": 33.0984038,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Oasis de Brézina",
+        "url": "https://ont.dz/fr/destination/el-bayadh-wilaya/"
+      }
+    ],
+    "adventure": {
+      "circuit": "El Bayadh",
+      "why_visit": "Rocky desert ridges frame a palm oasis where the high steppe gives way to the Sahara.",
+      "effort_estimate": "moderate",
+      "approach": "oasis_walk",
+      "planning_note": "Use the settlement as a reference. Ask locally about access to paths, waterworks and private gardens.",
+      "source": "https://ont.dz/fr/destination/el-bayadh-wilaya/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "oasis_walk",
+    "circuit": "El Bayadh"
+  },
+  {
+    "id": "Q4115846",
+    "name": "Djebel Chélia",
+    "names": {
+      "ar": "جبل شيليا",
+      "fr": "djebel Chélia",
+      "en": "Djebel Chélia"
+    },
+    "aliases": [
+      "djebel Chélia"
+    ],
+    "wilaya_code": "40",
+    "wilaya": "Khenchela",
+    "wilaya_ar": "خنشلة",
+    "legacy_wilaya_code": "40",
+    "commune": "Bouhmama",
+    "commune_ar": "بوحمامة",
+    "latitude": 35.3183333,
+    "longitude": 6.6375,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q4115846",
+    "wilaya_osm_relation": 1280466,
+    "commune_osm_relation": 6561876,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "Cedar woodland gives way to higher, exposed slopes on the ascent to the summit of the Aurès.",
+      "fr": "chaîne de montagnes en Algérie",
+      "ar": "قمة بالجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q4115846",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B4%D9%8A%D9%84%D9%8A%D8%A7",
+      "en": "https://en.wikipedia.org/wiki/Djebel_Ch%C3%A9lia",
+      "fr": "https://fr.wikipedia.org/wiki/Djebel_Ch%C3%A9lia"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "2326",
+    "osm_tags": {
+      "natural": "peak",
+      "wikidata": "Q4115846",
+      "wikipedia": "fr:Djebel Chélia"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q4115846",
+        "url": "https://www.wikidata.org/wiki/Q4115846",
+        "name": "djebel Chélia",
+        "lon": 6.6375,
+        "lat": 35.3183333,
+        "types": [
+          "Q8502"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n1514842143",
+        "url": "https://www.openstreetmap.org/node/1514842143",
+        "name": "Djebel Chélia",
+        "lon": 6.6367376,
+        "lat": 35.3184223,
+        "distance_m": 70
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Djebel Chélia",
+        "url": "https://www.directionlalgerie.com/experiences/randonnee-chelia"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Aurès",
+      "why_visit": "Cedar woodland gives way to higher, exposed slopes on the ascent to the summit of the Aurès.",
+      "effort_estimate": "hard",
+      "approach": "mountain_trek",
+      "planning_note": "Plan a sustained mountain hike with appropriate footwear and navigation. Check snow, exposure and the return route with a local guide.",
+      "source": "https://www.directionlalgerie.com/experiences/randonnee-chelia",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Chelia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chelia.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chelia.jpg/960px-Chelia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Benboulaid",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Chelia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "43e208f0df17335e468eac6651bb900aaad7fe7e038bcc46a0965d2332d6ebb1",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q4115846.jpg"
+    },
+    "image_path": "images/Q4115846.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chelia.jpg/960px-Chelia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "mountain_trek",
+    "circuit": "Aurès"
+  },
+  {
+    "id": "osm-n1573475014",
+    "name": "Ksar d’Aghlad",
+    "names": {
+      "ar": "أغلاد",
+      "fr": "Ksar d’Aghlad",
+      "en": "Aghlad"
+    },
+    "aliases": [
+      "Aghlad",
+      "أغلاد ⴰⵖⵍⴰⴷ"
+    ],
+    "wilaya_code": "49",
+    "wilaya": "Timimoun",
+    "wilaya_ar": "تيميمون",
+    "legacy_wilaya_code": "49",
+    "commune": "Ouled Saïd",
+    "commune_ar": "أولاد السعيد",
+    "latitude": 29.4022726,
+    "longitude": 0.216953,
+    "coordinate_source": "https://www.openstreetmap.org/node/1573475014",
+    "wilaya_osm_relation": 6528164,
+    "commune_osm_relation": 4171616,
+    "category": "ksar",
+    "category_labels": {
+      "en": "Historic settlement",
+      "fr": "Habitat historique",
+      "ar": "تجمع عمراني تاريخي"
+    },
+    "description": {
+      "en": "Explore earthen architecture above the palm grove and compare the old fortified settlement with its cultivated surroundings.",
+      "fr": "Ksar d’Aghlad — habitat historique dans la wilaya de Timimoun, Algérie.",
+      "ar": "أغلاد — تجمع عمراني تاريخي في ولاية تيميمون، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q2826836"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1573475014",
+        "url": "https://www.openstreetmap.org/node/1573475014",
+        "name": "أغلاد ⴰⵖⵍⴰⴷ",
+        "lon": 0.216953,
+        "lat": 29.4022726,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Ksar d’Aghlad",
+        "url": "https://adressesdumonde.com/sejour/l-instant-evasion-timimoun/"
+      }
+    ],
+    "adventure": {
+      "circuit": "Gourara",
+      "why_visit": "Explore earthen architecture above the palm grove and compare the old fortified settlement with its cultivated surroundings.",
+      "effort_estimate": "moderate",
+      "approach": "oasis_walk",
+      "planning_note": "Use the settlement as a reference. Ask locally about access to paths, waterworks and private gardens.",
+      "source": "https://adressesdumonde.com/sejour/l-instant-evasion-timimoun/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Ksar aghlad timimoun.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ksar_aghlad_timimoun.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ksar_aghlad_timimoun.jpg/960px-Ksar_aghlad_timimoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Trabelsiismail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ksar_aghlad_timimoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "22ccdde0a0f85120ad7658ebb3b5c6689e11d31a2bd11d149055a1412b461a7b",
+      "width": 960,
+      "height": 720,
+      "path": "images/osm-n1573475014.jpg"
+    },
+    "image_path": "images/osm-n1573475014.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ksar_aghlad_timimoun.jpg/960px-Ksar_aghlad_timimoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "oasis_walk",
+    "circuit": "Gourara"
+  },
+  {
+    "id": "osm-n1573475071",
+    "name": "Ksar d’Ighzer",
+    "names": {
+      "ar": "إغزر",
+      "fr": "Ksar d’Ighzer",
+      "en": "Ighzer"
+    },
+    "aliases": [
+      "Ighzer",
+      "إغزر ⵉⵖⵥⴻⵔ"
+    ],
+    "wilaya_code": "49",
+    "wilaya": "Timimoun",
+    "wilaya_ar": "تيميمون",
+    "legacy_wilaya_code": "49",
+    "commune": "Ouled Saïd",
+    "commune_ar": "أولاد السعيد",
+    "latitude": 29.377129,
+    "longitude": 0.3252595,
+    "coordinate_source": "https://www.openstreetmap.org/node/1573475071",
+    "wilaya_osm_relation": 6528164,
+    "commune_osm_relation": 4171616,
+    "category": "ksar",
+    "category_labels": {
+      "en": "Historic settlement",
+      "fr": "Habitat historique",
+      "ar": "تجمع عمراني تاريخي"
+    },
+    "description": {
+      "en": "An earthen settlement above the oasis offers a close look at Gourara building traditions and the surrounding palm gardens.",
+      "fr": "Ksar d’Ighzer — habitat historique dans la wilaya de Timimoun, Algérie.",
+      "ar": "إغزر — تجمع عمراني تاريخي في ولاية تيميمون، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1573475071",
+        "url": "https://www.openstreetmap.org/node/1573475071",
+        "name": "إغزر ⵉⵖⵥⴻⵔ",
+        "lon": 0.3252595,
+        "lat": 29.377129,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Ksar d’Ighzer",
+        "url": "https://karabatours.com/fr/timimoun/"
+      }
+    ],
+    "adventure": {
+      "circuit": "Gourara",
+      "why_visit": "An earthen settlement above the oasis offers a close look at Gourara building traditions and the surrounding palm gardens.",
+      "effort_estimate": "moderate",
+      "approach": "oasis_walk",
+      "planning_note": "Use the settlement as a reference. Ask locally about access to paths, waterworks and private gardens.",
+      "source": "https://karabatours.com/fr/timimoun/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Le Ksar de IGHZER à Timimoun.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_Ksar_de_IGHZER_%C3%A0_Timimoun.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Le_Ksar_de_IGHZER_%C3%A0_Timimoun.jpg/960px-Le_Ksar_de_IGHZER_%C3%A0_Timimoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zinou2go",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Le_Ksar_de_IGHZER_%C3%A0_Timimoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "d40c56d2c2e4a6d4b5ffb144933413e3abfda741e345690fddee59387ca6d071",
+      "width": 960,
+      "height": 540,
+      "path": "images/osm-n1573475071.jpg"
+    },
+    "image_path": "images/osm-n1573475071.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Le_Ksar_de_IGHZER_%C3%A0_Timimoun.jpg/960px-Le_Ksar_de_IGHZER_%C3%A0_Timimoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "oasis_walk",
+    "circuit": "Gourara"
+  },
+  {
+    "id": "osm-n264575953",
+    "name": "Vieille ville de Timimoun",
+    "names": {
+      "ar": "تيميمون",
+      "fr": "Vieille ville de Timimoun",
+      "en": "Timimoun"
+    },
+    "aliases": [
+      "Timimoun",
+      "تيميمون ⵜⵉⵎⵉⵎⵓⵏ"
+    ],
+    "wilaya_code": "49",
+    "wilaya": "Timimoun",
+    "wilaya_ar": "تيميمون",
+    "legacy_wilaya_code": "49",
+    "commune": "Timimoun",
+    "commune_ar": "تيميمون",
+    "latitude": 29.2605117,
+    "longitude": 0.2285923,
+    "coordinate_source": "https://www.openstreetmap.org/node/264575953",
+    "wilaya_osm_relation": 6528164,
+    "commune_osm_relation": 4171624,
+    "category": "ksar",
+    "category_labels": {
+      "en": "Historic settlement",
+      "fr": "Habitat historique",
+      "ar": "تجمع عمراني تاريخي"
+    },
+    "description": {
+      "en": "Red earthen streets and the edge of the palm groves show how the town developed around its oasis.",
+      "fr": "Vieille ville de Timimoun — habitat historique dans la wilaya de Timimoun, Algérie.",
+      "ar": "تيميمون — تجمع عمراني تاريخي في ولاية تيميمون، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q1021173",
+      "wikipedia": "ar:تيميمون"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n264575953",
+        "url": "https://www.openstreetmap.org/node/264575953",
+        "name": "تيميمون ⵜⵉⵎⵉⵎⵓⵏ",
+        "lon": 0.2285923,
+        "lat": 29.2605117,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Vieille ville de Timimoun",
+        "url": "https://ont.dz/fr/destination/timimoun-wilaya/"
+      }
+    ],
+    "adventure": {
+      "circuit": "Gourara",
+      "why_visit": "Red earthen streets and the edge of the palm groves show how the town developed around its oasis.",
+      "effort_estimate": "moderate",
+      "approach": "oasis_walk",
+      "planning_note": "Use the settlement as a reference. Ask locally about access to paths, waterworks and private gardens.",
+      "source": "https://ont.dz/fr/destination/timimoun-wilaya/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Entrée de Timimoun تيميمون.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_Timimoun_%D8%AA%D9%8A%D9%85%D9%8A%D9%85%D9%88%D9%86.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Entr%C3%A9e_de_Timimoun_%D8%AA%D9%8A%D9%85%D9%8A%D9%85%D9%88%D9%86.jpg/960px-Entr%C3%A9e_de_Timimoun_%D8%AA%D9%8A%D9%85%D9%8A%D9%85%D9%88%D9%86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Habib kaki",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Entr%C3%A9e_de_Timimoun_%D8%AA%D9%8A%D9%85%D9%8A%D9%85%D9%88%D9%86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "6f5f497c43d0700c424e3583a209b8b2f28f1f4e5cecb0f2d0b6f7bc5b73fcf2",
+      "width": 960,
+      "height": 640,
+      "path": "images/osm-n264575953.jpg"
+    },
+    "image_path": "images/osm-n264575953.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Entr%C3%A9e_de_Timimoun_%D8%AA%D9%8A%D9%85%D9%8A%D9%85%D9%88%D9%86.jpg/960px-Entr%C3%A9e_de_Timimoun_%D8%AA%D9%8A%D9%85%D9%8A%D9%85%D9%88%D9%86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "oasis_walk",
+    "circuit": "Gourara"
+  },
+  {
+    "id": "osm-n1573475056",
+    "name": "Palmeraie d’Ouled Saïd",
+    "names": {
+      "ar": "أولاد السعيد",
+      "fr": "Palmeraie d’Ouled Saïd",
+      "en": "Ouled Said"
+    },
+    "aliases": [
+      "Ouled Saïd",
+      "أولاد السعيد ⵡⵍⴻⴷ ⵙⴰⵄⵉⴷ"
+    ],
+    "wilaya_code": "49",
+    "wilaya": "Timimoun",
+    "wilaya_ar": "تيميمون",
+    "legacy_wilaya_code": "49",
+    "commune": "Ouled Saïd",
+    "commune_ar": "أولاد السعيد",
+    "latitude": 29.4149964,
+    "longitude": 0.2444383,
+    "coordinate_source": "https://www.openstreetmap.org/node/1573475056",
+    "wilaya_osm_relation": 6528164,
+    "commune_osm_relation": 4171616,
+    "category": "oasis",
+    "category_labels": {
+      "en": "Oasis or palm grove",
+      "fr": "Oasis ou palmeraie",
+      "ar": "واحة أو بستان نخيل"
+    },
+    "description": {
+      "en": "Traditional underground water channels supply the palm gardens. Visit the irrigation works with a local host.",
+      "fr": "Palmeraie d’Ouled Saïd — oasis ou palmeraie dans la wilaya de Timimoun, Algérie.",
+      "ar": "أولاد السعيد — واحة أو بستان نخيل في ولاية تيميمون، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q2642053",
+      "wikipedia": "ar:أولاد السعيد (ولاية أدرار)"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1573475056",
+        "url": "https://www.openstreetmap.org/node/1573475056",
+        "name": "أولاد السعيد ⵡⵍⴻⴷ ⵙⴰⵄⵉⴷ",
+        "lon": 0.2444383,
+        "lat": 29.4149964,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Palmeraie d’Ouled Saïd",
+        "url": "https://adressesdumonde.com/sejour/l-instant-evasion-timimoun/"
+      }
+    ],
+    "adventure": {
+      "circuit": "Gourara",
+      "why_visit": "Traditional underground water channels supply the palm gardens. Visit the irrigation works with a local host.",
+      "effort_estimate": "moderate",
+      "approach": "oasis_walk",
+      "planning_note": "Use the settlement as a reference. Ask locally about access to paths, waterworks and private gardens.",
+      "source": "https://adressesdumonde.com/sejour/l-instant-evasion-timimoun/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "oasis_walk",
+    "circuit": "Gourara"
+  },
+  {
+    "id": "osm-n8644064352",
+    "name": "Abri d’Ihéren",
+    "names": {
+      "ar": null,
+      "fr": "Abri d’Ihéren",
+      "en": null
+    },
+    "aliases": [
+      "Iheren Rockpaintings"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.3812407,
+    "longitude": 8.2655789,
+    "coordinate_source": "https://www.openstreetmap.org/node/8644064352",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "The paintings here give their name to a distinctive style of Saharan pastoral rock art. Check conservation restrictions before planning a visit.",
+      "fr": "Abri d’Ihéren — site archéologique dans la wilaya de Djanet, Algérie.",
+      "ar": "Abri d’Ihéren — موقع أثري في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n8644064352",
+        "url": "https://www.openstreetmap.org/node/8644064352",
+        "name": "Iheren Rockpaintings",
+        "lon": 8.2655789,
+        "lat": 25.3812407,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Abri d’Ihéren",
+        "url": "https://www.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/abs/rockpaintings-of-tikadiouine-tassili-najjer-algeria-and-the-iherentahilahi-group/1E8A98028C60E280148198D99E4E585A"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "The paintings here give their name to a distinctive style of Saharan pastoral rock art. Check conservation restrictions before planning a visit.",
+      "effort_estimate": "variable",
+      "approach": "protected_site",
+      "planning_note": "Contact the park about protective restrictions and guided visits. Do not route to the art directly.",
+      "source": "https://www.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/abs/rockpaintings-of-tikadiouine-tassili-najjer-algeria-and-the-iherentahilahi-group/1E8A98028C60E280148198D99E4E585A",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "variable",
+    "approach": "protected_site",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "osm-n316499806",
+    "name": "Art rupestre de Bouhadian",
+    "names": {
+      "ar": "اللوحات الصخرية بوادي أبو هديان",
+      "fr": "Peintures rupestres vallée Bouhadian",
+      "en": null
+    },
+    "aliases": [
+      "Peintures rupestres vallée Bouhadian",
+      "اللوحات الصخرية بوادي أبو هديان"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.200283,
+    "longitude": 10.876935,
+    "coordinate_source": "https://www.openstreetmap.org/node/316499806",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Rock paintings lie near paired natural openings formed by erosion in the surrounding sandstone.",
+      "fr": "Peintures rupestres vallée Bouhadian — site archéologique à Djanet, Algérie.",
+      "ar": "اللوحات الصخرية بوادي أبو هديان — موقع أثري في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": "yes",
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "historic": "archaeological_site"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316499806",
+        "url": "https://www.openstreetmap.org/node/316499806",
+        "name": "اللوحات الصخرية بوادي أبو هديان",
+        "lon": 10.876935,
+        "lat": 24.200283,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Art rupestre de Bouhadian",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "Rock paintings lie near paired natural openings formed by erosion in the surrounding sandstone.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n7077832040",
+    "name": "Jabbaren",
+    "names": {
+      "ar": null,
+      "fr": "Jabbaren",
+      "en": null
+    },
+    "aliases": [
+      "Jabbaren Rock City"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.4717435,
+    "longitude": 9.7123793,
+    "coordinate_source": "https://www.openstreetmap.org/node/7077832040",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "A steep approach leads onto the plateau to see prehistoric paintings among sandstone outcrops.",
+      "fr": "Jabbaren — site archéologique dans la wilaya de Djanet, Algérie.",
+      "ar": "Jabbaren — موقع أثري في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7077832040",
+        "url": "https://www.openstreetmap.org/node/7077832040",
+        "name": "Jabbaren Rock City",
+        "lon": 9.7123793,
+        "lat": 24.4717435,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Jabbaren",
+        "url": "https://www.assikel.com/voyage-en-4x4"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili plateau",
+      "why_visit": "A steep approach leads onto the plateau to see prehistoric paintings among sandstone outcrops.",
+      "effort_estimate": "hard",
+      "approach": "trek",
+      "planning_note": "Plan a guided ascent on foot. Check current park access, heat and the return schedule before setting out.",
+      "source": "https://www.assikel.com/voyage-en-4x4",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "trek",
+    "circuit": "Tassili plateau"
+  },
+  {
+    "id": "osm-n7105709188",
+    "name": "Plateau de Dider",
+    "names": {
+      "ar": null,
+      "fr": "Plateau de Dider",
+      "en": null
+    },
+    "aliases": [
+      "Dider"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.2052258,
+    "longitude": 8.4473362,
+    "coordinate_source": "https://www.openstreetmap.org/node/7105709188",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Rock engravings and open stone plains form a striking contrast with the nearby oasis valleys.",
+      "fr": "Plateau de Dider — site archéologique dans la wilaya de Djanet, Algérie.",
+      "ar": "Plateau de Dider — موقع أثري في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7105709188",
+        "url": "https://www.openstreetmap.org/node/7105709188",
+        "name": "Dider",
+        "lon": 8.4473362,
+        "lat": 25.2052258,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Plateau de Dider",
+        "url": "https://www.terres-touareg.com/en/circuits/iherir-journey/"
+      }
+    ],
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "Rock engravings and open stone plains form a striking contrast with the nearby oasis valleys.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.terres-touareg.com/en/circuits/iherir-journey/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "Q22689835",
+    "name": "Séfar",
+    "names": {
+      "ar": "مدينة سفار",
+      "fr": "Séfar",
+      "en": "Séfar"
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.687,
+    "longitude": 9.651,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q22689835",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Natural sandstone passageways surround painted shelters. A multi-day walk and a guide familiar with protected sites are central to this visit.",
+      "fr": "ancienne cité perdue au cœur du massif montagneux du Tassili n'Ajjer, en Algérie",
+      "ar": "مدينة كهفية وموقع أثري جزائري"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q22689835",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%81%D8%A7%D8%B1",
+      "fr": "https://fr.wikipedia.org/wiki/S%C3%A9far"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q22689835",
+        "url": "https://www.wikidata.org/wiki/Q22689835",
+        "name": "Séfar",
+        "lon": 9.651,
+        "lat": 24.687,
+        "types": [
+          "Q839954"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Séfar",
+        "url": "https://www.terres-touareg.com/circuits/sefar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili plateau",
+      "why_visit": "Natural sandstone passageways surround painted shelters. A multi-day walk and a guide familiar with protected sites are central to this visit.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://www.terres-touareg.com/circuits/sefar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited multi-day circuit describes 4–5 walking hours per day and up to 800 m of elevation change. These are circuit figures.",
+      "location_note": "Broad plateau reference only. The rock city and shelters have separate mapped points."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Great god of Sefar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_god_of_Sefar.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Great_god_of_Sefar.jpg/330px-Great_god_of_Sefar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ancient men",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/de/Great_god_of_Sefar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "afd753757739f9859f782ff12446514b194e92c53f658169d9312bf3d3b7e1c8",
+      "width": 330,
+      "height": 219,
+      "path": "images/Q22689835.jpg"
+    },
+    "image_path": "images/Q22689835.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Great_god_of_Sefar.jpg/330px-Great_god_of_Sefar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Tassili plateau"
+  },
+  {
+    "id": "osm-n316496849",
+    "name": "Dunes de Moul n’Aga",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [
+      "Dunes of Moul n`Aga"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0123527,
+    "longitude": 10.9543674,
+    "coordinate_source": "https://www.openstreetmap.org/node/316496849",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "Golden dunes meet cliffs and the entrance to In Djerane. Walking stages can be combined with a supported vehicle circuit.",
+      "fr": "Dunes of Moul n`Aga — dunes de sable à Djanet, Algérie.",
+      "ar": "Dunes of Moul n`Aga — كثبان رملية في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316496849",
+        "url": "https://www.openstreetmap.org/node/316496849",
+        "name": "Dunes of Moul n`Aga",
+        "lon": 10.9543674,
+        "lat": 24.0123527,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Dunes de Moul n’Aga",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "Golden dunes meet cliffs and the entrance to In Djerane. Walking stages can be combined with a supported vehicle circuit.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:TADRART - Rock formation and dunes at Moul n'Aga in Tadrart Rouge, Algeria, 2005.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge,_Algeria,_2005.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg/960px-TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Josep M. Gracia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "32b8808c9399e9ec70a636a572ebe74dc105ebe6681e0fc9620b068dadfd0156",
+      "width": 960,
+      "height": 640,
+      "path": "images/osm-n316496849.jpg"
+    },
+    "image_path": "images/osm-n316496849.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg/960px-TADRART_-_Rock_formation_and_dunes_at_Moul_n%27Aga_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n316499809",
+    "name": "Dunes de Tin Merzouga",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [
+      "Large dunes of Tin Merzouga"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.2978054,
+    "longitude": 10.9278772,
+    "coordinate_source": "https://www.openstreetmap.org/node/316499809",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "A broad amphitheatre of red dunes surrounds a high sand ridge. The optional climb through loose sand is strenuous.",
+      "fr": "Large dunes of Tin Merzouga — dunes de sable à Djanet, Algérie.",
+      "ar": "Large dunes of Tin Merzouga — كثبان رملية في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316499809",
+        "url": "https://www.openstreetmap.org/node/316499809",
+        "name": "Large dunes of Tin Merzouga",
+        "lon": 10.9278772,
+        "lat": 24.2978054,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Dunes de Tin Merzouga",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "A broad amphitheatre of red dunes surrounds a high sand ridge. The optional climb through loose sand is strenuous.",
+      "effort_estimate": "hard",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:TINMERZOUGA.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:TINMERZOUGA.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/TINMERZOUGA.jpg/960px-TINMERZOUGA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Salim Daouadji",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/TINMERZOUGA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "c9201bd2ff3965e46993893c75c84deacd1e87e7c2ead8801ec889b0571cec43",
+      "width": 960,
+      "height": 720,
+      "path": "images/osm-n316499809.jpg"
+    },
+    "image_path": "images/osm-n316499809.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/TINMERZOUGA.jpg/960px-TINMERZOUGA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n7305459189",
+    "name": "Canyon d’Essendilène",
+    "names": {
+      "ar": "أخدود إسنديلن",
+      "fr": "Canyon d'Essendilène",
+      "en": "Essendilene Canyon"
+    },
+    "aliases": [
+      "Canyon d'Essendilène",
+      "Essendilene Canyon أخدود إسنديلن"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.9514701,
+    "longitude": 9.0017783,
+    "coordinate_source": "https://www.openstreetmap.org/node/7305459189",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Erosion has cut deep sandstone passages around an oleander-lined wadi. The canyon and the guelta belong on the same outing.",
+      "fr": "Canyon d'Essendilène — formation géologique à Djanet, Algérie.",
+      "ar": "أخدود إسنديلن — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7305459189",
+        "url": "https://www.openstreetmap.org/node/7305459189",
+        "name": "Essendilene Canyon أخدود إسنديلن",
+        "lon": 9.0017783,
+        "lat": 24.9514701,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Canyon d’Essendilène",
+        "url": "https://www.terres-touareg.com/en/circuits/iherir-journey/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "Erosion has cut deep sandstone passages around an oleander-lined wadi. The canyon and the guelta belong on the same outing.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.terres-touareg.com/en/circuits/iherir-journey/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Djanet - Essendilène جانت - اسنديلن - panoramio (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_(1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_%281%29.jpg/960px-Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "habib kaki",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "c8fb84c7edf2c11936bc68d905d1f17c5e8c801427ae394595bf9180ee7b014c",
+      "width": 960,
+      "height": 540,
+      "path": "images/osm-n7305459189.jpg"
+    },
+    "image_path": "images/osm-n7305459189.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_%281%29.jpg/960px-Djanet_-_Essendil%C3%A8ne_%D8%AC%D8%A7%D9%86%D8%AA_-_%D8%A7%D8%B3%D9%86%D8%AF%D9%8A%D9%84%D9%86_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "osm-n316501708",
+    "name": "Canyon de Tissataka",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [
+      "Tisseteka Canyon"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0790506,
+    "longitude": 10.8249924,
+    "coordinate_source": "https://www.openstreetmap.org/node/316501708",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "A narrow desert canyon on the return leg through the red sandstone formations of the Tadrart.",
+      "fr": "Tisseteka Canyon — formation géologique à Djanet, Algérie.",
+      "ar": "Tisseteka Canyon — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n316501708",
+        "url": "https://www.openstreetmap.org/node/316501708",
+        "name": "Tisseteka Canyon",
+        "lon": 10.8249924,
+        "lat": 24.0790506,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Canyon de Tissataka",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "A narrow desert canyon on the return leg through the red sandstone formations of the Tadrart.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n7104424674",
+    "name": "Cathédrale de Tamezguida",
+    "names": {
+      "ar": null,
+      "fr": "Cathédrale de Tamezguida",
+      "en": null
+    },
+    "aliases": [
+      "Tamezguida"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.0315484,
+    "longitude": 10.905377,
+    "coordinate_source": "https://www.openstreetmap.org/node/7104424674",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Several large natural arches form a cathedral-like opening on the approach to Tissataka.",
+      "fr": "Cathédrale de Tamezguida — formation géologique dans la wilaya de Djanet, Algérie.",
+      "ar": "Cathédrale de Tamezguida — تكوين جيولوجي في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction",
+      "description": "natural arch (großer Felsbogen)"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7104424674",
+        "url": "https://www.openstreetmap.org/node/7104424674",
+        "name": "Tamezguida",
+        "lon": 10.905377,
+        "lat": 24.0315484,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Cathédrale de Tamezguida",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "Several large natural arches form a cathedral-like opening on the approach to Tissataka.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:TADRART - Natural arch of La Cathedrale in Tadrart Rouge, Algeria, 2005.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge,_Algeria,_2005.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg/960px-TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Josep M. Gracia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "6422e466c12194e317d761cfd4fefda96211d9428c3c170aa3b19ec887741b70",
+      "width": 960,
+      "height": 1440,
+      "path": "images/osm-n7104424674.jpg"
+    },
+    "image_path": "images/osm-n7104424674.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg/960px-TADRART_-_Natural_arch_of_La_Cathedrale_in_Tadrart_Rouge%2C_Algeria%2C_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n7981159722",
+    "name": "Tamrit",
+    "names": {
+      "ar": null,
+      "fr": "Tamrit",
+      "en": null
+    },
+    "aliases": [
+      "Tamrit Rock City"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.6254808,
+    "longitude": 9.6461116,
+    "coordinate_source": "https://www.openstreetmap.org/node/7981159722",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Ancient Saharan cypresses survive between sandstone corridors near prehistoric rock shelters.",
+      "fr": "Tamrit — formation géologique dans la wilaya de Djanet, Algérie.",
+      "ar": "Tamrit — تكوين جيولوجي في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7981159722",
+        "url": "https://www.openstreetmap.org/node/7981159722",
+        "name": "Tamrit Rock City",
+        "lon": 9.6461116,
+        "lat": 24.6254808,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Tamrit",
+        "url": "https://www.terres-touareg.com/circuits/sefar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili plateau",
+      "why_visit": "Ancient Saharan cypresses survive between sandstone corridors near prehistoric rock shelters.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://www.terres-touareg.com/circuits/sefar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited multi-day circuit describes 4–5 walking hours per day and up to 800 m of elevation change. These are circuit figures."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Tassili plateau"
+  },
+  {
+    "id": "osm-n1159638056",
+    "name": "Tikoubaouine",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.8205695,
+    "longitude": 9.0908667,
+    "coordinate_source": "https://www.openstreetmap.org/node/1159638056",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "geology",
+    "category_labels": {
+      "en": "Geological feature",
+      "fr": "Formation géologique",
+      "ar": "تكوين جيولوجي"
+    },
+    "description": {
+      "en": "Sandstone needles and arches make a natural sculpture garden where sandy tracks give way to short walks.",
+      "fr": "Tikoubaouine — formation géologique à Djanet, Algérie.",
+      "ar": "Tikoubaouine — تكوين جيولوجي في جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1159638056",
+        "url": "https://www.openstreetmap.org/node/1159638056",
+        "name": "Tikoubaouine",
+        "lon": 9.0908667,
+        "lat": 24.8205695,
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/djanet-wilaya/",
+        "name": "Tikoubaouine"
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Tikoubaouine",
+        "url": "https://www.terres-touareg.com/en/circuits/iherir-journey/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "Sandstone needles and arches make a natural sculpture garden where sandy tracks give way to short walks.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.terres-touareg.com/en/circuits/iherir-journey/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Canyon de Tikoubaouine.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Canyon_de_Tikoubaouine.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Canyon_de_Tikoubaouine.JPG/960px-Canyon_de_Tikoubaouine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Extraanis",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Canyon_de_Tikoubaouine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "da060f458b8d033a431ba3dd7c66f80e5acf9c98059ecc1a10f232b30137d982",
+      "width": 960,
+      "height": 739,
+      "path": "images/osm-n1159638056.jpg"
+    },
+    "image_path": "images/osm-n1159638056.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Canyon_de_Tikoubaouine.JPG/960px-Canyon_de_Tikoubaouine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "osm-n7640242700",
+    "name": "Akba Tafilalet",
+    "names": {
+      "ar": null,
+      "fr": "Akba Tafilalet",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.5973923,
+    "longitude": 9.6317749,
+    "coordinate_source": "https://www.openstreetmap.org/node/7640242700",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "The pass climbs through a steep canyon from the desert floor to the plateau, with views back towards Erg Admer.",
+      "fr": "Akba Tafilalet — paysage de montagne dans la wilaya de Djanet, Algérie.",
+      "ar": "Akba Tafilalet — منطقة جبلية في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "experienced_outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7640242700",
+        "url": "https://www.openstreetmap.org/node/7640242700",
+        "name": "Akba Tafilalet",
+        "lon": 9.6317749,
+        "lat": 24.5973923,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Akba Tafilalet",
+        "url": "https://www.terres-touareg.com/circuits/sefar/"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tassili plateau",
+      "why_visit": "The pass climbs through a steep canyon from the desert floor to the plateau, with views back towards Erg Admer.",
+      "effort_estimate": "hard",
+      "approach": "supported_trek",
+      "planning_note": "Plan a supported desert trek with a local guide. Confirm authorizations, off-road transport, water supplies and overnight arrangements.",
+      "source": "https://www.terres-touareg.com/circuits/sefar/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited multi-day circuit describes 4–5 walking hours per day and up to 800 m of elevation change. These are circuit figures."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "hard",
+    "approach": "supported_trek",
+    "circuit": "Tassili plateau"
+  },
+  {
+    "id": "Q18210461",
+    "name": "Tadrart Rouge",
+    "names": {
+      "ar": "تادرارت الحمراء",
+      "fr": "Tadrart Rouge",
+      "en": "Tadrart Rouge"
+    },
+    "aliases": [],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 23.6714,
+    "longitude": 10.8906,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q18210461",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "mountain",
+    "category_labels": {
+      "en": "Mountain landscape",
+      "fr": "Paysage de montagne",
+      "ar": "منطقة جبلية"
+    },
+    "description": {
+      "en": "Red dunes, canyons and rock shelters span a multi-day desert circuit. This is a regional marker.",
+      "fr": "Massif montagneux dans le sud-est de l'Algérie",
+      "ar": "سلسلة جبلية في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q18210461",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AF%D8%B1%D8%A7%D8%B1%D8%AA_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1",
+      "en": "https://en.wikipedia.org/wiki/Tadrart_Rouge",
+      "fr": "https://fr.wikipedia.org/wiki/Tadrart_Rouge"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "outdoors",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q18210461",
+        "url": "https://www.wikidata.org/wiki/Q18210461",
+        "name": "Tadrart Rouge",
+        "lon": 10.8906,
+        "lat": 23.6714,
+        "types": [
+          "Q46831"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Tadrart Rouge",
+        "url": "https://www.tatritdiscovery.com/circuit-tadrart.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "Tadrart Rouge",
+      "why_visit": "Red dunes, canyons and rock shelters span a multi-day desert circuit. This is a regional marker.",
+      "effort_estimate": "variable",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.tatritdiscovery.com/circuit-tadrart.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false,
+      "example_itinerary": "The cited vehicle-supported circuit offers 4–6 hours of optional walking per day. Individual stops vary."
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 1,
+      "other_family_count": 8,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:Tadrart Rouge.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tadrart_Rouge.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tadrart_Rouge.jpg/330px-Tadrart_Rouge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Cap Djinet",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Tadrart_Rouge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "ac6fc59bd69c356a705bb0d528eaebc982f72671509a33d8d57985a4d19aa956",
+      "width": 330,
+      "height": 220,
+      "path": "images/Q18210461.jpg"
+    },
+    "image_path": "images/Q18210461.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tadrart_Rouge.jpg/330px-Tadrart_Rouge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "variable",
+    "approach": "4wd_walk",
+    "circuit": "Tadrart Rouge"
+  },
+  {
+    "id": "osm-n5474276856",
+    "name": "Vallée d’Iherir",
+    "names": {
+      "ar": "إهرير",
+      "fr": "Vallée d’Iherir",
+      "en": null
+    },
+    "aliases": [
+      "Ihrir",
+      "إهرير ⵉⵀⵔⵉⵔ"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.396778,
+    "longitude": 8.4038957,
+    "coordinate_source": "https://www.openstreetmap.org/node/5474276856",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "oasis",
+    "category_labels": {
+      "en": "Oasis or palm grove",
+      "fr": "Oasis ou palmeraie",
+      "ar": "واحة أو بستان نخيل"
+    },
+    "description": {
+      "en": "Palm groves and pools lie between steep rock walls. The village marks the valley rather than a trail entrance.",
+      "fr": "Vallée d’Iherir — oasis ou palmeraie dans la wilaya de Djanet, Algérie.",
+      "ar": "إهرير — واحة أو بستان نخيل في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q13401531",
+      "wikipedia": "fr:Iherir"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5474276856",
+        "url": "https://www.openstreetmap.org/node/5474276856",
+        "name": "إهرير ⵉⵀⵔⵉⵔ",
+        "lon": 8.4038957,
+        "lat": 25.396778,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Vallée d’Iherir",
+        "url": "https://www.terres-touareg.com/en/circuits/iherir-journey/"
+      }
+    ],
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "Palm groves and pools lie between steep rock walls. The village marks the valley rather than a trail entrance.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.terres-touareg.com/en/circuits/iherir-journey/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:IherirVallee.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:IherirVallee.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/IherirVallee.jpg/960px-IherirVallee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Clemens Schmillen",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/IherirVallee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "76e0d8b04bbd899eda1910739dc7cbc8328ad37e6b8ef5cfdb13b32489ba56d8",
+      "width": 960,
+      "height": 755,
+      "path": "images/osm-n5474276856.jpg"
+    },
+    "image_path": "images/osm-n5474276856.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/IherirVallee.jpg/960px-IherirVallee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "osm-n7072488783",
+    "name": "Canyon d’Idaran",
+    "names": {
+      "ar": null,
+      "fr": "Canyon d’Idaran",
+      "en": null
+    },
+    "aliases": [
+      "Idaran"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Bordj El Haouas",
+    "commune_ar": "برج الحواس",
+    "latitude": 25.3695491,
+    "longitude": 8.4358558,
+    "coordinate_source": "https://www.openstreetmap.org/node/7072488783",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174330,
+    "category": "valley",
+    "category_labels": {
+      "en": "Valley",
+      "fr": "Vallée",
+      "ar": "واد"
+    },
+    "description": {
+      "en": "Explore a narrow side valley near Iherir where flat stone shelves alternate with seasonal pools.",
+      "fr": "Canyon d’Idaran — vallée dans la wilaya de Djanet, Algérie.",
+      "ar": "Canyon d’Idaran — واد في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7072488783",
+        "url": "https://www.openstreetmap.org/node/7072488783",
+        "name": "Idaran",
+        "lon": 8.4358558,
+        "lat": 25.3695491,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Canyon d’Idaran",
+        "url": "https://grotte-ambassadeurs.com/lgda_iherir.html"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "Explore a narrow side valley near Iherir where flat stone shelves alternate with seasonal pools.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://grotte-ambassadeurs.com/lgda_iherir.html",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  },
+  {
+    "id": "osm-n5622534124",
+    "name": "Guelta d’Essendilène",
+    "names": {
+      "ar": "قلتة إسنديلن",
+      "fr": "Guelta d’Essendilène",
+      "en": "Guelta of Essendîlene"
+    },
+    "aliases": [
+      "Guelta d'Essendilène",
+      "Guelta of Essendîlene قلتة إسنديلن"
+    ],
+    "wilaya_code": "56",
+    "wilaya": "Djanet",
+    "wilaya_ar": "جانت",
+    "legacy_wilaya_code": "56",
+    "commune": "Djanet",
+    "commune_ar": "جانت",
+    "latitude": 24.9610124,
+    "longitude": 9.0097559,
+    "coordinate_source": "https://www.openstreetmap.org/node/5622534124",
+    "wilaya_osm_relation": 6825876,
+    "commune_osm_relation": 4174333,
+    "category": "wetland",
+    "category_labels": {
+      "en": "Wetland",
+      "fr": "Zone humide",
+      "ar": "منطقة رطبة"
+    },
+    "description": {
+      "en": "A walk between canyon walls and oleanders ends at a sheltered desert pool. The level of the pool varies.",
+      "fr": "Guelta d’Essendilène — zone humide dans la wilaya de Djanet, Algérie.",
+      "ar": "قلتة إسنديلن — منطقة رطبة في ولاية جانت، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "editorial_with_source"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature",
+      "outdoor_travelers"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "spring"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5622534124",
+        "url": "https://www.openstreetmap.org/node/5622534124",
+        "name": "Guelta of Essendîlene قلتة إسنديلن",
+        "lon": 9.0097559,
+        "lat": 24.9610124,
+        "distance_m": 0
+      },
+      {
+        "provider": "destination_reference",
+        "name": "Guelta d’Essendilène",
+        "url": "https://www.terres-touareg.com/en/circuits/iherir-journey/"
+      }
+    ],
+    "adventure": {
+      "circuit": "North Tassili",
+      "why_visit": "A walk between canyon walls and oleanders ends at a sheltered desert pool. The level of the pool varies.",
+      "effort_estimate": "moderate",
+      "approach": "4wd_walk",
+      "planning_note": "Plan a locally supported 4×4 approach with walking sections. Confirm track conditions, permission and water logistics before departure.",
+      "source": "https://www.terres-touareg.com/en/circuits/iherir-journey/",
+      "check_local_access": true,
+      "specialist_only": false,
+      "route_verified": false
+    },
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "image": {
+      "title": "File:ELGUELTA SENDILAN DJANET ALGERIE.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg/960px-ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ali.MESSAOUDI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0d/ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "90b116c5af372ddeff747841f932365edce34e2085d89724fd7dd7e94e188d8d",
+      "width": 960,
+      "height": 640,
+      "path": "images/osm-n5622534124.jpg"
+    },
+    "image_path": "images/osm-n5622534124.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg/960px-ELGUELTA_SENDILAN_DJANET_ALGERIE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "documented_outdoor_destination",
+    "effort_estimate": "moderate",
+    "approach": "4wd_walk",
+    "circuit": "North Tassili"
+  }
+]

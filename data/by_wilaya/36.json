@@ -1,0 +1,2521 @@
+[
+  {
+    "id": "Q22932980",
+    "name": "lac Oubeïra",
+    "names": {
+      "ar": "بحيرة الأوبيرا",
+      "fr": "lac Oubeïra",
+      "en": "Ga'raet el Oubeïra"
+    },
+    "aliases": [
+      "Lac Oubeïra بحيرة أوبيرا"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.8473,
+    "longitude": 8.3876,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q22932980",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "lagoon in Algeria",
+      "fr": "lac en Algérie",
+      "ar": "بحيرة شاطئة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q22932980",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A3%D9%88%D8%A8%D9%8A%D8%B1%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Lake_Oube%C3%AFra",
+      "fr": "https://fr.wikipedia.org/wiki/Lac_Oube%C3%AFra"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": "22",
+    "osm_tags": {
+      "natural": "water",
+      "water": "lake",
+      "wikidata": "Q22932980",
+      "wikipedia": "ar:بحيرة أوبيرة"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q22932980",
+        "url": "https://www.wikidata.org/wiki/Q22932980",
+        "name": "lac Oubeïra",
+        "lon": 8.3876,
+        "lat": 36.8473,
+        "types": [
+          "Q187223",
+          "Q23397"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w114016824",
+        "url": "https://www.openstreetmap.org/way/114016824",
+        "name": "Lac Oubeïra بحيرة أوبيرا",
+        "lon": 8.3874155,
+        "lat": 36.8439573,
+        "distance_m": 372
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Lac Oubeira, Parc National d'El-Kala, El-Tarf.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lac_Oubeira,_Parc_National_d%27El-Kala,_El-Tarf.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Lac_Oubeira%2C_Parc_National_d%27El-Kala%2C_El-Tarf.jpg/960px-Lac_Oubeira%2C_Parc_National_d%27El-Kala%2C_El-Tarf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Hoylen NM",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/55/Lac_Oubeira%2C_Parc_National_d%27El-Kala%2C_El-Tarf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "22095ccb8b27b156c84b89f4c2347d387e2a7be793ce5f7f386afcd7412a4c12",
+      "width": 960,
+      "height": 569,
+      "path": "images/Q22932980.jpg"
+    },
+    "image_path": "images/Q22932980.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Lac_Oubeira%2C_Parc_National_d%27El-Kala%2C_El-Tarf.jpg/960px-Lac_Oubeira%2C_Parc_National_d%27El-Kala%2C_El-Tarf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q24641239",
+    "name": "phare de Cap Rosa",
+    "names": {
+      "ar": "منارة رأس روزا",
+      "fr": "phare de Cap Rosa",
+      "en": "Cap Rosa Lighthouse"
+    },
+    "aliases": [
+      "Cap Rosa Lighthouse",
+      "رأس روزا"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.94611,
+    "longitude": 8.23694,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q24641239",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "lighthouse",
+    "category_labels": {
+      "en": "Lighthouse",
+      "fr": "Phare",
+      "ar": "منارة بحرية"
+    },
+    "description": {
+      "en": "lighthouse in Algeria",
+      "fr": "bâtiment en Afrique",
+      "ar": "منارة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q24641239",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%B1%D8%A3%D8%B3_%D8%B1%D9%88%D8%B2%D8%A7",
+      "en": "https://en.wikipedia.org/wiki/Cap_Rosa_Lighthouse",
+      "fr": "https://fr.wikipedia.org/wiki/Phare_de_Cap_Rosa"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q24641239",
+      "wikipedia": "fr:Phare de Cap Rosa"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q24641239",
+        "url": "https://www.wikidata.org/wiki/Q24641239",
+        "name": "phare de Cap Rosa",
+        "lon": 8.23694,
+        "lat": 36.94611,
+        "types": [
+          "Q39715"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n1315339529",
+        "url": "https://www.openstreetmap.org/node/1315339529",
+        "name": "رأس روزا",
+        "lon": 8.2368171,
+        "lat": 36.9465045,
+        "distance_m": 45
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2567567",
+        "url": "https://www.geonames.org/2567567",
+        "name": "Cap Rosa Lighthouse",
+        "lon": 8.23652,
+        "lat": 36.94534,
+        "code": "LTHSE",
+        "distance_m": 93
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 2,
+      "other_family_count": 24,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q650992",
+    "name": "parc national d'El-Kala",
+    "names": {
+      "ar": "محمية القالة الوطنية",
+      "fr": "parc national d'El-Kala",
+      "en": "El Kala National Park"
+    },
+    "aliases": [
+      "El Kala National Park and Biosphere Reserve",
+      "Parc National d'El Kala"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "Aïn El Assel",
+    "commune_ar": "عين العسل",
+    "latitude": 36.8166667,
+    "longitude": 8.4166667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q650992",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1614560,
+    "category": "national_park",
+    "category_labels": {
+      "en": "National park",
+      "fr": "Parc national",
+      "ar": "حظيرة وطنية"
+    },
+    "description": {
+      "en": "national park in Algeria",
+      "fr": "parc national d'Algérie",
+      "ar": "محمية القالة الوطنية — حظيرة وطنية في عين العسل، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q650992",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B8%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9_%D9%84%D9%84%D9%82%D8%A7%D9%84%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/El_Kala_National_Park",
+      "fr": "https://fr.wikipedia.org/wiki/Parc_national_d%27El-Kala"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "leisure": "nature_reserve",
+      "boundary": "national_park",
+      "wikidata": "Q650992",
+      "wikipedia": "ar:الحظيرة الوطنية للقالة"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q650992",
+        "url": "https://www.wikidata.org/wiki/Q650992",
+        "name": "parc national d'El-Kala",
+        "lon": 8.4166667,
+        "lat": 36.8166667,
+        "types": [
+          "Q46169"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-r5424406",
+        "url": "https://www.openstreetmap.org/relation/5424406",
+        "name": "Parc National d'El Kala",
+        "lon": 8.4157582,
+        "lat": 36.7708284,
+        "distance_m": 5098
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-c2e7c8ee17f94648",
+        "url": "https://en.wikivoyage.org/wiki/El_Kala",
+        "name": "El Kala National Park and Biosphere Reserve",
+        "lon": 8.416667,
+        "lat": 36.816667,
+        "distance_m": 0
+      },
+      {
+        "provider": "ont",
+        "url": "https://ont.dz/fr/destination/el-tarf-wilaya/",
+        "name": "Parc national d'El Kala"
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 3,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:GM Parc national El Kala01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:GM_Parc_national_El_Kala01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/GM_Parc_national_El_Kala01.jpg/330px-GM_Parc_national_El_Kala01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "M. GASMI",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/df/GM_Parc_national_El_Kala01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "2cc36f14c9f90b867f7d64dda929c240db954a0868816ac7dc5a7431fbfa540b",
+      "width": 330,
+      "height": 209,
+      "path": "images/Q650992.jpg"
+    },
+    "image_path": "images/Q650992.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/GM_Parc_national_El_Kala01.jpg/330px-GM_Parc_national_El_Kala01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": "national_park",
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q128391204",
+    "name": "Saint Cyprien Church",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Saint Cyprien Church"
+    },
+    "aliases": [],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.8974,
+    "longitude": 8.4443,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q128391204",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "church in El Kala, Algeria",
+      "fr": "Saint Cyprien Church — patrimoine religieux à El Kala, El Tarf, Algérie.",
+      "ar": "Saint Cyprien Church — معلم ديني في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q128391204",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q128391204",
+        "url": "https://www.wikidata.org/wiki/Q128391204",
+        "name": "Saint Cyprien Church",
+        "lon": 8.4443,
+        "lat": 36.8974,
+        "types": [
+          "Q16970"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-9859bad234ceaf7c",
+        "url": "https://en.wikivoyage.org/wiki/El_Kala",
+        "name": "Saint Cyprien Church",
+        "lon": 8.4443,
+        "lat": 36.8974,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n1315339558",
+    "name": "Draoueche Plage",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "Berrihane",
+    "commune_ar": "بريحان",
+    "latitude": 36.8785294,
+    "longitude": 8.0562732,
+    "coordinate_source": "https://www.openstreetmap.org/node/1315339558",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604277,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Draoueche Plage — beach in Berrihane, El Tarf, Algeria.",
+      "fr": "Draoueche Plage — plage à Berrihane, El Tarf, Algérie.",
+      "ar": "Draoueche Plage — شاطئ في بريحان، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n1315339558",
+        "url": "https://www.openstreetmap.org/node/1315339558",
+        "name": "Draoueche Plage",
+        "lon": 8.0562732,
+        "lat": 36.8785294,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w316256453",
+    "name": "La Grande plage",
+    "names": {
+      "ar": "الشاطئ الكبير",
+      "fr": "La Grande plage",
+      "en": null
+    },
+    "aliases": [
+      "Grande plage;الشاطئ الكبير"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.8976236,
+    "longitude": 8.4529985,
+    "coordinate_source": "https://www.openstreetmap.org/way/316256453",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "La Grande plage — beach in El Kala, El Tarf, Algeria.",
+      "fr": "La Grande plage — plage à El Kala, El Tarf, Algérie.",
+      "ar": "الشاطئ الكبير — شاطئ في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w316256453",
+        "url": "https://www.openstreetmap.org/way/316256453",
+        "name": "Grande plage;الشاطئ الكبير",
+        "lon": 8.4529985,
+        "lat": 36.8976236,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w426697646",
+    "name": "Plage El Batah",
+    "names": {
+      "ar": "شاطئ البطاح",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "Ben M'Hidi",
+    "commune_ar": "بن مهيدي",
+    "latitude": 36.8458144,
+    "longitude": 7.9284093,
+    "coordinate_source": "https://www.openstreetmap.org/way/426697646",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604920,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage El Batah — beach in Ben M'Hidi, El Tarf, Algeria.",
+      "fr": "Plage El Batah — plage à Ben M'Hidi, El Tarf, Algérie.",
+      "ar": "شاطئ البطاح — شاطئ في بن مهيدي، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w426697646",
+        "url": "https://www.openstreetmap.org/way/426697646",
+        "name": "Plage El Batah",
+        "lon": 7.9284093,
+        "lat": 36.8458144,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1095259262",
+    "name": "Plage El Marsa",
+    "names": {
+      "ar": "شاطئ المرسى",
+      "fr": "Plage El Marsa",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ المرسى"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.9172448,
+    "longitude": 8.320382,
+    "coordinate_source": "https://www.openstreetmap.org/way/1095259262",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage El Marsa — beach in El Kala, El Tarf, Algeria.",
+      "fr": "Plage El Marsa — plage à El Kala, El Tarf, Algérie.",
+      "ar": "شاطئ المرسى — شاطئ في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1095259262",
+        "url": "https://www.openstreetmap.org/way/1095259262",
+        "name": "شاطئ المرسى",
+        "lon": 8.320382,
+        "lat": 36.9172448,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w341053956",
+    "name": "Plage Henaya",
+    "names": {
+      "ar": "شاطئ الحناية",
+      "fr": "Plage Henaya",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ الحناية"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "Berrihane",
+    "commune_ar": "بريحان",
+    "latitude": 36.9063256,
+    "longitude": 8.1289706,
+    "coordinate_source": "https://www.openstreetmap.org/way/341053956",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604277,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Henaya — beach in Berrihane, El Tarf, Algeria.",
+      "fr": "Plage Henaya — plage à Berrihane, El Tarf, Algérie.",
+      "ar": "شاطئ الحناية — شاطئ في بريحان، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w341053956",
+        "url": "https://www.openstreetmap.org/way/341053956",
+        "name": "شاطئ الحناية",
+        "lon": 8.1289706,
+        "lat": 36.9063256,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n4298851492",
+    "name": "Plage la vielle calle",
+    "names": {
+      "ar": "شاطئ القالة القديمة",
+      "fr": "Plage la vielle calle",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ القالة القديمة"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.9159551,
+    "longitude": 8.339734,
+    "coordinate_source": "https://www.openstreetmap.org/node/4298851492",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage la vielle calle — beach in El Kala, El Tarf, Algeria.",
+      "fr": "Plage la vielle calle — plage à El Kala, El Tarf, Algérie.",
+      "ar": "شاطئ القالة القديمة — شاطئ في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n4298851492",
+        "url": "https://www.openstreetmap.org/node/4298851492",
+        "name": "شاطئ القالة القديمة",
+        "lon": 8.339734,
+        "lat": 36.9159551,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w399029166",
+    "name": "Plage Laâouinete",
+    "names": {
+      "ar": "شاطئ العوينات",
+      "fr": "Plage Laâouinete",
+      "en": null
+    },
+    "aliases": [
+      "Plage Laâouinete;شاطئ العوينات"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.9054363,
+    "longitude": 8.5052301,
+    "coordinate_source": "https://www.openstreetmap.org/way/399029166",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Laâouinete — beach in El Kala, El Tarf, Algeria.",
+      "fr": "Plage Laâouinete — plage à El Kala, El Tarf, Algérie.",
+      "ar": "شاطئ العوينات — شاطئ في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w399029166",
+        "url": "https://www.openstreetmap.org/way/399029166",
+        "name": "Plage Laâouinete;شاطئ العوينات",
+        "lon": 8.5052301,
+        "lat": 36.9054363,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1095262174",
+    "name": "Plage Lamboucher",
+    "names": {
+      "ar": "شاطئ لمبوشير",
+      "fr": "Plage Lamboucher",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ لمبوشير"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.9170984,
+    "longitude": 8.3065739,
+    "coordinate_source": "https://www.openstreetmap.org/way/1095262174",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Lamboucher — beach in El Kala, El Tarf, Algeria.",
+      "fr": "Plage Lamboucher — plage à El Kala, El Tarf, Algérie.",
+      "ar": "شاطئ لمبوشير — شاطئ في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1095262174",
+        "url": "https://www.openstreetmap.org/way/1095262174",
+        "name": "شاطئ لمبوشير",
+        "lon": 8.3065739,
+        "lat": 36.9170984,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w316316914",
+    "name": "Plage Marjane",
+    "names": {
+      "ar": "شاطئ المرجان",
+      "fr": "Plage Marjane",
+      "en": null
+    },
+    "aliases": [
+      "Plage Marjane;شاطئ المرجان"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.8962981,
+    "longitude": 8.433444,
+    "coordinate_source": "https://www.openstreetmap.org/way/316316914",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Marjane — beach in El Kala, El Tarf, Algeria.",
+      "fr": "Plage Marjane — plage à El Kala, El Tarf, Algérie.",
+      "ar": "شاطئ المرجان — شاطئ في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w316316914",
+        "url": "https://www.openstreetmap.org/way/316316914",
+        "name": "Plage Marjane;شاطئ المرجان",
+        "lon": 8.433444,
+        "lat": 36.8962981,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1095257584",
+    "name": "Plage Mechrah Ech-Chaïr",
+    "names": {
+      "ar": "شاطئ مشرح الشعير",
+      "fr": "Plage Mechrah Ech-Chaïr",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ مشرح الشعير"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.9160581,
+    "longitude": 8.3172508,
+    "coordinate_source": "https://www.openstreetmap.org/way/1095257584",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Mechrah Ech-Chaïr — beach in El Kala, El Tarf, Algeria.",
+      "fr": "Plage Mechrah Ech-Chaïr — plage à El Kala, El Tarf, Algérie.",
+      "ar": "شاطئ مشرح الشعير — شاطئ في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1095257584",
+        "url": "https://www.openstreetmap.org/way/1095257584",
+        "name": "شاطئ مشرح الشعير",
+        "lon": 8.3172508,
+        "lat": 36.9160581,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w210050180",
+    "name": "Plage Messida",
+    "names": {
+      "ar": "شاطئ المسيدة",
+      "fr": "Plage Messida",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ المسيدة"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.9090936,
+    "longitude": 8.51823,
+    "coordinate_source": "https://www.openstreetmap.org/way/210050180",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Messida — beach in El Kala, El Tarf, Algeria.",
+      "fr": "Plage Messida — plage à El Kala, El Tarf, Algérie.",
+      "ar": "شاطئ المسيدة — شاطئ في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w210050180",
+        "url": "https://www.openstreetmap.org/way/210050180",
+        "name": "شاطئ المسيدة",
+        "lon": 8.51823,
+        "lat": 36.9090936,
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w210050219",
+        "url": "https://www.openstreetmap.org/way/210050219",
+        "name": "شاطئ المسيدة",
+        "lon": 8.5163567,
+        "lat": 36.907921,
+        "distance_m": 212
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w1095262176",
+    "name": "Plage Sable D'or",
+    "names": {
+      "ar": "شاطئ الرمال الذهبية",
+      "fr": "Plage Sable D'or",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ الرمال الذهبية"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.9144381,
+    "longitude": 8.2895334,
+    "coordinate_source": "https://www.openstreetmap.org/way/1095262176",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Sable D'or — beach in El Kala, El Tarf, Algeria.",
+      "fr": "Plage Sable D'or — plage à El Kala, El Tarf, Algérie.",
+      "ar": "شاطئ الرمال الذهبية — شاطئ في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w1095262176",
+        "url": "https://www.openstreetmap.org/way/1095262176",
+        "name": "شاطئ الرمال الذهبية",
+        "lon": 8.2895334,
+        "lat": 36.9144381,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23803694",
+    "name": "île de La Calle",
+    "names": {
+      "ar": "الجزيرة الملعونة",
+      "fr": "île de La Calle",
+      "en": "Ile Maudite"
+    },
+    "aliases": [],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.8833333,
+    "longitude": 8.4333333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23803694",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "coast",
+    "category_labels": {
+      "en": "Coastal landscape",
+      "fr": "Paysage côtier",
+      "ar": "منظر ساحلي"
+    },
+    "description": {
+      "en": "island in El Tarf Province, Algeria",
+      "fr": "île d'Algérie",
+      "ar": "الجزيرة الملعونة — منظر ساحلي في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q23803694",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D8%B9%D9%88%D9%86%D8%A9",
+      "fr": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_La_Calle"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23803694",
+        "url": "https://www.wikidata.org/wiki/Q23803694",
+        "name": "île de La Calle",
+        "lon": 8.4333333,
+        "lat": 36.8833333,
+        "types": [
+          "Q23442"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 3,
+      "other_family_count": 23,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Île de La Calle 1932.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_de_La_Calle_1932.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%C3%8Ele_de_La_Calle_1932.jpg/960px-%C3%8Ele_de_La_Calle_1932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "lduchez",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%C3%8Ele_de_La_Calle_1932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "c93cf77b739d321da5bc7576672c656b4ca9978d1791f7c3ef514bed1adf1f97",
+      "width": 960,
+      "height": 625,
+      "path": "images/Q23803694.jpg"
+    },
+    "image_path": "images/Q23803694.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%C3%8Ele_de_La_Calle_1932.jpg/960px-%C3%8Ele_de_La_Calle_1932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w460216566",
+    "name": "Fort d'El Kala",
+    "names": {
+      "ar": "قلعة القالة",
+      "fr": "Fort d'El Kala",
+      "en": null
+    },
+    "aliases": [
+      "Fort d'El Kala;قلعة القالة"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.8943012,
+    "longitude": 8.4436808,
+    "coordinate_source": "https://www.openstreetmap.org/way/460216566",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort d'El Kala — fortification in El Kala, El Tarf, Algeria.",
+      "fr": "Fort d'El Kala — fortification à El Kala, El Tarf, Algérie.",
+      "ar": "قلعة القالة — حصن في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w460216566",
+        "url": "https://www.openstreetmap.org/way/460216566",
+        "name": "Fort d'El Kala;قلعة القالة",
+        "lon": 8.4436808,
+        "lat": 36.8943012,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q111210007",
+    "name": "lac El Mellah",
+    "names": {
+      "ar": "بحيرة الملاح",
+      "fr": "lac El Mellah",
+      "en": "Ga'raet el Melha"
+    },
+    "aliases": [],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.8941667,
+    "longitude": 8.3258333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q111210007",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "lake in Algeria",
+      "fr": "lac algérien",
+      "ar": "بحيرة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q111210007",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD",
+      "en": "https://en.wikipedia.org/wiki/Lake_Mellah",
+      "fr": "https://fr.wikipedia.org/wiki/Lac_El_Mellah"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q111210007",
+        "url": "https://www.wikidata.org/wiki/Q111210007",
+        "name": "lac El Mellah",
+        "lon": 8.3258333,
+        "lat": 36.8941667,
+        "types": [
+          "Q23397"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Lac El Mellah.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lac_El_Mellah.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lac_El_Mellah.jpg/960px-Lac_El_Mellah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Aharat",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Lac_El_Mellah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "79190f29f899d1b8750653a6e589f7353b6d4fc76ed1954cfbf46258929684b0",
+      "width": 960,
+      "height": 720,
+      "path": "images/Q111210007.jpg"
+    },
+    "image_path": "images/Q111210007.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lac_El_Mellah.jpg/960px-Lac_El_Mellah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q12196899",
+    "name": "lac Tonga",
+    "names": {
+      "ar": "بحيرة طونغا",
+      "fr": "lac Tonga",
+      "en": "Tonga Lake"
+    },
+    "aliases": [],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.8631,
+    "longitude": 8.50143,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q12196899",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "lake",
+    "category_labels": {
+      "en": "Lake",
+      "fr": "Lac",
+      "ar": "بحيرة"
+    },
+    "description": {
+      "en": "lake in Algeria",
+      "fr": "lac en Algérie",
+      "ar": "بحيرة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q12196899",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%B7%D9%88%D9%86%D8%BA%D8%A7",
+      "en": "https://en.wikipedia.org/wiki/Lake_Tonga",
+      "fr": "https://fr.wikipedia.org/wiki/Lac_Tonga"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q12196899",
+        "url": "https://www.wikidata.org/wiki/Q12196899",
+        "name": "lac Tonga",
+        "lon": 8.50143,
+        "lat": 36.8631,
+        "types": [
+          "Q23397"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 0,
+      "other_family_count": 6,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Lac Tonga El Kala.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lac_Tonga_El_Kala.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lac_Tonga_El_Kala.jpg/960px-Lac_Tonga_El_Kala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Hichemcky91",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Lac_Tonga_El_Kala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "245949e666ef5083e288e5ff3e398acb02d4af19fefd6c2c1d8432dfdc708d60",
+      "width": 960,
+      "height": 643,
+      "path": "images/Q12196899.jpg"
+    },
+    "image_path": "images/Q12196899.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lac_Tonga_El_Kala.jpg/960px-Lac_Tonga_El_Kala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n6743092886",
+    "name": "Musée El Tarf",
+    "names": {
+      "ar": "متحف ولاية الطارف",
+      "fr": "Musée El Tarf",
+      "en": null
+    },
+    "aliases": [
+      "متحف ولاية الطارف"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Tarf",
+    "commune_ar": "الطارف",
+    "latitude": 36.7662743,
+    "longitude": 8.3107163,
+    "coordinate_source": "https://www.openstreetmap.org/node/6743092886",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1614578,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée El Tarf — museum in El Tarf, Algeria.",
+      "fr": "Musée El Tarf — musée à El Tarf, Algérie.",
+      "ar": "متحف ولاية الطارف — متحف في الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n6743092886",
+        "url": "https://www.openstreetmap.org/node/6743092886",
+        "name": "متحف ولاية الطارف",
+        "lon": 8.3107163,
+        "lat": 36.7662743,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n14155558621",
+    "name": "Parc de loisirs Aïn El Assel",
+    "names": {
+      "ar": null,
+      "fr": "Parc de loisirs Aïn El Assel",
+      "en": null
+    },
+    "aliases": [
+      "PARC DE RANDONNÉE ET D'ATTRACTION, AIN EL ASSEL حديقة التنزه والتسلية, عين العسل"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "Aïn El Assel",
+    "commune_ar": "عين العسل",
+    "latitude": 36.795552,
+    "longitude": 8.3906529,
+    "coordinate_source": "https://www.openstreetmap.org/node/14155558621",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1614560,
+    "category": "theme_park",
+    "category_labels": {
+      "en": "Amusement park",
+      "fr": "Parc de loisirs",
+      "ar": "حديقة ترفيهية"
+    },
+    "description": {
+      "en": "Parc de loisirs Aïn El Assel — amusement park in Aïn El Assel, El Tarf, Algeria.",
+      "fr": "Parc de loisirs Aïn El Assel — parc de loisirs à Aïn El Assel, El Tarf, Algérie.",
+      "ar": "PARC DE RANDONNÉE ET D'ATTRACTION, AIN EL ASSEL حديقة التنزه والتسلية, عين العسل — حديقة ترفيهية في عين العسل، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "leisure",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 180,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "theme_park"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n14155558621",
+        "url": "https://www.openstreetmap.org/node/14155558621",
+        "name": "PARC DE RANDONNÉE ET D'ATTRACTION, AIN EL ASSEL حديقة التنزه والتسلية, عين العسل",
+        "lon": 8.3906529,
+        "lat": 36.795552,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w337967843",
+    "name": "Zoo et Parc d'Attraction Brabtia El Kala",
+    "names": {
+      "ar": "الحديقة الحيوانات والجذب البرابطية القالة",
+      "fr": "Zoo et Parc d'Attraction Brabtia El Kala",
+      "en": null
+    },
+    "aliases": [
+      "حديقة الحيوانات والتسلية برابطية القالة"
+    ],
+    "wilaya_code": "36",
+    "wilaya": "El Tarf",
+    "wilaya_ar": "الطارف",
+    "legacy_wilaya_code": "36",
+    "commune": "El Kala",
+    "commune_ar": "القالة",
+    "latitude": 36.8503228,
+    "longitude": 8.3297727,
+    "coordinate_source": "https://www.openstreetmap.org/way/337967843",
+    "wilaya_osm_relation": 1455600,
+    "commune_osm_relation": 1604275,
+    "category": "zoo",
+    "category_labels": {
+      "en": "Wildlife park or aquarium",
+      "fr": "Parc animalier ou aquarium",
+      "ar": "حديقة حيوانات أو أكواريوم"
+    },
+    "description": {
+      "en": "Zoo et Parc d'Attraction Brabtia El Kala — wildlife park or aquarium in El Kala, El Tarf, Algeria.",
+      "fr": "Zoo et Parc d'Attraction Brabtia El Kala — parc animalier ou aquarium à El Kala, El Tarf, Algérie.",
+      "ar": "الحديقة الحيوانات والجذب البرابطية القالة — حديقة حيوانات أو أكواريوم في القالة، الطارف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "wildlife",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "zoo"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w337967843",
+        "url": "https://www.openstreetmap.org/way/337967843",
+        "name": "حديقة الحيوانات والتسلية برابطية القالة",
+        "lon": 8.3297727,
+        "lat": 36.8503228,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

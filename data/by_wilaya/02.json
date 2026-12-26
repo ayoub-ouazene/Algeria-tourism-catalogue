@@ -1,0 +1,2079 @@
+[
+  {
+    "id": "Q23828234",
+    "name": "plage de Beni Haoua",
+    "names": {
+      "ar": null,
+      "fr": "plage de Beni Haoua",
+      "en": "Plage de Beni Haoua"
+    },
+    "aliases": [
+      "Plage de Beni Haoua"
+    ],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Beni Haoua",
+    "commune_ar": "بني حواء",
+    "latitude": 36.5347222,
+    "longitude": 1.5722222,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23828234",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 5130869,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage de Beni Haoua — beach in Beni Haoua, Chlef, Algeria.",
+      "fr": "plage de Beni Haoua — plage à Beni Haoua, Chlef, Algérie.",
+      "ar": "شاطئ في ولاية الشلف، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23828234",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23828234",
+        "url": "https://www.wikidata.org/wiki/Q23828234",
+        "name": "plage de Beni Haoua",
+        "lon": 1.5722222,
+        "lat": 36.5347222,
+        "types": [
+          "Q40080"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-w335842591",
+        "url": "https://www.openstreetmap.org/way/335842591",
+        "name": "Plage de Beni Haoua",
+        "lon": 1.5654841,
+        "lat": 36.5363371,
+        "distance_m": 628
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2573164",
+        "url": "https://www.geonames.org/2573164",
+        "name": "Plage de Beni Haoua",
+        "lon": 1.57231,
+        "lat": 36.53474,
+        "code": "BCH",
+        "distance_m": 8
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Beni Haoua front de mer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Beni_Haoua_front_de_mer.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Beni_Haoua_front_de_mer.jpg/960px-Beni_Haoua_front_de_mer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Atroune Abdelmalek",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Beni_Haoua_front_de_mer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "curated_commons",
+      "sha256": "455945b759af947e98bb2c2a560cadd2736213d1e5bddd1bb286fda2806811fa",
+      "width": 960,
+      "height": 638,
+      "path": "images/Q23828234.jpg"
+    },
+    "image_path": "images/Q23828234.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Beni_Haoua_front_de_mer.jpg/960px-Beni_Haoua_front_de_mer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23816638",
+    "name": "île Colombi",
+    "names": {
+      "ar": "جزيرة كولومبي",
+      "fr": "île Colombi",
+      "en": "Colombie Island"
+    },
+    "aliases": [
+      "Île Colombi"
+    ],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": null,
+    "commune_ar": null,
+    "latitude": 36.436376,
+    "longitude": 0.918083,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23816638",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": null,
+    "category": "coast",
+    "category_labels": {
+      "en": "Coastal landscape",
+      "fr": "Paysage côtier",
+      "ar": "منظر ساحلي"
+    },
+    "description": {
+      "en": "island in Chlef Province, Algeria",
+      "fr": "île d'Algérie",
+      "ar": "جزيرة صغيرة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q23816638",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%83%D9%88%D9%84%D9%88%D9%85%D8%A8%D9%8A",
+      "fr": "https://fr.wikipedia.org/wiki/%C3%8Ele_Colombi"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "bare_rock",
+      "wikidata": "Q23816638",
+      "wikipedia": "sv:Île Colombi"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23816638",
+        "url": "https://www.wikidata.org/wiki/Q23816638",
+        "name": "île Colombi",
+        "lon": 0.918083,
+        "lat": 36.436376,
+        "types": [
+          "Q23442"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-r10093259",
+        "url": "https://www.openstreetmap.org/relation/10093259",
+        "name": "Île Colombi",
+        "lon": 0.9179834,
+        "lat": 36.4365105,
+        "distance_m": 17
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 3,
+      "other_family_count": 23,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23013089",
+    "name": "phare de Cap Ténès",
+    "names": {
+      "ar": "منارة رأس تنس",
+      "fr": "phare de Cap Ténès",
+      "en": "Cap Ténès Lighthouse"
+    },
+    "aliases": [
+      "Cap Ténès Lighthouse",
+      "Cap Ténès منارة تنس"
+    ],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Ténès",
+    "commune_ar": "تنس",
+    "latitude": 36.5496861,
+    "longitude": 1.3405889,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23013089",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 6532382,
+    "category": "lighthouse",
+    "category_labels": {
+      "en": "Lighthouse",
+      "fr": "Phare",
+      "ar": "منارة بحرية"
+    },
+    "description": {
+      "en": "lighthouse in Cap Ténès, Ténès, Algeria",
+      "fr": "bâtiment en Afrique",
+      "ar": "منارة في ولاية الشلف، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q23013089",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%B1%D8%A3%D8%B3_%D8%AA%D9%86%D8%B3",
+      "fr": "https://fr.wikipedia.org/wiki/Phare_du_cap_T%C3%A9n%C3%A8s"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q16507197",
+      "wikipedia": "fr:Cap Ténès"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23013089",
+        "url": "https://www.wikidata.org/wiki/Q23013089",
+        "name": "phare de Cap Ténès",
+        "lon": 1.3405889,
+        "lat": 36.5496861,
+        "types": [
+          "Q39715"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-11395657",
+        "url": "https://www.geonames.org/11395657",
+        "name": "Cap Ténès Lighthouse",
+        "lon": 1.34046,
+        "lat": 36.54965,
+        "code": "LTHSE",
+        "distance_m": 12
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n1033177889",
+        "url": "https://www.openstreetmap.org/node/1033177889",
+        "name": "Cap Ténès منارة تنس",
+        "lon": 1.340587,
+        "lat": 36.5495753,
+        "distance_m": 12
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 2,
+      "other_family_count": 24,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23013090",
+    "name": "phare de Colombi",
+    "names": {
+      "ar": "منارة كولومبي",
+      "fr": "phare de Colombi",
+      "en": "Pointe Colombi Lighthouse"
+    },
+    "aliases": [
+      "Phare de la pointe Colombi"
+    ],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "El Marsa",
+    "commune_ar": "المرسى",
+    "latitude": 36.44306,
+    "longitude": 0.9389,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23013090",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 4813524,
+    "category": "lighthouse",
+    "category_labels": {
+      "en": "Lighthouse",
+      "fr": "Phare",
+      "ar": "منارة بحرية"
+    },
+    "description": {
+      "en": "lighthouse in Algeria",
+      "fr": "bâtiment en Afrique",
+      "ar": "منارة في ولاية الشلف، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q23013090",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D9%83%D9%88%D9%84%D9%88%D9%85%D8%A8%D9%8A",
+      "fr": "https://fr.wikipedia.org/wiki/Phare_de_Colombi"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "wikidata": "Q23013090",
+      "wikipedia": "ar:منارة كولومبي"
+    },
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23013090",
+        "url": "https://www.wikidata.org/wiki/Q23013090",
+        "name": "phare de Colombi",
+        "lon": 0.9389,
+        "lat": 36.44306,
+        "types": [
+          "Q39715"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "osm",
+        "id": "osm-n896706519",
+        "url": "https://www.openstreetmap.org/node/896706519",
+        "name": "Phare de la pointe Colombi",
+        "lon": 0.9388152,
+        "lat": 36.4431792,
+        "distance_m": 15
+      }
+    ],
+    "rating_10": 8.7,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 2,
+      "other_family_count": 24,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Phare de Colombi.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Phare_de_Colombi.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Phare_de_Colombi.JPG/960px-Phare_de_Colombi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yelles",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Phare_de_Colombi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "89990084c139b589bb288758fb30353ca86249f101f7c5f270e621f7187efb13",
+      "width": 960,
+      "height": 732,
+      "path": "images/Q23013090.jpg"
+    },
+    "image_path": "images/Q23013090.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Phare_de_Colombi.JPG/960px-Phare_de_Colombi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q54874758",
+    "name": "Arsenaria",
+    "names": {
+      "ar": "أرسيناريا",
+      "fr": "Arsenaria",
+      "en": "Arsennaria"
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Dahra",
+    "commune_ar": "الظهرة",
+    "latitude": 36.3310278,
+    "longitude": 0.8528333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q54874758",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 4813363,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient town of Mauretania",
+      "fr": "site archéologique en Algérie",
+      "ar": "أرسيناريا — موقع أثري في الظهرة، الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "fr"
+    ],
+    "wikidata_id": "Q54874758",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D8%A7",
+      "fr": "https://fr.wikipedia.org/wiki/Arsenaria"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q54874758",
+        "url": "https://www.wikidata.org/wiki/Q54874758",
+        "name": "Arsenaria",
+        "lon": 0.8528333,
+        "lat": 36.3310278,
+        "types": [
+          "Q15661340",
+          "Q839954"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Arsenaria.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Arsenaria.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Arsenaria.jpg/960px-Arsenaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Timici",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Arsenaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "f3560477bb5058b663796556aaad4ef39325eee7d6e257345b6530bfdce3f687",
+      "width": 960,
+      "height": 960,
+      "path": "images/Q54874758.jpg"
+    },
+    "image_path": "images/Q54874758.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Arsenaria.jpg/960px-Arsenaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q15052636",
+    "name": "Cartennae",
+    "names": {
+      "ar": "كارتيناس",
+      "fr": "Cartennae",
+      "en": "Cartennas"
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Ténès",
+    "commune_ar": "تنس",
+    "latitude": 36.50978,
+    "longitude": 1.308828,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q15052636",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 6532382,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "ancient city in Mauretania Caesariensis",
+      "fr": "cité antique en Algérie",
+      "ar": "مدينة قرطاجية رومانية بربرية قديمة في موريطانيا القيصرية. تقع في مدينة تنس الحالية بالجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q15052636",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%AA%D9%8A%D9%86%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/Cartennae",
+      "fr": "https://fr.wikipedia.org/wiki/Cartennae"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q15052636",
+        "url": "https://www.wikidata.org/wiki/Q15052636",
+        "name": "Cartennae",
+        "lon": 1.308828,
+        "lat": 36.50978,
+        "types": [
+          "Q15661340"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Tenes ruines, Algeria.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tenes_ruines,_Algeria.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Tenes_ruines%2C_Algeria.jpg/330px-Tenes_ruines%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Theechoftenes at English Wikipedia",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Tenes_ruines%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "eefe1bc48031d0e9fa42e1e7d951958aca3f3401deb69bf7df8fe42e06c0f815",
+      "width": 330,
+      "height": 208,
+      "path": "images/Q15052636.jpg"
+    },
+    "image_path": "images/Q15052636.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Tenes_ruines%2C_Algeria.jpg/330px-Tenes_ruines%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w366017123",
+    "name": "Plage Bouchghal",
+    "names": {
+      "ar": "شاطئ بوشغال",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Oued Ghoussine",
+    "commune_ar": "وادى قوسين",
+    "latitude": 36.5365461,
+    "longitude": 1.4451892,
+    "coordinate_source": "https://www.openstreetmap.org/way/366017123",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 5139279,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Bouchghal — beach in Oued Ghoussine, Chlef, Algeria.",
+      "fr": "Plage Bouchghal — plage à Oued Ghoussine, Chlef, Algérie.",
+      "ar": "شاطئ بوشغال — شاطئ في وادى قوسين، الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w366017123",
+        "url": "https://www.openstreetmap.org/way/366017123",
+        "name": "Plage Bouchghal",
+        "lon": 1.4451892,
+        "lat": 36.5365461,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w602498574",
+    "name": "Plage d'Aïn Kadi",
+    "names": {
+      "ar": "شاطئ عين القاضي",
+      "fr": "Plage d'Aïn Kadi",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Ténès",
+    "commune_ar": "تنس",
+    "latitude": 36.5070901,
+    "longitude": 1.2837383,
+    "coordinate_source": "https://www.openstreetmap.org/way/602498574",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 6532382,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage d'Aïn Kadi — beach in Ténès, Chlef, Algeria.",
+      "fr": "Plage d'Aïn Kadi — plage à Ténès, Chlef, Algérie.",
+      "ar": "شاطئ عين القاضي — شاطئ في تنس، الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w602498574",
+        "url": "https://www.openstreetmap.org/way/602498574",
+        "name": "Plage d'Aïn Kadi",
+        "lon": 1.2837383,
+        "lat": 36.5070901,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w312405462",
+    "name": "Plage Dachria",
+    "names": {
+      "ar": "شاطئ الدشرية",
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Dahra",
+    "commune_ar": "الظهرة",
+    "latitude": 36.3347493,
+    "longitude": 0.7541271,
+    "coordinate_source": "https://www.openstreetmap.org/way/312405462",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 4813363,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Dachria — beach in Dahra, Chlef, Algeria.",
+      "fr": "Plage Dachria — plage à Dahra, Chlef, Algérie.",
+      "ar": "شاطئ الدشرية — شاطئ في الظهرة، الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w312405462",
+        "url": "https://www.openstreetmap.org/way/312405462",
+        "name": "Plage Dachria",
+        "lon": 0.7541271,
+        "lat": 36.3347493,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w602046209",
+    "name": "Plage des Dattiés",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Sidi Abderrahmane",
+    "commune_ar": "سيدي عبد الرحمان",
+    "latitude": 36.4755259,
+    "longitude": 1.0389606,
+    "coordinate_source": "https://www.openstreetmap.org/way/602046209",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 4843814,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage des Dattiés — beach in Sidi Abderrahmane, Chlef, Algeria.",
+      "fr": "Plage des Dattiés — plage à Sidi Abderrahmane, Chlef, Algérie.",
+      "ar": "Plage des Dattiés — شاطئ في سيدي عبد الرحمان، الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w602046209",
+        "url": "https://www.openstreetmap.org/way/602046209",
+        "name": "Plage des Dattiés",
+        "lon": 1.0389606,
+        "lat": 36.4755259,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w602046297",
+    "name": "Plage Djzebouj",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Sidi Abderrahmane",
+    "commune_ar": "سيدي عبد الرحمان",
+    "latitude": 36.4823962,
+    "longitude": 1.0524369,
+    "coordinate_source": "https://www.openstreetmap.org/way/602046297",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 4843814,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Djzebouj — beach in Sidi Abderrahmane, Chlef, Algeria.",
+      "fr": "Plage Djzebouj — plage à Sidi Abderrahmane, Chlef, Algérie.",
+      "ar": "Plage Djzebouj — شاطئ في سيدي عبد الرحمان، الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w602046297",
+        "url": "https://www.openstreetmap.org/way/602046297",
+        "name": "Plage Djzebouj",
+        "lon": 1.0524369,
+        "lat": 36.4823962,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w602046258",
+    "name": "Plage du camp des oulemas",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Sidi Abderrahmane",
+    "commune_ar": "سيدي عبد الرحمان",
+    "latitude": 36.477422,
+    "longitude": 1.0423802,
+    "coordinate_source": "https://www.openstreetmap.org/way/602046258",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 4843814,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage du camp des oulemas — beach in Sidi Abderrahmane, Chlef, Algeria.",
+      "fr": "Plage du camp des oulemas — plage à Sidi Abderrahmane, Chlef, Algérie.",
+      "ar": "Plage du camp des oulemas — شاطئ في سيدي عبد الرحمان، الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w602046258",
+        "url": "https://www.openstreetmap.org/way/602046258",
+        "name": "Plage du camp des oulemas",
+        "lon": 1.0423802,
+        "lat": 36.477422,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23842326",
+    "name": "Plage el Tamzit",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Plage el Tamzit"
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Beni Haoua",
+    "commune_ar": "بني حواء",
+    "latitude": 36.5369444,
+    "longitude": 1.6036111,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23842326",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 5130869,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage el Tamzit — beach in Beni Haoua, Chlef, Algeria.",
+      "fr": "Plage el Tamzit — plage à Beni Haoua, Chlef, Algérie.",
+      "ar": "شاطئ في ولاية الشلف، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23842326",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23842326",
+        "url": "https://www.wikidata.org/wiki/Q23842326",
+        "name": "Plage el Tamzit",
+        "lon": 1.6036111,
+        "lat": 36.5369444,
+        "types": [
+          "Q40080"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-7491996",
+        "url": "https://www.geonames.org/7491996",
+        "name": "Plage el Tamzit",
+        "lon": 1.60367,
+        "lat": 36.53704,
+        "code": "BCH",
+        "distance_m": 12
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w602644320",
+    "name": "Plage Oued Legsob",
+    "names": {
+      "ar": "شاطئ وادي القصب",
+      "fr": "Plage Oued Legsob",
+      "en": null
+    },
+    "aliases": [
+      "شاطئ وادي القصب"
+    ],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Ténès",
+    "commune_ar": "تنس",
+    "latitude": 36.504145,
+    "longitude": 1.2589192,
+    "coordinate_source": "https://www.openstreetmap.org/way/602644320",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 6532382,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Oued Legsob — beach in Ténès, Chlef, Algeria.",
+      "fr": "Plage Oued Legsob — plage à Ténès, Chlef, Algérie.",
+      "ar": "شاطئ وادي القصب — شاطئ في تنس، الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w602644320",
+        "url": "https://www.openstreetmap.org/way/602644320",
+        "name": "شاطئ وادي القصب",
+        "lon": 1.2589192,
+        "lat": 36.504145,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w345011811",
+    "name": "Plage Tighaza Tardjilet",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Beni Haoua",
+    "commune_ar": "بني حواء",
+    "latitude": 36.5531385,
+    "longitude": 1.6846847,
+    "coordinate_source": "https://www.openstreetmap.org/way/345011811",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 5130869,
+    "category": "beach",
+    "category_labels": {
+      "en": "Beach",
+      "fr": "Plage",
+      "ar": "شاطئ"
+    },
+    "description": {
+      "en": "Plage Tighaza Tardjilet — beach in Beni Haoua, Chlef, Algeria.",
+      "fr": "Plage Tighaza Tardjilet — plage à Beni Haoua, Chlef, Algérie.",
+      "ar": "Plage Tighaza Tardjilet — شاطئ في بني حواء، الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "coast"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "natural": "beach"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w345011811",
+        "url": "https://www.openstreetmap.org/way/345011811",
+        "name": "Plage Tighaza Tardjilet",
+        "lon": 1.6846847,
+        "lat": 36.5531385,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.5,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "coastal",
+      "same_category_count": 21,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23813464",
+    "name": "forêt d'El Marsa",
+    "names": {
+      "ar": "غابة المرسى (ولاية الجزائر)",
+      "fr": "forêt d'El Marsa",
+      "en": "El Marsa forest"
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "El Marsa",
+    "commune_ar": "المرسى",
+    "latitude": 36.37503,
+    "longitude": 0.91829,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23813464",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 4813524,
+    "category": "forest",
+    "category_labels": {
+      "en": "Forest",
+      "fr": "Forêt",
+      "ar": "غابة"
+    },
+    "description": {
+      "en": "forest in El-Marsa, Algiers",
+      "fr": "forêt dans la wilaya d'Alger",
+      "ar": "غابة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q23813464",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%89",
+      "en": "https://en.wikipedia.org/wiki/El-Marsa_Forest",
+      "fr": "https://fr.wikipedia.org/wiki/For%C3%AAt_d%27El_Marsa_(Wilaya_d%27Alger)"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23813464",
+        "url": "https://www.wikidata.org/wiki/Q23813464",
+        "name": "forêt d'El Marsa",
+        "lon": 0.91829,
+        "lat": 36.37503,
+        "types": [
+          "Q4421"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 2,
+      "other_family_count": 4,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w389378973",
+    "name": "Musée de Ténès",
+    "names": {
+      "ar": null,
+      "fr": "Musée de Ténès",
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Ténès",
+    "commune_ar": "تنس",
+    "latitude": 36.5122346,
+    "longitude": 1.3047522,
+    "coordinate_source": "https://www.openstreetmap.org/way/389378973",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 6532382,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée de Ténès — museum in Ténès, Chlef, Algeria.",
+      "fr": "Musée de Ténès — musée à Ténès, Chlef, Algérie.",
+      "ar": "Musée de Ténès — متحف في تنس، الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w389378973",
+        "url": "https://www.openstreetmap.org/way/389378973",
+        "name": "Musée de Ténès",
+        "lon": 1.3047522,
+        "lat": 36.5122346,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w427499699",
+    "name": "Musée Regional de Chlef",
+    "names": {
+      "ar": "المتحف الإقليمي الشليف",
+      "fr": "Musée Regional de Chlef",
+      "en": null
+    },
+    "aliases": [
+      "Musée Regional de Chlef  المتحف الإقليمي الشليف"
+    ],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Chlef",
+    "commune_ar": "الشلف",
+    "latitude": 36.1610869,
+    "longitude": 1.3337337,
+    "coordinate_source": "https://www.openstreetmap.org/way/427499699",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 4295138,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée Regional de Chlef — museum in Chlef, Algeria.",
+      "fr": "Musée Regional de Chlef — musée à Chlef, Algérie.",
+      "ar": "المتحف الإقليمي الشليف — متحف في الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w427499699",
+        "url": "https://www.openstreetmap.org/way/427499699",
+        "name": "Musée Regional de Chlef  المتحف الإقليمي الشليف",
+        "lon": 1.3337337,
+        "lat": 36.1610869,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n7904722617",
+    "name": "Traghnia Cascades",
+    "names": {
+      "ar": "Traghnia Cascades شلال تراغنية بالتنس",
+      "fr": "Traghnia Cascades",
+      "en": null
+    },
+    "aliases": [
+      "Traghnia Cascades شلال تراغنية بالتنس"
+    ],
+    "wilaya_code": "02",
+    "wilaya": "Chlef",
+    "wilaya_ar": "الشلف",
+    "legacy_wilaya_code": "02",
+    "commune": "Ténès",
+    "commune_ar": "تنس",
+    "latitude": 36.5331848,
+    "longitude": 1.4001228,
+    "coordinate_source": "https://www.openstreetmap.org/node/7904722617",
+    "wilaya_osm_relation": 1283740,
+    "commune_osm_relation": 6532382,
+    "category": "waterfall",
+    "category_labels": {
+      "en": "Waterfall",
+      "fr": "Cascade",
+      "ar": "شلال"
+    },
+    "description": {
+      "en": "Traghnia Cascades — waterfall in Ténès, Chlef, Algeria.",
+      "fr": "Traghnia Cascades — cascade à Ténès, Chlef, Algérie.",
+      "ar": "Traghnia Cascades شلال تراغنية بالتنس — شلال في تنس، الشلف، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "nature"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n7904722617",
+        "url": "https://www.openstreetmap.org/node/7904722617",
+        "name": "Traghnia Cascades شلال تراغنية بالتنس",
+        "lon": 1.4001228,
+        "lat": 36.5331848,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "water_and_nature",
+      "same_category_count": 4,
+      "other_family_count": 2,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]

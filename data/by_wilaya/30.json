@@ -1,0 +1,1686 @@
+[
+  {
+    "id": "Q63485043",
+    "name": "musée saharien de Ouargla",
+    "names": {
+      "ar": null,
+      "fr": "musée saharien de Ouargla",
+      "en": "Saharan Museum of Ouargla"
+    },
+    "aliases": [
+      "Saharan Museum of Ouargla"
+    ],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Ouargla",
+    "commune_ar": "ورقلة",
+    "latitude": 31.962109,
+    "longitude": 5.339808,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q63485043",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 4601326,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Saharan Museum of Ouargla — museum in Ouargla, Algeria.",
+      "fr": "musée saharien de Ouargla — musée à Ouargla, Algérie.",
+      "ar": "متحف في ورقلة، الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [
+      "fr"
+    ],
+    "wikidata_id": "Q63485043",
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_saharien_de_Ouargla"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "corroborated",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q63485043",
+        "url": "https://www.wikidata.org/wiki/Q63485043",
+        "name": "musée saharien de Ouargla",
+        "lon": 5.339808,
+        "lat": 31.962109,
+        "types": [
+          "Q33506"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "wikivoyage",
+        "id": "wv-324c5af997f0aa2a",
+        "url": "https://en.wikivoyage.org/wiki/Ouargla",
+        "name": "Saharan Museum of Ouargla",
+        "lon": 5.339808,
+        "lat": 31.962109,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Ouargla.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ouargla.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ouargla.jpg/330px-Ouargla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Imadus",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ouargla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "4c378b67c94c68e2adbaf63696e901968df177447447ae47c5f1d88e5b98a43d",
+      "width": 330,
+      "height": 224,
+      "path": "images/Q63485043.jpg"
+    },
+    "image_path": "images/Q63485043.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ouargla.jpg/330px-Ouargla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-1202d1b7c23d8469",
+    "name": "Ruins of Sédrata",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Ruins of Sédrata"
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Aïn El Beïda",
+    "commune_ar": "عين البيضاء",
+    "latitude": 31.7955,
+    "longitude": 5.4,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Ouargla",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 4603105,
+    "category": "archaeology",
+    "category_labels": {
+      "en": "Archaeological site",
+      "fr": "Site archéologique",
+      "ar": "موقع أثري"
+    },
+    "description": {
+      "en": "Ruins of Sédrata — archaeological site in Aïn El Beïda, Ouargla, Algeria.",
+      "fr": "Ruins of Sédrata — site archéologique à Aïn El Beïda, Ouargla, Algérie.",
+      "ar": "Ruins of Sédrata — موقع أثري في عين البيضاء، ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-1202d1b7c23d8469",
+        "url": "https://en.wikivoyage.org/wiki/Ouargla",
+        "name": "Ruins of Sédrata",
+        "lon": 5.4,
+        "lat": 31.7955,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 8,
+      "other_family_count": 49,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23786886",
+    "name": "Aïn Taïba",
+    "names": {
+      "ar": "عين_الطيبة",
+      "fr": "Aïn Taïba",
+      "en": "Aïn Taïba"
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Hassi Messaoud",
+    "commune_ar": "حاسي مسعود",
+    "latitude": 30.2667,
+    "longitude": 5.81667,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23786886",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 6542939,
+    "category": "cave",
+    "category_labels": {
+      "en": "Cave",
+      "fr": "Grotte",
+      "ar": "كهف"
+    },
+    "description": {
+      "en": "place in Ouargla Province, Algeria",
+      "fr": "Aïn Taïba — grotte à Hassi Messaoud, Ouargla, Algérie.",
+      "ar": "واحة وكهف حفرة في الجزائر"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q23786886",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%B7%D9%8A%D8%A8%D8%A9",
+      "en": "https://en.wikipedia.org/wiki/A%C3%AFn_Ta%C3%AFba",
+      "fr": "https://fr.wikipedia.org/wiki/A%C3%AFn_Ta%C3%AFba"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "geology"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23786886",
+        "url": "https://www.wikidata.org/wiki/Q23786886",
+        "name": "Aïn Taïba",
+        "lon": 5.81667,
+        "lat": 30.2667,
+        "types": [
+          "Q124714",
+          "Q1435994"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": {
+      "title": "File:Mission Saharienne. 35, Aïn-Taïba, extraction d'un chameau tombé à l'eau, 1er 9bre (novembre) 1898 - (mission) Foureau ; (photogr.) Foureau ; (photogr. reprod. par) Molteni (pour la conférence donnée par)... - btv1b53228652c.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mission_Saharienne._35,_A%C3%AFn-Ta%C3%AFba,_extraction_d%27un_chameau_tomb%C3%A9_%C3%A0_l%27eau,_1er_9bre_(novembre)_1898_-_(mission)_Foureau_;_(photogr.)_Foureau_;_(photogr._reprod._par)_Molteni_(pour_la_conf%C3%A9rence_donn%C3%A9e_par)..._-_btv1b53228652c.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Mission_Saharienne._35%2C_A%C3%AFn-Ta%C3%AFba%2C_extraction_d%27un_chameau_tomb%C3%A9_%C3%A0_l%27eau%2C_1er_9bre_%28novembre%29_1898_-_%28mission%29_Foureau_%3B_%28photogr.%29_Foureau_%3B_%28photogr._reprod._par%29_Molteni_%28pour_la_conf%C3%A9rence_donn%C3%A9e_par%29..._-_btv1b53228652c.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Foureau, Fernand (1850-1914). Auteur de la conférence. Photographe de l'oeuvre reproduite. Chef de la mission Molteni. Photographe",
+      "license": "Public domain",
+      "license_url": null,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Mission_Saharienne._35%2C_A%C3%AFn-Ta%C3%AFba%2C_extraction_d%27un_chameau_tomb%C3%A9_%C3%A0_l%27eau%2C_1er_9bre_%28novembre%29_1898_-_%28mission%29_Foureau_%3B_%28photogr.%29_Foureau_%3B_%28photogr._reprod._par%29_Molteni_%28pour_la_conf%C3%A9rence_donn%C3%A9e_par%29..._-_btv1b53228652c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "match": "wikidata_P18",
+      "sha256": "366fd33169ca495f0a7adb6af5f836b8b9d6badbda74b17d7e7f6126e5a06912",
+      "width": 960,
+      "height": 681,
+      "path": "images/Q23786886.jpg"
+    },
+    "image_path": "images/Q23786886.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Mission_Saharienne._35%2C_A%C3%AFn-Ta%C3%AFba%2C_extraction_d%27un_chameau_tomb%C3%A9_%C3%A0_l%27eau%2C_1er_9bre_%28novembre%29_1898_-_%28mission%29_Foureau_%3B_%28photogr.%29_Foureau_%3B_%28photogr._reprod._par%29_Molteni_%28pour_la_conf%C3%A9rence_donn%C3%A9e_par%29..._-_btv1b53228652c.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5422702021",
+    "name": "Erg Melalla",
+    "names": {
+      "ar": "عرق ملالة",
+      "fr": "Erg Melalla",
+      "en": null
+    },
+    "aliases": [
+      "عرق ملالة"
+    ],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Ouargla",
+    "commune_ar": "ورقلة",
+    "latitude": 32.0770762,
+    "longitude": 5.1492764,
+    "coordinate_source": "https://www.openstreetmap.org/node/5422702021",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 4601326,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "Erg Melalla — sand dunes in Ouargla, Algeria.",
+      "fr": "Erg Melalla — dunes de sable à Ouargla, Algérie.",
+      "ar": "عرق ملالة — كثبان رملية في ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5422702021",
+        "url": "https://www.openstreetmap.org/node/5422702021",
+        "name": "عرق ملالة",
+        "lon": 5.1492764,
+        "lat": 32.0770762,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q307143",
+    "name": "Grand Erg oriental",
+    "names": {
+      "ar": "العرق الشرقي الكبير",
+      "fr": "Grand Erg oriental",
+      "en": "Grand Erg Oriental"
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Hassi Messaoud",
+    "commune_ar": "حاسي مسعود",
+    "latitude": 30.0,
+    "longitude": 6.0,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q307143",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 6542939,
+    "category": "dunes",
+    "category_labels": {
+      "en": "Sand dunes",
+      "fr": "Dunes de sable",
+      "ar": "كثبان رملية"
+    },
+    "description": {
+      "en": "erg in Algeria and Tunisia",
+      "fr": "erg en Algérie et Tunisie",
+      "ar": "عرق في الجزائر وتونس"
+    },
+    "description_basis": {
+      "ar": "wikidata",
+      "fr": "wikidata",
+      "en": "wikidata"
+    },
+    "article_languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "wikidata_id": "Q307143",
+    "wikipedia": {
+      "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%B1%D9%82_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1",
+      "en": "https://en.wikipedia.org/wiki/Grand_Erg_Oriental",
+      "fr": "https://fr.wikipedia.org/wiki/Grand_Erg_oriental"
+    },
+    "unesco_id": null,
+    "audience_inferred": [
+      "desert"
+    ],
+    "coordinate_role": "area_reference",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q307143",
+        "url": "https://www.wikidata.org/wiki/Q307143",
+        "name": "Grand Erg oriental",
+        "lon": 6.0,
+        "lat": 30.0,
+        "types": [
+          "Q319120"
+        ],
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "highlands_and_desert",
+      "same_category_count": 0,
+      "other_family_count": 9,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n8332237136",
+    "name": "Fort Inifel",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Hassi Messaoud",
+    "commune_ar": "حاسي مسعود",
+    "latitude": 29.8061049,
+    "longitude": 3.7528932,
+    "coordinate_source": "https://www.openstreetmap.org/node/8332237136",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 6542939,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort Inifel — fortification in Hassi Messaoud, Ouargla, Algeria.",
+      "fr": "Fort Inifel — fortification à Hassi Messaoud, Ouargla, Algérie.",
+      "ar": "Fort Inifel — حصن في حاسي مسعود، ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "fort"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n8332237136",
+        "url": "https://www.openstreetmap.org/node/8332237136",
+        "name": "Fort Inifel",
+        "lon": 3.7528932,
+        "lat": 29.8061049,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-r7292598",
+    "name": "Fort Lallemand",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Hassi Messaoud",
+    "commune_ar": "حاسي مسعود",
+    "latitude": 31.2918381,
+    "longitude": 6.3257245,
+    "coordinate_source": "https://www.openstreetmap.org/relation/7292598",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 6542939,
+    "category": "fort",
+    "category_labels": {
+      "en": "Fortification",
+      "fr": "Fortification",
+      "ar": "حصن"
+    },
+    "description": {
+      "en": "Fort Lallemand — fortification in Hassi Messaoud, Ouargla, Algeria.",
+      "fr": "Fort Lallemand — fortification à Hassi Messaoud, Ouargla, Algérie.",
+      "ar": "Fort Lallemand — حصن في حاسي مسعود، ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 60,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "castle"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-r7292598",
+        "url": "https://www.openstreetmap.org/relation/7292598",
+        "name": "Fort Lallemand",
+        "lon": 6.3257245,
+        "lat": 31.2918381,
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2491089",
+        "url": "https://www.geonames.org/2491089",
+        "name": "Fort Lallemand",
+        "lon": 6.32255,
+        "lat": 31.2899,
+        "code": "FT",
+        "distance_m": 371
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 2,
+      "other_family_count": 55,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n5413026959",
+    "name": "Berliet T100",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Hassi Messaoud",
+    "commune_ar": "حاسي مسعود",
+    "latitude": 31.7136783,
+    "longitude": 6.0574992,
+    "coordinate_source": "https://www.openstreetmap.org/node/5413026959",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 6542939,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "Berliet T100 — historic landmark in Hassi Messaoud, Ouargla, Algeria.",
+      "fr": "Berliet T100 — monument historique à Hassi Messaoud, Ouargla, Algérie.",
+      "ar": "Berliet T100 — معلم تاريخي في حاسي مسعود، ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "historic": "memorial",
+      "wikipedia": "fr:Berliet T100"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n5413026959",
+        "url": "https://www.openstreetmap.org/node/5413026959",
+        "name": "Berliet T100",
+        "lon": 6.0574992,
+        "lat": 31.7136783,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 18,
+      "other_family_count": 39,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23816639",
+    "name": "Monument du Colonel Leboeuf",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Monument du Colonel Leboeuf"
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "El Borma",
+    "commune_ar": "البرمة",
+    "latitude": 31.4666667,
+    "longitude": 8.9833333,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23816639",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 6542938,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "monument in Ouargla Province, Algeria",
+      "fr": "Monument du Colonel Leboeuf — monument historique à El Borma, Ouargla, Algérie.",
+      "ar": "Monument du Colonel Leboeuf — معلم تاريخي في البرمة، ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23816639",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23816639",
+        "url": "https://www.wikidata.org/wiki/Q23816639",
+        "name": "Monument du Colonel Leboeuf",
+        "lon": 8.9833333,
+        "lat": 31.4666667,
+        "types": [
+          "Q4989906"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2501156",
+        "url": "https://www.geonames.org/2501156",
+        "name": "Monument du Colonel Leboeuf",
+        "lon": 8.98333,
+        "lat": 31.46667,
+        "code": "MNMT",
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 18,
+      "other_family_count": 39,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "Q23805155",
+    "name": "Monument du Lieutenant Châtenay",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Monument du Lieutenant Châtenay"
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "El Borma",
+    "commune_ar": "البرمة",
+    "latitude": 31.4988889,
+    "longitude": 8.7744444,
+    "coordinate_source": "https://www.wikidata.org/wiki/Q23805155",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 6542938,
+    "category": "monument",
+    "category_labels": {
+      "en": "Historic landmark",
+      "fr": "Monument historique",
+      "ar": "معلم تاريخي"
+    },
+    "description": {
+      "en": "monument in Ouargla Province, Algeria",
+      "fr": "Monument du Lieutenant Châtenay — monument historique à El Borma, Ouargla, Algérie.",
+      "ar": "Monument du Lieutenant Châtenay — معلم تاريخي في البرمة، ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "wikidata"
+    },
+    "article_languages": [],
+    "wikidata_id": "Q23805155",
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "history"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 30,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikidata",
+        "id": "Q23805155",
+        "url": "https://www.wikidata.org/wiki/Q23805155",
+        "name": "Monument du Lieutenant Châtenay",
+        "lon": 8.7744444,
+        "lat": 31.4988889,
+        "types": [
+          "Q4989906"
+        ],
+        "distance_m": 0
+      },
+      {
+        "provider": "geonames",
+        "id": "gn-2490811",
+        "url": "https://www.geonames.org/2490811",
+        "name": "Monument du Lieutenant Châtenay",
+        "lon": 8.77445,
+        "lat": 31.49901,
+        "code": "MNMT",
+        "distance_m": 13
+      }
+    ],
+    "rating_10": 9.0,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 18,
+      "other_family_count": 39,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w376944534",
+    "name": "Musée El Moudjahid",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Ouargla",
+    "commune_ar": "ورقلة",
+    "latitude": 31.9591913,
+    "longitude": 5.3300166,
+    "coordinate_source": "https://www.openstreetmap.org/way/376944534",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 4601326,
+    "category": "museum",
+    "category_labels": {
+      "en": "Museum",
+      "fr": "Musée",
+      "ar": "متحف"
+    },
+    "description": {
+      "en": "Musée El Moudjahid — museum in Ouargla, Algeria.",
+      "fr": "Musée El Moudjahid — musée à Ouargla, Algérie.",
+      "ar": "Musée El Moudjahid — متحف في ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "culture",
+      "families"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 90,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "museum"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w376944534",
+        "url": "https://www.openstreetmap.org/way/376944534",
+        "name": "Musée El Moudjahid",
+        "lon": 5.3300166,
+        "lat": 31.9591913,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.8,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "culture",
+      "same_category_count": 16,
+      "other_family_count": 5,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-0a587e2901366be9",
+    "name": "Lalla A'azza Mosque",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Lalla A'azza Mosque"
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Ouargla",
+    "commune_ar": "ورقلة",
+    "latitude": 31.9664,
+    "longitude": 5.3266,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Ouargla",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 4601326,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Lalla A'azza Mosque — religious heritage in Ouargla, Algeria.",
+      "fr": "Lalla A'azza Mosque — patrimoine religieux à Ouargla, Algérie.",
+      "ar": "Lalla A'azza Mosque — معلم ديني في ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-0a587e2901366be9",
+        "url": "https://en.wikivoyage.org/wiki/Ouargla",
+        "name": "Lalla A'azza Mosque",
+        "lon": 5.3266,
+        "lat": 31.9664,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "wv-7f4515f9ec061859",
+    "name": "Ouargla church",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": "Ouargla church"
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Ouargla",
+    "commune_ar": "ورقلة",
+    "latitude": 31.9609,
+    "longitude": 5.325,
+    "coordinate_source": "https://en.wikivoyage.org/wiki/Ouargla",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 4601326,
+    "category": "religious",
+    "category_labels": {
+      "en": "Religious heritage",
+      "fr": "Patrimoine religieux",
+      "ar": "معلم ديني"
+    },
+    "description": {
+      "en": "Ouargla church — religious heritage in Ouargla, Algeria.",
+      "fr": "Ouargla church — patrimoine religieux à Ouargla, Algérie.",
+      "ar": "Ouargla church — معلم ديني في ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "heritage"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": null,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {},
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "wikivoyage",
+        "id": "wv-7f4515f9ec061859",
+        "url": "https://en.wikivoyage.org/wiki/Ouargla",
+        "name": "Ouargla church",
+        "lon": 5.325,
+        "lat": 31.9609,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 9.1,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "heritage",
+      "same_category_count": 22,
+      "other_family_count": 35,
+      "baseline_count": 131,
+      "confidence": "moderate",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w303966093",
+    "name": "Parc d'attraction de Ouargla",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Ouargla",
+    "commune_ar": "ورقلة",
+    "latitude": 31.9481496,
+    "longitude": 5.2807993,
+    "coordinate_source": "https://www.openstreetmap.org/way/303966093",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 4601326,
+    "category": "theme_park",
+    "category_labels": {
+      "en": "Amusement park",
+      "fr": "Parc de loisirs",
+      "ar": "حديقة ترفيهية"
+    },
+    "description": {
+      "en": "Parc d'attraction de Ouargla — amusement park in Ouargla, Algeria.",
+      "fr": "Parc d'attraction de Ouargla — parc de loisirs à Ouargla, Algérie.",
+      "ar": "Parc d'attraction de Ouargla — حديقة ترفيهية في ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "leisure",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 180,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "theme_park"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w303966093",
+        "url": "https://www.openstreetmap.org/way/303966093",
+        "name": "Parc d'attraction de Ouargla",
+        "lon": 5.2807993,
+        "lat": 31.9481496,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-n9291024417",
+    "name": "Parc d'attractions El Bekrat",
+    "names": {
+      "ar": "حديقة التسلية البكرات",
+      "fr": "Parc d'attractions El Bekrat",
+      "en": "bakrat park"
+    },
+    "aliases": [
+      "حديقة التسلية البكرات"
+    ],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Hassi Ben Abdellah",
+    "commune_ar": "حاسي بن عبد ﷲ",
+    "latitude": 31.9317586,
+    "longitude": 5.475026,
+    "coordinate_source": "https://www.openstreetmap.org/node/9291024417",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 5129428,
+    "category": "theme_park",
+    "category_labels": {
+      "en": "Amusement park",
+      "fr": "Parc de loisirs",
+      "ar": "حديقة ترفيهية"
+    },
+    "description": {
+      "en": "bakrat park — amusement park in Hassi Ben Abdellah, Ouargla, Algeria.",
+      "fr": "Parc d'attractions El Bekrat — parc de loisirs à Hassi Ben Abdellah, Ouargla, Algérie.",
+      "ar": "حديقة التسلية البكرات — حديقة ترفيهية في حاسي بن عبد ﷲ، ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "leisure",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 180,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": "Mo-Su 11:00-21:30",
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "attraction"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-n9291024417",
+        "url": "https://www.openstreetmap.org/node/9291024417",
+        "name": "حديقة التسلية البكرات",
+        "lon": 5.475026,
+        "lat": 31.9317586,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  },
+  {
+    "id": "osm-w276970188",
+    "name": "Pépinière et Zoo",
+    "names": {
+      "ar": null,
+      "fr": null,
+      "en": null
+    },
+    "aliases": [],
+    "wilaya_code": "30",
+    "wilaya": "Ouargla",
+    "wilaya_ar": "ورقلة",
+    "legacy_wilaya_code": "30",
+    "commune": "Hassi Messaoud",
+    "commune_ar": "حاسي مسعود",
+    "latitude": 31.7351032,
+    "longitude": 6.0535038,
+    "coordinate_source": "https://www.openstreetmap.org/way/276970188",
+    "wilaya_osm_relation": 1279811,
+    "commune_osm_relation": 6542939,
+    "category": "zoo",
+    "category_labels": {
+      "en": "Wildlife park or aquarium",
+      "fr": "Parc animalier ou aquarium",
+      "ar": "حديقة حيوانات أو أكواريوم"
+    },
+    "description": {
+      "en": "Pépinière et Zoo — wildlife park or aquarium in Hassi Messaoud, Ouargla, Algeria.",
+      "fr": "Pépinière et Zoo — parc animalier ou aquarium à Hassi Messaoud, Ouargla, Algérie.",
+      "ar": "Pépinière et Zoo — حديقة حيوانات أو أكواريوم في حاسي مسعود، ورقلة، الجزائر."
+    },
+    "description_basis": {
+      "ar": "category_location",
+      "fr": "category_location",
+      "en": "category_location"
+    },
+    "article_languages": [],
+    "wikidata_id": null,
+    "wikipedia": {},
+    "unesco_id": null,
+    "audience_inferred": [
+      "wildlife",
+      "families",
+      "children"
+    ],
+    "coordinate_role": "mapped_feature",
+    "estimated_visit_minutes": 120,
+    "access": null,
+    "wheelchair": null,
+    "opening_hours": null,
+    "fee": null,
+    "charge": null,
+    "difficulty": null,
+    "website": null,
+    "elevation_mapped": null,
+    "osm_tags": {
+      "tourism": "zoo"
+    },
+    "status": "candidate",
+    "review_reasons": [],
+    "sources": [
+      {
+        "provider": "osm",
+        "id": "osm-w276970188",
+        "url": "https://www.openstreetmap.org/way/276970188",
+        "name": "Pépinière et Zoo",
+        "lon": 6.0535038,
+        "lat": 31.7351032,
+        "distance_m": 0
+      }
+    ],
+    "rating_10": 8.6,
+    "rating_5": null,
+    "review_count": null,
+    "review_count_display": null,
+    "rating_provider": null,
+    "rating_source": null,
+    "rating_as_of": null,
+    "rating_retrieved": null,
+    "rating_distance_m": null,
+    "visitor_rating_10": null,
+    "rating_kind": "estimated",
+    "estimate_basis": {
+      "family": "leisure",
+      "same_category_count": 0,
+      "other_family_count": 12,
+      "baseline_count": 131,
+      "confidence": "low",
+      "method": "category_mean_shrunk_to_related_places_v1"
+    },
+    "adventure": null,
+    "image": null,
+    "image_path": null,
+    "image_url": null,
+    "drive_file_id": null,
+    "drive_url": null,
+    "selection_reason": null,
+    "effort_estimate": null,
+    "approach": null,
+    "circuit": null
+  }
+]
