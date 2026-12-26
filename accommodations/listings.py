@@ -7,7 +7,7 @@ from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
-from algeria_tourism.categories import norm
+from tourist_places.categories import norm
 
 from .collect import AF, soup
 from .common import RAW, save
@@ -73,6 +73,36 @@ def parsed_trip(url, file):
     star = s.select_one('[class*="hotelStarLevel"][aria-label]')
     stars = star.get("aria-label", "") if star else ""
     score, count = rating(item)
+    price = re.fullmatch(r"From US\$([\d,]+(?:\.\d+)?)", item.get("priceRange") or "")
+    features = set()
+    # Read the amenities block only. Free text and nearby businesses are excluded.
+    allowed = {
+        "private parking",
+        "public parking",
+        "parking",
+        "indoor swimming pool",
+        "outdoor swimming pool",
+        "children's pool",
+        "children's playground",
+        "kids' club",
+        "family rooms",
+        "cribs",
+        "gym",
+        "fitness room",
+        "laundry service",
+        "24-hour front desk",
+        "elevator",
+        "luggage storage",
+        "wi-fi in public areas",
+        "wheelchair accessible",
+        "air conditioning",
+        "rooms for disabled guests",
+        "accessible rooms available",
+    }
+    for element in s.select('[class*="components_itemDescTag"],[class*="hotelFacilityNew_"]'):
+        label = element.get_text(" ", strip=True).lower()
+        if label in allowed:
+            features.add(label)
     stay = re.search(
         r"Check-in time at .{1,140}? starts at (\d{1,2}:\d\d), and check-out time is by (\d{1,2}:\d\d)",
         text,
@@ -87,6 +117,8 @@ def parsed_trip(url, file):
         "longitude": float(coord[2]),
         "address": item["address"].get("streetAddress"),
         "score": score,
+        "listed_amenities": sorted(features),
+        "starting_price_usd": float(price[1].replace(",", "")) if price else None,
         "reviews": count,
         "listed_stars": int(stars) if stars in ("1", "2", "3", "4", "5") else None,
         "children": children,
@@ -107,6 +139,7 @@ def trip():
         previous = cache.get(url, [None, {}])[1]
         if (
             url not in cache
+            or ("error" not in previous and "listed_amenities" not in previous)
             or cache[url][0] != mtime
             or (
                 previous.get("children") == "age_restriction"

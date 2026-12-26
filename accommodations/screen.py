@@ -5,7 +5,7 @@ import math
 import re
 from difflib import SequenceMatcher
 
-from algeria_tourism.categories import norm
+from tourist_places.categories import norm
 
 from .collect import HTT
 from .common import RAW, ROOT, save
@@ -254,7 +254,6 @@ def osm_leads(geo, review):
                     "air_conditioning",
                     "smoking",
                     "parking",
-                    "restaurant",
                 )
                 if k in t
             },

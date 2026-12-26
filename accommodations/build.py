@@ -7,8 +7,8 @@ import sqlite3
 from collections import Counter
 from statistics import mean
 
-from algeria_tourism.build import write_csv
-from algeria_tourism.catalog import NEW
+from tourist_places.build import write_csv
+from tourist_places.catalog import NEW
 
 from .common import OUT, RAW, REPORT, geography, save
 from .merge import screened
@@ -90,6 +90,22 @@ def render(group, evidence, geo, stamp, pictures):
     local_img = picture["path"] if picture else None
     image_url = picture["url"] if picture else field("image_url")
     detail = bool(pin.get("latitude"))
+    listing = next((x for x in group if x["provider"] == "trip"), {})
+    facilities = listing.get("listed_amenities") or []
+    facts = []
+    if facilities:
+        facts.append("The listing mentions " + ", ".join(facilities) + ".")
+    if policy == "all_ages":
+        facts.append("The listed child policy welcomes children of all ages.")
+    elif policy == "age_restriction" and first.get("minimum_child_age"):
+        facts.append(f"The listed minimum age for children is {first['minimum_child_age']}.")
+    if field("check_in") and field("check_out"):
+        facts.append(
+            f"Check-in starts at {field('check_in')} and checkout is by {field('check_out')}."
+        )
+    if field("beds"):
+        facts.append(f"The reported capacity is {field('beds')} beds.")
+    summary = " ".join([f"{title} — {en_type.lower()} in {where}, Algeria.", *facts])
     return {
         "id": first["id"],
         "name": title,
@@ -97,11 +113,13 @@ def render(group, evidence, geo, stamp, pictures):
         "category": kind,
         "category_labels": {"en": en_type, "fr": fr_type, "ar": ar_type},
         "description": {
-            "en": f"{title} — {en_type.lower()} in {where}, Algeria.",
+            "en": summary,
             "fr": f"{title} — {fr_type.lower()} à {where}, Algérie.",
             "ar": f"{labels['ar'] or title} — {ar_type} في {arabic}، الجزائر.",
         },
-        "description_basis": "category_location",
+        "description_basis": "category_location_with_listing_facts_en"
+        if facts
+        else "category_location",
         "wilaya_code": code,
         "legacy_wilaya_code": NEW.get(code, code),
         "wilaya": fr,
@@ -118,6 +136,9 @@ def render(group, evidence, geo, stamp, pictures):
         "rooms": field("rooms"),
         "beds": field("beds"),
         "mapped_amenities": field("amenities") or {},
+        "listed_amenities": facilities,
+        "starting_price_usd": listing.get("starting_price_usd"),
+        "listing_snapshot_date": listing.get("date"),
         "minimum_child_age": first.get("minimum_child_age")
         if policy == "age_restriction"
         else None,
@@ -257,6 +278,10 @@ def export(rows, geo):
         "beds",
         "rooms",
         "mapped_amenities",
+        "listed_amenities",
+        "starting_price_usd",
+        "listing_snapshot_date",
+        "description_basis",
         "coordinate_source",
         "provider_count",
         "image_url",

@@ -1,4 +1,4 @@
-"""Offline integration checks. Run after python -m algeria_tourism."""
+"""Offline integration checks. Run after python -m tourist_places."""
 import csv
 import hashlib
 from PIL import Image
@@ -7,10 +7,10 @@ import sqlite3
 import unittest
 from collections import Counter
 
-from algeria_tourism.catalog import LANGS, read, Geography, match_groups, item, evaluate
-from algeria_tourism.categories import CATEGORIES, exclusion, norm
-from algeria_tourism.discovery import predict
-from algeria_tourism.paths import DATA, OUT, REPORT
+from tourist_places.catalog import LANGS, read, Geography, match_groups, item, evaluate
+from tourist_places.categories import CATEGORIES, exclusion, norm
+from tourist_places.discovery import predict
+from tourist_places.paths import DATA, OUT, REPORT
 
 class CatalogueTests(unittest.TestCase):
     @classmethod
@@ -133,7 +133,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(dict(db.execute('select id,rating_10 from places')),{k:x['rating_10'] for k,x in self.byid.items()})
         self.assertEqual(json.loads((OUT/'corroborated.json').read_bytes()),[r for r in self.rows if r['status']=='corroborated'])
         by_wilaya=[]
-        for file in sorted((DATA/'by_wilaya').glob('*.json')):
+        for file in sorted((OUT/'by_wilaya').glob('*.json')):
             group=json.loads(file.read_bytes())
             self.assertTrue(all(x['wilaya_code']==file.stem for x in group))
             by_wilaya.extend(group)

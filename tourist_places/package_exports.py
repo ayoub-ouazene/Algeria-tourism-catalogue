@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile
 
-from .paths import DATA, OUT, REPORT, ROOT
+from .paths import OUT, REPORT, ROOT
 
 
 def archive(filename, files, base):
@@ -37,11 +37,11 @@ def package():
     files.extend(OUT / name for name in (
         "algeria_tourism.json", "algeria_tourism.csv", "algeria_tourism.sqlite",
         "algeria_tourism.geojson", "adventures.json", "highlights.json",
-        "corroborated.json", "rated_places.csv", "wikipedia_excerpts.json"))
+        "corroborated.json", "coverage.csv", "rated_places.csv", "wikipedia_excerpts.json"))
     files.extend(REPORT / name for name in (
-        "coverage.csv", "summary.json", "tourism_office.csv", "rating_mismatches.json",
+        "summary.json", "tourism_office.csv", "rating_mismatches.json",
         "rating_model.json", "missing_photos.csv"))
-    files.extend(DATA / "by_wilaya" / f"{i:02}.json" for i in range(1,70))
+    files.extend(OUT / "by_wilaya" / f"{i:02}.json" for i in range(1,70))
     archive("algeria_tourism.zip", files + media, ROOT)
 
 

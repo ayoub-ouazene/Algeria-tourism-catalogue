@@ -13,6 +13,7 @@ from .categories import CATEGORIES, norm
 from .discovery import adventures, enrich_records
 from .enrich import connect_office, rating_sources, RATING_FIELDS
 from .paths import DATA, OUT, RAW, REPORT
+from .visit import add_visit_details
 
 CREDIT='© OpenStreetMap contributors (ODbL 1.0), GeoNames (CC BY 4.0), Wikidata (CC0), Wikivoyage contributors. See docs/SOURCES.md.'
 def save(path,value):
@@ -85,6 +86,7 @@ def render(group,geo,articles):
         access=tags.get('access'),wheelchair=tags.get('wheelchair'),opening_hours=tags.get('opening_hours'),
         fee=tags.get('fee'),charge=tags.get('charge'),difficulty=tags.get('sac_scale'),
         website=tags.get('website') or tags.get('contact:website'),elevation_mapped=tags.get('ele'),
+        mapped_details={k:tags[k] for k in ('operator','religion','castle_type','ruins','archaeological_site','surface','memorial','sport','designation','protect_class','garden:type','man_made','geological') if k in tags},
         osm_tags={k:tags[k] for k in ('tourism','natural','historic','heritage','leisure','boundary','water','waterway','wikidata','wikipedia','description') if k in tags},
         status=status,review_reasons=flags,sources=src)
 
@@ -100,6 +102,7 @@ def export(rows,articles):
     extras=['rating_kind','visitor_rating_10','image_path','image_url','drive_file_id','drive_url','selection_reason','effort_estimate','approach','circuit']
     flat[flat.index('rating_10')+1:flat.index('rating_10')+1]=extras[:2]
     flat.extend(['coordinate_role',*extras[2:],'estimate_basis','adventure'])
+    flat.extend(['mapped_details','elevation_mapped','activities_inferred','visit_note','suggested_months','visit_note_source'])
     columns=flat+['name_'+k for k in LANGS]+['description_'+k for k in LANGS]+['description_basis','source_urls']
     write_csv(OUT/(title+'.csv'),columns,([r[k] for k in flat]+list(r['names'].values())+[r['description'][k] for k in LANGS]+[r['description_basis'],[s['url'] for s in r['sources']]] for r in rows))
     save(OUT/(title+'.geojson'),dict(type='FeatureCollection',attribution=CREDIT,features=[
@@ -181,6 +184,7 @@ def build():
     metrics=enrich_records(rows,photos)
     save(REPORT/'rating_model.json',metrics)
     for r in rows:
+        add_visit_details(r)
         for k in ('effort_estimate','approach','circuit'):r[k]=(r['adventure'] or {}).get(k)
     write_csv(REPORT/'missing_photos.csv',['id','name','wilaya','category'],([r[k] for k in ['id','name','wilaya','category']] for r in rows if not r['image']))
     assert len(records)==len({r['id'] for r in records})
@@ -196,12 +200,12 @@ def build():
     coverage=[]
     for code,(fr,ar,rid) in sorted(geo.wilayas.items()):
         local=[r for r in rows if r['wilaya_code']==code]
-        save(DATA/'by_wilaya'/(code+'.json'),local)
+        save(OUT/'by_wilaya'/(code+'.json'),local)
         count=Counter(r['status'] for r in records if r['wilaya_code']==code)
         coverage.append([code,fr,ar,len(local),count['corroborated'],count['candidate'],count['review'],sum(bool(r['article_languages']) for r in local),len({r['category'] for r in local}),rid])
         coverage[-1].extend([sum(r['rating_kind']=='observed' for r in local),sum(r['rating_kind']=='estimated' for r in local),
             sum(bool(r['image']) for r in local),sum(bool(r['selection_reason']) for r in local),sum(bool(r['adventure']) for r in local)])
-    write_csv(REPORT/'coverage.csv',['code','wilaya','wilaya_ar','catalogue','corroborated','candidate','review','with_articles','categories','osm_relation','visitor_rated','estimated','photos','highlights','adventures'],coverage)
+    write_csv(OUT/'coverage.csv',['wilaya_code','wilaya','wilaya_ar','catalogue','corroborated','candidate','review','with_articles','categories','osm_relation','visitor_rated','estimated','photos','highlights','adventures'],coverage)
     summary=dict(osm_timestamp=raw['timestamp'],generated=datetime.now(timezone.utc).isoformat(),credit=CREDIT,
         exported=len(rows),wilayas=sum(bool(x[3]) for x in coverage),wilayas_corroborated=sum(bool(x[4]) for x in coverage),
         status=Counter(r['status'] for r in records),excluded=Counter(x[-1] for x in rejected),
@@ -215,7 +219,7 @@ def build():
     print(json.dumps(summary,indent=2))
 
 def main():
-    parser=argparse.ArgumentParser(prog='python -m algeria_tourism', description=__doc__)
+    parser=argparse.ArgumentParser(prog='python -m tourist_places', description=__doc__)
     parser.add_argument('--refresh',action='store_true',help='Archive cached downloads and fetch new snapshots')
     parser.add_argument('--skip-articles',action='store_true',help='Skip retrieving Wikipedia introductions')
     opts=parser.parse_args()

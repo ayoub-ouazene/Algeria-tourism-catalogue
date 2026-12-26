@@ -10,22 +10,6 @@ __pycache__/
 .coverage
 htmlcov/
 
-# Downloaded source pages, feedback, local snapshots and review queues
-/data/raw/
-/data/snapshot-*/
-/data/needs_review/
-/data/rejected/
-
-# Generated copies, loose photos and diagnostics
-/data/by_wilaya/
-/reports/
-/exports/*
-!/exports/algeria_tourism.json
-!/exports/algeria_tourism.csv
-!/exports/algeria_photos.zip
-!/exports/images.json
-!/exports/wikipedia_excerpts.json
-
 # Local settings, secrets and temporary files
 .env
 .env.*

@@ -1,0 +1,15 @@
+# Downloaded source pages, feedback, local snapshots and review queues
+/data/raw/
+/data/snapshot-*/
+/data/needs_review/
+/data/rejected/
+
+# Generated copies, loose photos and diagnostics
+/reports/
+/exports/*
+!/exports/algeria_tourism.json
+!/exports/algeria_tourism.csv
+!/exports/algeria_photos.zip
+!/exports/images.json
+!/exports/wikipedia_excerpts.json
+!/exports/coverage.csv

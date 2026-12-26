@@ -4,6 +4,8 @@ The 26 December 2026 snapshot contains **679 lodging records in 68 wilayas**. It
 
 ## Where to start
 
+The English summaries use published details where available, including capacity, check-in times, facilities and child policies. In this snapshot 181 properties have `listed_amenities` and 166 have a `starting_price_usd` from Trip.com. Check `listing_snapshot_date` and `booking_url` for context. The starting price is a dated reference and can change with dates, occupancy, room type or taxes. Check availability and extra charges with the property. The separate `mapped_amenities` field preserves map tags. Missing values indicate unknown information.
+
 Use [coverage by wilaya](exports/coverage.csv) to find records. Codes are two-character strings from `01` to `69`. Keep the leading zero when importing the [national CSV](exports/algeria_accommodations.csv). The [national JSON](exports/algeria_accommodations.json) contains the complete records and links to their sources.
 
 | View in exports/ | Contents | How to select from the national JSON |
@@ -60,4 +62,4 @@ python -m unittest accommodations.tests.test_stays -v
 python -m accommodations.package
 ```
 
-The first run reuses national OSM inputs in the repository's `data/raw/` or downloads them if absent. The lodging scraper keeps its own pages and extracted facts in `accommodations/data/raw/`. The photo collector reuses the shared Commons metadata cache. Running the builder after the photo step embeds credit links and local paths. The packager verifies both ZIPs. To rebuild from an existing cache run `python -m accommodations`. To resume downloads and reparse the directories run `python -m accommodations --collect`. Cached pages are reused. For a fresh snapshot archive the lodging cache first and recheck the manual ID links against the new sources.
+The first run reuses national OSM inputs in the repository's `tourist_places/data/raw/` or downloads them if absent. The lodging scraper keeps its own pages and extracted facts in `accommodations/data/raw/`. The photo collector reuses the shared Commons metadata cache. Running the builder after the photo step embeds credit links and local paths. The packager verifies both ZIPs. To rebuild from an existing cache run `python -m accommodations`. To resume downloads and reparse the directories run `python -m accommodations --collect`. Cached pages are reused. For a fresh snapshot archive the lodging cache first and recheck the manual ID links against the new sources.

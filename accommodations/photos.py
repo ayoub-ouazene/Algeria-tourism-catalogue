@@ -2,7 +2,7 @@
 
 import json
 
-from algeria_tourism import photos as commons
+from tourist_places import photos as commons
 
 from .common import OUT, REPORT, ROOT, save
 

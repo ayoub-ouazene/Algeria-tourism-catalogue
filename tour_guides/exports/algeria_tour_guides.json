@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "hq-dz25435",
+    "name": "Ben Lakhdar",
+    "wilaya_codes": [
+      "01",
+      "08",
+      "11",
+      "14",
+      "16",
+      "19",
+      "23",
+      "25",
+      "30",
+      "31",
+      "37",
+      "42",
+      "47",
+      "56"
+    ],
+    "wilayas": [
+      "Adrar",
+      "Béchar",
+      "Tamanrasset",
+      "Tiaret",
+      "Alger",
+      "Sétif",
+      "Annaba",
+      "Constantine",
+      "Ouargla",
+      "Oran",
+      "Tindouf",
+      "Tipaza",
+      "Ghardaïa",
+      "Djanet"
+    ],
+    "service_areas": [
+      "Djanet",
+      "Adrar",
+      "Algiers",
+      "Annaba",
+      "Bechar",
+      "Constantine",
+      "Ghardaia",
+      "Oran",
+      "Ouargla",
+      "Setif",
+      "Taghit",
+      "Tamanrasset",
+      "Tiaret",
+      "Tindouf",
+      "Tipaza"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz25435/BenLakhdar"
+  },
+  {
+    "id": "hq-dz35638",
+    "name": "BRAHIM Hadji",
+    "wilaya_codes": [
+      "01",
+      "03",
+      "08",
+      "47"
+    ],
+    "wilayas": [
+      "Adrar",
+      "Laghouat",
+      "Béchar",
+      "Ghardaïa"
+    ],
+    "service_areas": [
+      "Ghardaia",
+      "Adrar",
+      "Bechar",
+      "Laghouat"
+    ],
+    "languages": [
+      "Arabic",
+      "Catalan",
+      "English",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz35638/brahim-hadji"
+  },
+  {
+    "id": "hq-dz12718",
+    "name": "CHAROUKHba Inel",
+    "wilaya_codes": [
+      "01",
+      "23",
+      "24",
+      "25",
+      "41"
+    ],
+    "wilayas": [
+      "Adrar",
+      "Annaba",
+      "Guelma",
+      "Constantine",
+      "Souk Ahras"
+    ],
+    "service_areas": [
+      "Annaba",
+      "Adrar",
+      "Constantine",
+      "Guelma",
+      "Souk Ahras"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French",
+      "German"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz12718/charoukhba-inel"
+  },
+  {
+    "id": "hq-dz75007",
+    "name": "Khadidja Askratni",
+    "wilaya_codes": [
+      "05",
+      "06",
+      "07",
+      "13",
+      "16",
+      "19",
+      "23",
+      "25",
+      "31",
+      "42",
+      "47",
+      "56"
+    ],
+    "wilayas": [
+      "Batna",
+      "Béjaïa",
+      "Biskra",
+      "Tlemcen",
+      "Alger",
+      "Sétif",
+      "Annaba",
+      "Constantine",
+      "Oran",
+      "Tipaza",
+      "Ghardaïa",
+      "Djanet"
+    ],
+    "service_areas": [
+      "Constantine",
+      "Algiers",
+      "Annaba",
+      "Batna",
+      "Bejaia",
+      "Biskra",
+      "Djanet",
+      "Ghardaia",
+      "Oran",
+      "Setif",
+      "Tipaza",
+      "Tlemcen"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz75007/khadidja-askratni"
+  },
+  {
+    "id": "pg-6a050373535f05280f0ef8f4",
+    "name": "Linda Kassai",
+    "wilaya_codes": [
+      "05",
+      "25"
+    ],
+    "wilayas": [
+      "Batna",
+      "Constantine"
+    ],
+    "service_areas": [
+      "Constantine",
+      "Batna"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=6a050373535f05280f0ef8f4"
+  },
+  {
+    "id": "hq-dz76494",
+    "name": "Lotfi Bouguezine",
+    "wilaya_codes": [
+      "05",
+      "08",
+      "11",
+      "13",
+      "16",
+      "19",
+      "23",
+      "25",
+      "31",
+      "42",
+      "47",
+      "56"
+    ],
+    "wilayas": [
+      "Batna",
+      "Béchar",
+      "Tamanrasset",
+      "Tlemcen",
+      "Alger",
+      "Sétif",
+      "Annaba",
+      "Constantine",
+      "Oran",
+      "Tipaza",
+      "Ghardaïa",
+      "Djanet"
+    ],
+    "service_areas": [
+      "Algiers",
+      "Annaba",
+      "Batna",
+      "Constantine",
+      "Djanet",
+      "Ghardaia",
+      "Oran",
+      "Setif",
+      "Taghit",
+      "Tamanrasset",
+      "Tipaza",
+      "Tlemcen"
+    ],
+    "languages": [
+      "English"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz76494/lotfi-bouguezine"
+  },
+  {
+    "id": "pg-69d267a48f0ba4d952050e35",
+    "name": "Mounir Zeghouda",
+    "wilaya_codes": [
+      "05",
+      "07",
+      "08",
+      "13",
+      "16",
+      "23",
+      "25",
+      "31",
+      "42",
+      "47",
+      "49",
+      "56"
+    ],
+    "wilayas": [
+      "Batna",
+      "Biskra",
+      "Béchar",
+      "Tlemcen",
+      "Alger",
+      "Annaba",
+      "Constantine",
+      "Oran",
+      "Tipaza",
+      "Ghardaïa",
+      "Timimoun",
+      "Djanet"
+    ],
+    "service_areas": [
+      "Algiers",
+      "Batna",
+      "Djanet",
+      "Constantine",
+      "Biskra",
+      "Oran",
+      "Annaba",
+      "Tlemcen",
+      "Wilaya de Tipaza",
+      "Timimoun",
+      "Ghardaïa",
+      "Staouéli",
+      "Taghit"
+    ],
+    "languages": [
+      "Arabic",
+      "French",
+      "Spanish"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=69d267a48f0ba4d952050e35"
+  },
+  {
+    "id": "pg-5a83d9d549d86244268b4568",
+    "name": "Nehad Benz",
+    "wilaya_codes": [
+      "05",
+      "07",
+      "16",
+      "23",
+      "25",
+      "31",
+      "42",
+      "56"
+    ],
+    "wilayas": [
+      "Batna",
+      "Biskra",
+      "Alger",
+      "Annaba",
+      "Constantine",
+      "Oran",
+      "Tipaza",
+      "Djanet"
+    ],
+    "service_areas": [
+      "Algiers",
+      "Constantine",
+      "Wilaya de Tipaza",
+      "Biskra",
+      "Djanet",
+      "Annaba",
+      "Batna",
+      "Oran"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=5a83d9d549d86244268b4568"
+  },
+  {
+    "id": "pg-65538c983763bd4dd00228a2",
+    "name": "Nouha Menasri",
+    "wilaya_codes": [
+      "05",
+      "07",
+      "16",
+      "23",
+      "25",
+      "31",
+      "42",
+      "56"
+    ],
+    "wilayas": [
+      "Batna",
+      "Biskra",
+      "Alger",
+      "Annaba",
+      "Constantine",
+      "Oran",
+      "Tipaza",
+      "Djanet"
+    ],
+    "service_areas": [
+      "Algiers",
+      "Annaba",
+      "Batna",
+      "Biskra",
+      "Constantine",
+      "Oran",
+      "Djanet",
+      "Wilaya de Tipaza"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=65538c983763bd4dd00228a2"
+  },
+  {
+    "id": "pg-6a87003cf9f266e61d06f153",
+    "name": "Shahrazed Mana",
+    "wilaya_codes": [
+      "05",
+      "07",
+      "25"
+    ],
+    "wilayas": [
+      "Batna",
+      "Biskra",
+      "Constantine"
+    ],
+    "service_areas": [
+      "Constantine",
+      "Batna",
+      "Biskra"
+    ],
+    "languages": [
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=6a87003cf9f266e61d06f153"
+  },
+  {
+    "id": "hq-dz55056",
+    "name": "ABDELKARIM AHDJOUB",
+    "wilaya_codes": [
+      "06",
+      "08",
+      "13",
+      "16",
+      "31",
+      "48"
+    ],
+    "wilayas": [
+      "Béjaïa",
+      "Béchar",
+      "Tlemcen",
+      "Alger",
+      "Oran",
+      "Relizane"
+    ],
+    "service_areas": [
+      "Relizane",
+      "Algiers",
+      "Bechar",
+      "Bejaia",
+      "Oran",
+      "Tlemcen"
+    ],
+    "languages": [
+      "English",
+      "French",
+      "German"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz55056/abdelkarim-ahdjoub"
+  },
+  {
+    "id": "pg-6349d88ff3324333856461e2",
+    "name": "Frid Moncef",
+    "wilaya_codes": [
+      "07",
+      "13",
+      "16",
+      "23",
+      "25",
+      "31",
+      "42",
+      "56"
+    ],
+    "wilayas": [
+      "Biskra",
+      "Tlemcen",
+      "Alger",
+      "Annaba",
+      "Constantine",
+      "Oran",
+      "Tipaza",
+      "Djanet"
+    ],
+    "service_areas": [
+      "Algiers",
+      "Biskra",
+      "Constantine",
+      "Djanet",
+      "Oran",
+      "Wilaya de Tipaza",
+      "Annaba",
+      "Tlemcen"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French",
+      "German"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=6349d88ff3324333856461e2"
+  },
+  {
+    "id": "hq-dz94616",
+    "name": "Doudou Ilyas",
+    "wilaya_codes": [
+      "08",
+      "16",
+      "47"
+    ],
+    "wilayas": [
+      "Béchar",
+      "Alger",
+      "Ghardaïa"
+    ],
+    "service_areas": [
+      "Ghardaia",
+      "Algiers",
+      "Taghit"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French",
+      "German"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz94616/doudou-ilyas"
+  },
+  {
+    "id": "pg-64bac86a357b6f4274013d65",
+    "name": "Lakhdar Sebgag",
+    "wilaya_codes": [
+      "08",
+      "16",
+      "47",
+      "49",
+      "56"
+    ],
+    "wilayas": [
+      "Béchar",
+      "Alger",
+      "Ghardaïa",
+      "Timimoun",
+      "Djanet"
+    ],
+    "service_areas": [
+      "Djanet",
+      "Algiers",
+      "Taghit",
+      "Timimoun",
+      "Ghardaïa"
+    ],
+    "languages": [
+      "Arabic",
+      "Dutch",
+      "English",
+      "French",
+      "Italian"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=64bac86a357b6f4274013d65"
+  },
+  {
+    "id": "atg-taghit-safari",
+    "name": "Mohammed",
+    "wilaya_codes": [
+      "08"
+    ],
+    "wilayas": [
+      "Béchar"
+    ],
+    "service_areas": [
+      "Taghit"
+    ],
+    "languages": [],
+    "license_status": "unverified",
+    "provider": "Algeria Tourism Guide",
+    "source_url": "https://algeriatourismguide.com/en/places/taghit-safari/"
+  },
+  {
+    "id": "pg-65b10773174724e921017782",
+    "name": "Redouane Fellah",
+    "wilaya_codes": [
+      "13",
+      "31"
+    ],
+    "wilayas": [
+      "Tlemcen",
+      "Oran"
+    ],
+    "service_areas": [
+      "Oran",
+      "Tlemcen"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=65b10773174724e921017782"
+  },
+  {
+    "id": "pg-65c4e147ff73e6299401cfe4",
+    "name": "Tahraoui Fethi",
+    "wilaya_codes": [
+      "13",
+      "31"
+    ],
+    "wilayas": [
+      "Tlemcen",
+      "Oran"
+    ],
+    "service_areas": [
+      "Oran",
+      "Tlemcen"
+    ],
+    "languages": [
+      "English",
+      "French",
+      "Spanish"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=65c4e147ff73e6299401cfe4"
+  },
+  {
+    "id": "hq-dz47818",
+    "name": "Fatma khelifa",
+    "wilaya_codes": [
+      "15"
+    ],
+    "wilayas": [
+      "Tizi Ouzou"
+    ],
+    "service_areas": [
+      "Tizi Ouzou"
+    ],
+    "languages": [
+      "English"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz47818/fatma-khelifa"
+  },
+  {
+    "id": "pg-5d4531de49d86287568b456a",
+    "name": "Abdelbasset Rahmani",
+    "wilaya_codes": [
+      "16",
+      "25",
+      "56"
+    ],
+    "wilayas": [
+      "Alger",
+      "Constantine",
+      "Djanet"
+    ],
+    "service_areas": [
+      "Algiers",
+      "Djanet",
+      "Constantine"
+    ],
+    "languages": [
+      "German"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=5d4531de49d86287568b456a"
+  },
+  {
+    "id": "pg-6a56c7ae2fcd09d4d3047652",
+    "name": "Ayoub Bjm",
+    "wilaya_codes": [
+      "16"
+    ],
+    "wilayas": [
+      "Alger"
+    ],
+    "service_areas": [
+      "Algiers"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "German"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=6a56c7ae2fcd09d4d3047652"
+  },
+  {
+    "id": "pg-6afb2ecf201db8f28a07e2e3",
+    "name": "Cherifa Bouchehed",
+    "wilaya_codes": [
+      "16",
+      "23",
+      "25"
+    ],
+    "wilayas": [
+      "Alger",
+      "Annaba",
+      "Constantine"
+    ],
+    "service_areas": [
+      "Constantine",
+      "Algiers",
+      "Annaba"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=6afb2ecf201db8f28a07e2e3"
+  },
+  {
+    "id": "hq-dz58134",
+    "name": "Fayeq Alnatour",
+    "wilaya_codes": [
+      "16"
+    ],
+    "wilayas": [
+      "Alger"
+    ],
+    "service_areas": [
+      "Algiers"
+    ],
+    "languages": [
+      "English"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz58134/fayeq-alnatour"
+  },
+  {
+    "id": "pg-5b55b42249d8629d188b4568",
+    "name": "Lily G",
+    "wilaya_codes": [
+      "16"
+    ],
+    "wilayas": [
+      "Alger"
+    ],
+    "service_areas": [
+      "Algiers"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=5b55b42249d8629d188b4568"
+  },
+  {
+    "id": "pg-67bcd7c7b7d4ba91d30061fd",
+    "name": "Mohamed Zinai",
+    "wilaya_codes": [
+      "16",
+      "25"
+    ],
+    "wilayas": [
+      "Alger",
+      "Constantine"
+    ],
+    "service_areas": [
+      "Algiers",
+      "Constantine",
+      "Staouéli"
+    ],
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=67bcd7c7b7d4ba91d30061fd"
+  },
+  {
+    "id": "atg-mustapha-guide-casbah-algiers",
+    "name": "Mustapha",
+    "wilaya_codes": [
+      "16",
+      "42"
+    ],
+    "wilayas": [
+      "Alger",
+      "Tipaza"
+    ],
+    "service_areas": [
+      "Algiers",
+      "Tipasa"
+    ],
+    "languages": [],
+    "license_status": "unverified",
+    "provider": "Algeria Tourism Guide",
+    "source_url": "https://algeriatourismguide.com/en/places/mustapha-guide-casbah-algiers/"
+  },
+  {
+    "id": "hq-dz98553",
+    "name": "Rasha Hamidi",
+    "wilaya_codes": [
+      "16",
+      "42"
+    ],
+    "wilayas": [
+      "Alger",
+      "Tipaza"
+    ],
+    "service_areas": [
+      "Algiers",
+      "Tipaza"
+    ],
+    "languages": [
+      "English"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz98553/rasha-hamidi"
+  },
+  {
+    "id": "pg-5a78913849d862d46b8b456b",
+    "name": "Salim Sabour",
+    "wilaya_codes": [
+      "16"
+    ],
+    "wilayas": [
+      "Alger"
+    ],
+    "service_areas": [
+      "Algiers"
+    ],
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=5a78913849d862d46b8b456b"
+  },
+  {
+    "id": "tbl-664d21f596689af34334f146",
+    "name": "Wassim A.",
+    "wilaya_codes": [
+      "16"
+    ],
+    "wilayas": [
+      "Alger"
+    ],
+    "service_areas": [
+      "Algiers"
+    ],
+    "languages": [],
+    "license_status": "unverified",
+    "provider": "ToursByLocals",
+    "source_url": "https://www.toursbylocals.com/tour-guides/algeria/algiers/guide-profile/wassim-a-664d21f596689af34334f146"
+  },
+  {
+    "id": "pg-636c0fc3f3324365cf4dfcd5",
+    "name": "Паша Фодил",
+    "wilaya_codes": [
+      "16"
+    ],
+    "wilayas": [
+      "Alger"
+    ],
+    "service_areas": [
+      "Algiers"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French",
+      "Russian",
+      "Spanish"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=636c0fc3f3324365cf4dfcd5"
+  },
+  {
+    "id": "hq-dz38389",
+    "name": "Serradj abdennour",
+    "wilaya_codes": [
+      "23",
+      "25"
+    ],
+    "wilayas": [
+      "Annaba",
+      "Constantine"
+    ],
+    "service_areas": [
+      "Constantine",
+      "Annaba"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz38389/serradj-abdennour"
+  },
+  {
+    "id": "hq-dz95955",
+    "name": "Bengueddouar Bilal",
+    "wilaya_codes": [
+      "25"
+    ],
+    "wilayas": [
+      "Constantine"
+    ],
+    "service_areas": [
+      "Constantine"
+    ],
+    "languages": [
+      "English"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz95955/bengueddouar-bilal"
+  },
+  {
+    "id": "pg-6ac82991d1ef5758910a5732",
+    "name": "Romeissa Ferkhi",
+    "wilaya_codes": [
+      "25"
+    ],
+    "wilayas": [
+      "Constantine"
+    ],
+    "service_areas": [
+      "Constantine"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French",
+      "Spanish"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=6ac82991d1ef5758910a5732"
+  },
+  {
+    "id": "tbl-67c991139ea3de6e4830b5c1",
+    "name": "Ali B.",
+    "wilaya_codes": [
+      "31"
+    ],
+    "wilayas": [
+      "Oran"
+    ],
+    "service_areas": [
+      "Oran"
+    ],
+    "languages": [],
+    "license_status": "unverified",
+    "provider": "ToursByLocals",
+    "source_url": "https://www.toursbylocals.com/tour-guides/algeria/oran/guide-profile/ali-b-67c991139ea3de6e4830b5c1"
+  },
+  {
+    "id": "pg-672b43b5857853f706059d57",
+    "name": "Ali Bentahar",
+    "wilaya_codes": [
+      "31"
+    ],
+    "wilayas": [
+      "Oran"
+    ],
+    "service_areas": [
+      "Oran"
+    ],
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=672b43b5857853f706059d57"
+  },
+  {
+    "id": "pg-69b4cbbc9502c9ded7050788",
+    "name": "Fethi Benmokhtar",
+    "wilaya_codes": [
+      "31"
+    ],
+    "wilayas": [
+      "Oran"
+    ],
+    "service_areas": [
+      "Oran"
+    ],
+    "languages": [
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=69b4cbbc9502c9ded7050788"
+  },
+  {
+    "id": "atg-nassim-guide-oran",
+    "name": "Nassim",
+    "wilaya_codes": [
+      "31"
+    ],
+    "wilayas": [
+      "Oran"
+    ],
+    "service_areas": [
+      "Oran"
+    ],
+    "languages": [],
+    "license_status": "unverified",
+    "provider": "Algeria Tourism Guide",
+    "source_url": "https://algeriatourismguide.com/en/places/nassim-guide-oran/"
+  },
+  {
+    "id": "atg-maher-guide-tipaza",
+    "name": "Maher",
+    "wilaya_codes": [
+      "42"
+    ],
+    "wilayas": [
+      "Tipaza"
+    ],
+    "service_areas": [
+      "Tipaza"
+    ],
+    "languages": [],
+    "license_status": "unverified",
+    "provider": "Algeria Tourism Guide",
+    "source_url": "https://algeriatourismguide.com/en/places/maher-guide-tipaza/"
+  },
+  {
+    "id": "hq-dz63235",
+    "name": "Daoudi Youcef",
+    "wilaya_codes": [
+      "47"
+    ],
+    "wilayas": [
+      "Ghardaïa"
+    ],
+    "service_areas": [
+      "Ghardaia"
+    ],
+    "languages": [
+      "English"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz63235/daoudi-youcef"
+  },
+  {
+    "id": "hq-dz72948",
+    "name": "Moussa Ayoub",
+    "wilaya_codes": [
+      "56"
+    ],
+    "wilayas": [
+      "Djanet"
+    ],
+    "service_areas": [
+      "Djanet"
+    ],
+    "languages": [
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz72948/moussa-ayoub"
+  },
+  {
+    "id": "hq-dz69000",
+    "name": "Noureddine Miloudi",
+    "wilaya_codes": [
+      "56"
+    ],
+    "wilayas": [
+      "Djanet"
+    ],
+    "service_areas": [
+      "Djanet"
+    ],
+    "languages": [
+      "English"
+    ],
+    "license_status": "unverified",
+    "provider": "tourHQ",
+    "source_url": "https://www.tourhq.com/guide/dz69000/noureddine-miloudi"
+  },
+  {
+    "id": "pg-67543089363e0cad940d45d2",
+    "name": "Tayeb Mechour",
+    "wilaya_codes": [
+      "56"
+    ],
+    "wilayas": [
+      "Djanet"
+    ],
+    "service_areas": [
+      "Djanet"
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "license_status": "unverified",
+    "provider": "PG.WORLD",
+    "source_url": "https://pg.world/user?user_id=67543089363e0cad940d45d2"
+  }
+]

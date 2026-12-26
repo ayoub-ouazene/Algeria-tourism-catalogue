@@ -1,0 +1,1 @@
+"""Public Algerian campsites directory."""

@@ -155,6 +155,6 @@ def collect(supplement=False,restore_only=False):
                 ERRORS.write_text(json.dumps(errors,ensure_ascii=False,indent=2),encoding='utf8')
     print('Saved',len(existing))
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(prog='python -m algeria_tourism.photos', description=__doc__)
+    parser=argparse.ArgumentParser(prog='python -m tourist_places.photos', description=__doc__)
     parser.add_argument('--restore',action='store_true',help='Download missing indexed photos only')
     collect(restore_only=parser.parse_args().restore)

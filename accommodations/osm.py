@@ -2,7 +2,7 @@
 
 import shapely as sh
 
-from algeria_tourism.collectors.sources import OSM, fetch
+from tourist_places.collectors.sources import OSM, fetch
 
 from .common import RAW, geography, save
 
@@ -53,7 +53,6 @@ FIELDS = {
     "parking",
     "swimming_pool",
     "pool",
-    "restaurant",
     "breakfast",
     "family_friendly",
     "kids",
