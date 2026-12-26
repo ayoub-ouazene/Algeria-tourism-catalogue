@@ -6,6 +6,7 @@ The 26 December 2026 snapshot covers all 69 wilayas. The project uses public sou
 
 | Folder | Contents |
 | --- | --- |
+| [`accommodations/`](accommodations/README.md) | Separate hotel and visitor lodging catalogue, with its own data, documentation and tests |
 | `algeria_tourism/` | Catalogue builder, matching, quality checks, ratings, photo handling and packaging |
 | `algeria_tourism/collectors/` | Download and parsing code for individual sources |
 | `config/` | Curated adventure sites, rating matches, supplementary ratings and photo selections |

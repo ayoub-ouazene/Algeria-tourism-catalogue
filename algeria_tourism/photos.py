@@ -75,12 +75,12 @@ def commons(titles,errors,width=960):
         except Exception as e:errors[key]=str(e)[:180]
     return details
 
-def getphoto(pair):
+def getphoto(pair, *, media=None):
     uid,meta=pair
     try:
         if not re.fullmatch('[A-Za-z0-9_-]+',uid):raise ValueError('Unexpected place ID')
         if urlsplit(meta['url']).hostname not in ('thumb.wikimedia.org','upload.wikimedia.org'):raise ValueError('Unexpected host')
-        path=MEDIA/(uid+'.jpg')
+        path=(MEDIA if media is None else media)/(uid+'.jpg')
         if urlsplit(meta['url']).hostname!='thumb.wikimedia.org' and not path.exists():
             return uid,None,'No usable thumbnail'
         time.sleep(.6)

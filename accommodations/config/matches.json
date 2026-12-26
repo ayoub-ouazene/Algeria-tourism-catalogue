@@ -1,0 +1,34 @@
+{
+  "exclude": {
+    "af-aj-01506": "incomplete name",
+    "af-aj-01507": "incomplete name",
+    "af-aj-02227": "placeholder name",
+    "af-aj-02226": "placeholder name",
+    "af-aj-02228": "incomplete name",
+    "af-aj-01554": "incomplete name",
+    "af-aj-00196": "capacity instead of name",
+    "af-aj-01219": "unresolved duplicate address",
+    "af-aj-01555": "ambiguous duplicate without street",
+    "af-aj-01609": "science centre unclear visitor access",
+    "osm-w233254608": "former name near Oran Bay",
+    "osm-w460537681": "possible duplicate in neighbouring commune",
+    "osm-n2402066300": "unresolved overlapping pins",
+    "osm-w432552732": "unresolved overlapping pins",
+    "osm-w296829145": "possible duplicate near Dar Diaf Saada",
+    "osm-w194904025": "possible duplicate near Hocine Hotel"
+  },
+  "same_as": {
+    "trip-15780744": "trip-118878595",
+    "af-aj-02074": "af-aj-02069",
+    "af-aj-00280": "af-aj-00279",
+    "osm-w329564741": "trip-4069918",
+    "osm-n12620864101": "trip-117472166",
+    "osm-n3968588002": "trip-22086103",
+    "osm-w275928639": "trip-9825140",
+    "win-kt-hotel-wn-stay-blida-kt": "trip-9825140",
+    "win-bn-hotel-wn-stay-blida-bn": "trip-54596697",
+    "osm-n13299569101": "trip-54596697",
+    "osm-n11240019841": "win-hotel-dar-el-aaz-wn-stay-jijel-dar-el-aaz",
+    "osm-n4695525390": "win-hotel-messaoui-wn-stay-barika-hotel-messaoui"
+  }
+}

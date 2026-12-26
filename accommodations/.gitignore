@@ -1,0 +1,8 @@
+/data/
+/reports/
+/exports/*
+!/exports/algeria_accommodations.json
+!/exports/algeria_accommodations.csv
+!/exports/coverage.csv
+!/exports/images.json
+!/exports/algeria_accommodation_photos.zip
